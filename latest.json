@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-01 18:57",
+  "generated_kst": "2026-12-01 19:08",
   "us_session_date": "2026-11-30",
   "indices": [
     {
@@ -41,8 +41,8 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1326.28,
-      "chg_pct": -0.39,
+      "price": 1325.83,
+      "chg_pct": -0.42,
       "as_of": "2026-11-30"
     }
   ],
@@ -702,14 +702,6 @@
     },
     {
       "n": 8,
-      "title_en": "US Stock Trends (December 1): Nasdaq rose 1.45%, Anthropic surged nearly 16%, memory chip stocks rallied in unison.",
-      "source": "深潮TechFlow",
-      "score": 12,
-      "published_kst": "12/01 11:02",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3BPV3I4NktzdTU2VEZ4N2FabC1Yb0RLTndxNk44VFRCYkZibnZ2RTFRY1RhWGhqVjBwMDRYUUhNYnBLY3lGUDFfZ1BQQ1ZWMTFiNW5PaF9YdFZyQ29VT0JycW5yM01lMjQtbkFNYjZCLVRvaVA1ai1IN1d0RndUanljZENlTUJqRjZJTnlaank1eElsVFd0UjJmbjN0MDl6NjVFaUNKR3dJdWVRN2hrNndCTjRZUDRy?oc=5"
-    },
-    {
-      "n": 9,
       "title_en": "World markets are mixed after technology stocks led gains on Wall Street",
       "source": "Newsday",
       "score": 10,
@@ -717,15 +709,15 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04YjRNZ0YxamZITGpTX1k0Z1lad053WXVfNmR2a0poS0R0T0hEeGdrSnpBNE5VcFctclVWN0JsNHJMY09oaGFnT2NDTklsUTZUYTF5dkJLd0tHUE96ZGRQNVhpZnl2dEg5OExCREZSaDYyYm5mMEY3ag?oc=5"
     },
     {
-      "n": 10,
+      "n": 9,
       "title_en": "Asian shares are mixed after technology stocks led gains on Wall Street",
-      "source": "Rocky Mount Telegram",
+      "source": "reflector.com",
       "score": 10,
       "published_kst": "12/01 16:26",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd0JFWGM0TEdzN2twLVhNUjZHNW5VQTBDeElBTmc1QkdWUUFmeXpvVS11and3QVo3Z1RlWWg1OVdMR3doWmF6S1ZnV1QtSkwyNmVzeV9KbXVaOFhlR1dFLWpQVzRYMzZIdkpWT3JUTDU0SG14N2ZuZlUwNkdURVVUeHVSTlNXbV9ITjJfMGN4YzhxSjgzMDBWS19jUHY5V1hRV0pVV016MXNuS3dNZ3hZRHZ1SWprYWpicGpad1FwWEpJck5UTW9aUTFzUEFxcHJkR3hvbTcxWUZIM3ZfbE5qaHBSMm02X3VVb3FONERYNEN3OVVFT3l3bHVwZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWE5SRHg1bWdndHBVZkV5Q0llMXhRVEMta1k0MUxxN3cwa2JNeVJ4cUJmTjQxcE4tMTZpandNRmpkVmtidGIwUnhNc3BFOHhmRzBCbzRCVGtkR1Fjd2pWRC1sMXIzamtuTEZkejNSVUg4SmRiVmpUVDdWWnFQYVBNRUh3SkY5b1A4VF96SVJLb1lRU05SUEp4MWxRM2xnUTZ5ajZWRUl4RTRUWVVlLWxTTHNaempnNFhOVFdxWHp1YmNXOWJyNFp0T1FnM2taWkZFWERXbTFHUl96bW1zZFRtczFUbVVPdWJLanhwYXdXbVJ1bEE?oc=5"
     },
     {
-      "n": 11,
+      "n": 10,
       "title_en": "Kospi Tops 5,300 as Foreign Investors Buy Net 4.6 Trillion Won on MSCI Rebalancing",
       "source": "bloomingbit",
       "score": 10,
@@ -733,7 +725,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mMEk2VXRkRm5mN1BNdFdBeThnQ28tZ3cyRzhKYXRicWh6SUR4UGxlaXpDUFlDbjFjYlBYYWNqZ00zYU1LTHEwbzhjYU5BdkxUcHVkXw?oc=5"
     },
     {
-      "n": 12,
+      "n": 11,
       "title_en": "Goldman Sachs Contrarian Call: Buy Samsung, SK Hynix, Says Memory Stocks Have Fallen Below Book Value",
       "source": "BigGo Finance",
       "score": 10,
@@ -741,7 +733,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16SnpFVDNUWGVJYzdCRkkxU2pJd0lYRGtQNkhxTF8xMlpoQ2w2dmNxbUVpRFVReTJzQ1g0TzVuakdHbXBLMmJVUU0xdjBLTlFUamNOSGF4YUNsQzJnYXduaEJvNW51WVNyOGJfUnY5clpZRFVxZlE?oc=5"
     },
     {
-      "n": 13,
+      "n": 12,
       "title_en": "Hana Securities Sees South Korea's KOSPI Reaching as High as 8,500 Next Year, With AI Profitability and Volatility as Wild Cards",
       "source": "BigGo Finance",
       "score": 10,
@@ -749,15 +741,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Wl9NSHg3NHY3bnF5NVoxUkVHZk1wYTFBYWZUYmlveWhPbUtzS0V2bndvcWpFSXlUVzFEYXZaTmxxRVVVeXE4WW5SNy1yTG1BLW8yMlNnRXBfMzBfSVJWNzh6aXAycmtzVFVRWlNTNk5yWUxlWVE?oc=5"
     },
     {
-      "n": 14,
-      "title_en": "[Market Pulse] \"It's not AI that's the problem, stupid. It's AI finance.\"",
-      "source": "아시아경제",
-      "score": 10,
-      "published_kst": "12/01 11:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5veEVqbUd0Yk9VcjB5bkFhQVExMi1lRGdxa3g0NUU3N1pmWmhQQVlEVWc1T0c3WDlHenhkME5jN3RiOG8xd0xaNXB4Und6azZrWXJxWmxCdzRINFJYcGVHdS1OUHU?oc=5"
-    },
-    {
-      "n": 15,
+      "n": 13,
       "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
       "source": "EnergyNow.com",
       "score": 10,
@@ -765,7 +749,7 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
     },
     {
-      "n": 16,
+      "n": 14,
       "title_en": "Nvidia slips as other AI hardware stocks rally on November’s last day",
       "source": "Techi",
       "score": 10,
@@ -773,15 +757,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUF9iQjVrLTd4M0lvSHh0YVY1TFRHNFdBZF84cFlDN2h0T0tEWU9mdlotUFZkQTJVd1h4aDE0aDRtU1gwWFdxV01BX21ZZWh2VmxEWXh5SWpWelFkeDl0bVBsR2FkOUg1TzNRM0ZtZnBfRDV5U1F6X2hadmtaNFk0SnBWT3l4VUMwTWNUVm5n?oc=5"
     },
     {
-      "n": 17,
-      "title_en": "AI Stocks Rebound, but Nasdaq Suffers Worst November Since 2008",
-      "source": "NiftyTrader",
-      "score": 9,
-      "published_kst": "12/01 17:37",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BbURRNmYzT3poY3ByNTg3Rk1XVkpmRkFUWTdJN2hmY0tMYVFKSlJzdHljempmZWQzeFdxZGM2S2c3eWliZ3dGOHA2SzQ5VzFHMmh3c2tSZ2VPUUktNFpMZkVFcUFUNnB0cHJEZXVhTnNhZGRSQ29sYzZ5UWM?oc=5"
-    },
-    {
-      "n": 18,
+      "n": 15,
       "title_en": "Foreign Investors Buy Net 3.3 Trillion Won in a Day, Making Record-Scale Bets on South Korea's Large-Cap Chip Stocks",
       "source": "BigGo Finance",
       "score": 9,
@@ -789,7 +765,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tOTZCRGpXbUNWWkF4UzJYZVRhNWZIQWN0UlN4dlY3YkRYUk5CR2gydFFOOGFrcDdDUGdWb3ZINEEtNE5ESHRMZXlaaDVfem1Nek45UlFPZ1dpcFN4WXNJWkUxUUdTVkJUMUxSZWk5WWxvLU1sNHc?oc=5"
     },
     {
-      "n": 19,
+      "n": 16,
       "title_en": "Samsung Electronics, SK Hynix Rise for Fourth Straight Session on Chip Export Surge, AI Spending Hopes",
       "source": "bloomingbit",
       "score": 9,
@@ -797,7 +773,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GTFVEbVhiSFRkY1ZQd01jYU8tQVVYcjZWMWdLamNkdmxLd0owWFB5WXByNFU1UmpxOHJ1b2h1QnEtcHdBYUwzY2dxcDhFSGpfQ1JsSg?oc=5"
     },
     {
-      "n": 20,
+      "n": 17,
       "title_en": "South Korea's KOSPI Reclaims 5,300 Level, KOSDAQ 740 as Foreigners and Retail Investors Buy; Samsung, SK Hynix Surge",
       "source": "BigGo Finance",
       "score": 9,
@@ -805,7 +781,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52bjc2NTVfZDZEWDdTSnFPN3FrN1dQbFAzd1JyRDMwcjJaRURrZi1WRkV3VmQ3ZWV4dzN6UnEtcFRMNjNGU3gzMzJBdmFaTkVhcXBVSC1IVFg5MTVjNGhHSXpDRGRwY0xSLU5CdFNzWHRwSUo1SHc?oc=5"
     },
     {
-      "n": 21,
+      "n": 18,
       "title_en": "AI Stock Buying Returns as All Four Major US Indexes Rise; Philadelphia Semiconductor Index Jumps Over 2.7%",
       "source": "BigGo Finance",
       "score": 9,
@@ -813,7 +789,47 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrTmRCYlpVUHRpbGVhVWJoM1NxYmF1X0s1UXRxY0hsZFhoZURWQWJYQTQ2bmFRYjBRT2hKZHlqWVp2LWg2ZzBDSUEyblp1cGlGaW41cmJ0SU5nYjNrQ01Kek1XTGppZlRVOG02dVBWbm81Vmg2dlE?oc=5"
     },
     {
+      "n": 19,
+      "title_en": "Taiwan Semiconductor Manufacturing Company Limited (TSM) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "score": 9,
+      "published_kst": "12/01 02:50",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMR2h0akNRSnVrM0YzN2FUMXNJZ1dSWHFoOUFDOU15MFh4MG04VEVCU3B4aFNRQ1pzTnozb2dJM3JvOHpXREFGYndMRno2QXY0?oc=5"
+    },
+    {
+      "n": 20,
+      "title_en": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
+      "source": "ChartMill",
+      "score": 8,
+      "published_kst": "12/01 18:53",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVFWWFd3Rm8xUDV4RGxiVXQ2SVEtOHlaT3E5NEJFZUFRS24wU0lDbTAxekhtMGJlS1hpMEVQVDkwbUJuaGZxc083V0t6ODhEaFdvZU5IalFaZ0hDSS1fMFVOQ1JMNHVnYW1KbzFLZUZWandFd3MzYklWbEYxV3B2NE41NTNCVGJ0cHdrMkRlemppREVGM1JsUWJWb1MzWENCYjR2LUJnaFBZck9fZG5Bb09aVk9UR3BZS2RFT0FjNVZIR2FqZ0E?oc=5"
+    },
+    {
+      "n": 21,
+      "title_en": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/01 16:16",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHhyZDk5a3J1TUs2b3VLUjUydmd6VHdOcDRZVXRiUW1wRTA0YlBiZHBvS2RWOGtGZ1RjM1NNbVFhcW9mT0E5d2FqWEhMOU85TnNSc3UzdUJUYy1BZEVDRXBlMU9SSWxmMmxFaXM2WWk1UEgzT3JqY0NEaXFmck4tYm9QbjVRbmRPeHhYcjBLVElkNEYxNGlRbzhEWmtnUQ?oc=5"
+    },
+    {
       "n": 22,
+      "title_en": "Cmb.Tech (ENXTBR:CMBT) Stock Looks Cheap Even After A 264% Run",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/01 15:11",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3lYZE9lcXdiLU0wZVlEV2JUaXA5NFBremxvdDVtclRDN1I3YjZ5aXB3VkczTUlWcGZpT3l0amNWUnBFWXBycEE1Si1tMlNyYjZ3clJmcWxDMU5TLXhSWER4c3lHY2VOUmNfTk5jNVhXdzZkRkRpMTFCWnZYQ0N0UjVON1ltdlE2YXFndC11Skc1SWRUZHc?oc=5"
+    },
+    {
+      "n": 23,
+      "title_en": "PYPL Vs FISV Vs TOST: Which Company Is Winning The Fintech Race?",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/01 14:22",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTjA3R0oyajlkMVFVWlFiX0F2UDdkZHpUaUpCSW81azJEQTZVTm1aNFVSUnRBWEVnSEhNcGVMb2RmVWE3RnU0U255VU1zcXpYZ0RCU014Z2VfQWlYTmpQVUtCdWotSHJaMHR0al96V3hjNExfZGpvOWFEM3JpVmJiWFVwbVBUZkhUMWV5MG5R?oc=5"
+    },
+    {
+      "n": 24,
       "title_en": "November's biggest tech winners and losers: Anthropic leads five double-digit gains",
       "source": "24/7 Wall St.",
       "score": 8,
@@ -821,15 +837,7 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTHBNTGlEc2pqT1lvZ3ZUaFZvZGZBN0o1akNsWVJ6QU9lUnpfU0FwaDRhQ0hNdmxUQUtNYkl6dGVBSmlMVTFpY0djY2ItME14UmVoU2t5WHBzUTE3QzZwb1BuUFlfTC1WWU9oa3VFN1o0YndtaXg3TTl6Y2JPNVVpbFNPbk1GM3RGem1DR3gyUXhCdUlvcUpyNnd0NHJTbTdiNWY4TGFCVWVpY0ZPTkpZdmxSQjRKN2VFdFgzRklyZWVGYkVjZ3BWamZ6YXVfSTA?oc=5"
     },
     {
-      "n": 23,
-      "title_en": "Rubrik Q3 2027: A 228% EPS Beat and Why the Stock Sold Off",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "12/01 12:14",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlkwdGVRdXNEa0ZlSTlKVlRDQjI4TExWY2F0NUxpakF0SW9ZMHU2WTR3UjBxRGRYaVg2REE3R29RQW1oU1p6SGlLenRGWmNWS1IwSHd6SHdTRUJuc2ptRjVBSDNQQzJUNG1HMjZaXzRrQVg5VWFFckcxcFh6WENibndnd0duWVRVcHUw?oc=5"
-    },
-    {
-      "n": 24,
+      "n": 25,
       "title_en": "Rubrik Q3 2027 Earnings: Live Updates of $RBRK Earnings Call, Stock Forecast",
       "source": "Yahoo Finance",
       "score": 8,
@@ -837,7 +845,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTGhjWWNuZnB4N3MzYk53V2lpQnF1UlpSWGJZV29rWFZMRzNGa0FlOWJvcEtoSlZVNHlKWkxvWVpOTUZvNGYyTjhlNllfT3FJT29GYkRsRXVpM1c3ZVdTV1NOQkhRUDRCdy14ZnpkOHVDOTVpVldrekcya0JxaUN2NWFDQThvTG1UZzF2S1NPdk5ua29fWkROaA?oc=5"
     },
     {
-      "n": 25,
+      "n": 26,
       "title_en": "Nasdaq Rebounds 1.45% as Dip Buyers Return to AI Stocks; Anthropic Surges 16%",
       "source": "BigGo Finance",
       "score": 8,
@@ -845,7 +853,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zYnBES0NRREJjMmxzWFVIMG54SEJJYkhOYS1weDJWcnhKNjBOSlJ5NmszRDlyQTJfRWpMTkI2WDNCX0dnTmtRa0pjVEJlZ1J1bjFIUWJQY2NHNDhzNDVPRW8weVQxVmNJX095OFFQU0d4VFp0bmc?oc=5"
     },
     {
-      "n": 26,
+      "n": 27,
       "title_en": "Here's What Key Metrics Tell Us About Rubrik, Inc. (RBRK) Q3 Earnings",
       "source": "Yahoo Finance",
       "score": 8,
@@ -853,28 +861,20 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTltMWV0WUZ6ZWNCTHhNaHNudXFHX3FfZjN6YU5qVzMzZ09qcjUwWW5JUVN4NFRVZXN3Q3JQZTY4WDhBbkZYZktjQ0Y1TGxHRWcwT0NoMFg3QUtxcHJBd2Qxc2k2dlA4SHVGdDRNRDctYjZ6WXdlV0Y1Sk5SMnE5SzYzcFNmR3p4cG85NzRCMFZVRnV2?oc=5"
     },
     {
-      "n": 27,
-      "title_en": "Okta Stock Is Up 140% This Year. Time to Take Profits Before Earnings?",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "12/01 00:28",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVmpyQzB6R0pkUzdOUzVEMHdhbTJ6UW0tWjNZT01MdkV3TzhOY0lJU1I4UEZJUWQweHc5SlFBSGdHNldvdTRySHRuQkh3b0hhQVNoYmV1emxfZzhGcHcwZmpndTFuU093Z0tZMF9tZU5IQ2E3c0lqMmg4am9pUzhDNDZxbXhCTGVKb3M2V0hCNzh6NXVzR1NKRzdGelJxSFhhVnVWVWpOVVBoTllEckIyOQ?oc=5"
-    },
-    {
       "n": 28,
-      "title_en": "SanDisk, Western Digital and Seagate surge at the open on November 30",
-      "source": "24/7 Wall St.",
-      "score": 7,
-      "published_kst": "12/01 10:13",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVm5vQzRPU1BDOExDQ0hMcnlpbmQ2ZXptM3NidEIxQnhkOVhBRHo2djBfT21jbks5WTY3ZU9fV3pLN09wUGNFUmJvOVlLRlhSQVVRNmJma1ZWbWgzaF9NclpxclBKRThaRjdzeTZpbmZWc3JwS2w3Tjhhb3NIQ25BdzFQUUtJZWhJN2RVc3lxb0NuQklFaGlYSl9iYXBWOHhJd1ljbHVnc052Q1lZWmZTM2k0U3JIZndhSEVKdkRPb25rN19xVzVieGs2b3AzZw?oc=5"
-    },
-    {
-      "n": 29,
       "title_en": "Iran Threatens US Economic Crisis If Trump Renews Strikes",
       "source": "Newsmax",
       "score": 7,
       "published_kst": "12/01 05:13",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDRJR1ZqZW5WNTdqcGxEbGN1OWpLTTI2N0pUXzVqNjJIdWFNNm5uZE1NYmpybEF2cWoySDY1cVg0cWxLRVkwblJvcGN2Z25XM3VfbklkeGZRUHlqTUFadENEdHdaSzM4enNVRTRHOWFYT0VQLVdKX3NPRkNWWW84d1FTd0hjMlN6UWZZeEtHTzJOVnJtR3BIdklZZm9Zekg3bHRvSVRBNmVISnh2TElES0JUVGh2blVXUjJ4Rkln?oc=5"
+    },
+    {
+      "n": 29,
+      "title_en": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+      "source": "Yahoo Finance",
+      "score": 7,
+      "published_kst": "12/01 04:39",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZjRSNnk3UnRmWVlncW1UY3lYSmRFa3I5LTVscGZvemNzZmRWMWZ3R0JackdoZTNsUi1jZ1pGSXlSRE1MeGJTd3d3U2VHS2ZCWktObzYySUtTS19IU1lhaG83Y1gzbFYweEpMaHp3ZHhuZXI2eGhjRFFuamZ2eE53NmdUaG9SQWstX1NnZFNzaF9TSElJbnMzWnpJd0xNRFUtYVlJY2w4MC1lUzJuU2QxTUVtZjBLaVRsODlIa1NrRFJndkh3S3hGcXMxNDZBNkU4V3JsUnZUSlZmN2hzaTkySFI2eDJPLUREclZfeDlQaXZULXl4QnU1NmFHcEtqZw?oc=5"
     },
     {
       "n": 30,
