@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-04 06:00",
+  "generated_kst": "2026-12-04 06:08",
   "us_session_date": "2026-12-03",
   "indices": [
     {
@@ -13,29 +13,29 @@
     {
       "name": "다우",
       "symbol": "^DJI",
-      "price": 51156.46,
+      "price": 51156.87,
       "chg_pct": -0.2,
       "as_of": "2026-12-03"
     },
     {
       "name": "S&P500",
       "symbol": "^GSPC",
-      "price": 7405.85,
+      "price": 7405.98,
       "chg_pct": 0.06,
       "as_of": "2026-12-03"
     },
     {
       "name": "필라델피아 반도체",
       "symbol": "^SOX",
-      "price": 10002.26,
+      "price": 10002.29,
       "chg_pct": 3.9,
       "as_of": "2026-12-03"
     },
     {
       "name": "VIX 공포지수",
       "symbol": "^VIX",
-      "price": 18.61,
-      "chg_pct": 1.25,
+      "price": 18.62,
+      "chg_pct": 1.31,
       "as_of": "2026-12-03"
     },
     {
@@ -48,15 +48,15 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.06,
-      "chg_pct": 0.21,
+      "price": 105.08,
+      "chg_pct": 0.23,
       "as_of": "2026-12-03"
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 84.2,
-      "chg_pct": -3.21,
+      "price": 84.25,
+      "chg_pct": -3.15,
       "as_of": "2026-12-03"
     }
   ],
@@ -76,20 +76,6 @@
       "worst": "퀀텀컴퓨팅 +11.9%"
     },
     {
-      "sector": "메모리",
-      "avg": 5.21,
-      "up": 4,
-      "down": 0,
-      "count": 4,
-      "expected_count": 4,
-      "top": [
-        "샌디스크 +12.3%",
-        "마이크론 +5.8%",
-        "웨스턴디지털 +2.0%"
-      ],
-      "worst": "씨게이트 +0.7%"
-    },
-    {
       "sector": "반도체",
       "avg": 3.49,
       "up": 11,
@@ -97,11 +83,25 @@
       "count": 12,
       "expected_count": 12,
       "top": [
-        "AMD +7.2%",
+        "AMD +7.1%",
         "램리서치 +5.9%",
         "KLA +5.0%"
       ],
       "worst": "엔비디아 -0.8%"
+    },
+    {
+      "sector": "메모리",
+      "avg": 2.85,
+      "up": 3,
+      "down": 0,
+      "count": 3,
+      "expected_count": 4,
+      "top": [
+        "마이크론 +5.8%",
+        "웨스턴디지털 +2.0%",
+        "씨게이트 +0.7%"
+      ],
+      "worst": "씨게이트 +0.7%"
     },
     {
       "sector": "광통신",
@@ -185,8 +185,8 @@
     {
       "name": "AMD",
       "symbol": "AMD",
-      "price": 490.49,
-      "chg_pct": 7.15,
+      "price": 490.43,
+      "chg_pct": 7.14,
       "as_of": "2026-12-03"
     },
     {
@@ -278,13 +278,6 @@
       "symbol": "STX",
       "price": 581.69,
       "chg_pct": 0.75,
-      "as_of": "2026-12-03"
-    },
-    {
-      "name": "샌디스크",
-      "symbol": "SNDK",
-      "price": 101.12,
-      "chg_pct": 12.27,
       "as_of": "2026-12-03"
     },
     {
@@ -465,8 +458,8 @@
     {
       "name": "오클로",
       "symbol": "OKLO",
-      "price": 22.73,
-      "chg_pct": 0.2,
+      "price": 22.72,
+      "chg_pct": 0.18,
       "as_of": "2026-12-03"
     },
     {
@@ -613,16 +606,16 @@
   "expected_stock_count": 63,
   "missing_symbols": [
     "AES",
-    "KRW=X"
+    "KRW=X",
+    "SNDK"
   ],
   "big_movers": [
     "아르킷퀀텀 +39.1%(양자)",
     "아이온큐 +20.3%(양자)",
     "리게티 +16.1%(양자)",
     "디웨이브 +13.4%(양자)",
-    "샌디스크 +12.3%(메모리)",
     "퀀텀컴퓨팅 +11.9%(양자)",
-    "AMD +7.2%(반도체)",
+    "AMD +7.1%(반도체)",
     "램리서치 +5.9%(반도체)",
     "마이크론 +5.8%(메모리)",
     "델 +5.3%(AI·빅테크)"
@@ -632,7 +625,7 @@
     "아이온큐 +20.3%(양자)",
     "리게티 +16.1%(양자)",
     "디웨이브 +13.4%(양자)",
-    "샌디스크 +12.3%(메모리)"
+    "퀀텀컴퓨팅 +11.9%(양자)"
   ],
   "top_losers": [
     "메타 -2.9%(AI·빅테크)",
@@ -660,19 +653,19 @@
     },
     {
       "n": 3,
-      "title_en": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia",
-      "source": "Idaho State Journal",
-      "score": 15,
-      "published_kst": "12/04 05:21",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHp5NklhQ1ZNOFlMRGlrRzlUVzVuYW9QSlpZdmJRTGYybDJ0THA1T0xGcmNMUTR4aUI4RnAzQ0ZhQVg1UUlfOV91d3ZvdTU0V0FNb21rcW8wNXhGNmdBZFNzY2RtTHNZQ2JFMUcwbFQ1OFptRTVyaWpOS3NNMEZleVRHcmc3aEUyYW5PVUVyMFBEckhUMmZBSGRPNUhDNWRIZmVEX3JfQzhXZzN0bmFuc0xfOExTNW4zNVhuLXozNmVUcXY3MnlvUXVSY3h4RDFqbk5jYUJYeFBtZHhMcEhyYQ?oc=5"
-    },
-    {
-      "n": 4,
       "title_en": "Netskope stock soars to new record on AI cybersecurity fears, solid earnings",
       "source": "Yahoo Finance",
       "score": 15,
       "published_kst": "12/04 05:19",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSXRXZGZqWXhRM0hjSnpPeWQ0S25NTzk2X1ZFbTEzbjVHNDljWUl6bzAwUkF0MnJuMmZlQzFvbXRvWHJHaE9SZ0JmN1kwRUh4dHVjY05KM0J1Ym9DMnZEaDdPRmxZYkJPNVhmYjVpazBtejhCTUtTMWdKanpJWmFISGdxWThMRERoYjc3QVlyUkltbEtkU1Bsbnk1ZUNRSjJaLWxGRko0WVBiaW5MM2xMQVcwYnlfaFhQT01jX1ZfcVBoWmk3QmxoX0JhemtMTkdy?oc=5"
+    },
+    {
+      "n": 4,
+      "title_en": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves",
+      "source": "WRAL",
+      "score": 15,
+      "published_kst": "12/04 01:26",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEJlTVFrdEJVUUZZUWNKeTN6RXUyTk1QU0NxMjlqTTJUWkhyaWlIdnlmcjNmZGNVa3luYXB3SEpxREtCZUwyNmhsbWk0eWcwa2FmbkNhRWpCV3VPZzA5X211dEtuRWtZaDVfNkF6Q09hSWhUNXpNNl9WTHNGbVJHdFpkZ2pGZ1ZIRFhfZzBUY19Bb0xFQllFQ1M3WXJSZw?oc=5"
     },
     {
       "n": 5,
@@ -757,26 +750,26 @@
     {
       "n": 15,
       "title_en": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check",
-      "source": "WGN Radio 720",
+      "source": "WOWK 13 News",
       "score": 11,
       "published_kst": "12/03 06:49",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkk2cjl3bDZQd0locTd5Wi1IUTJlTVFSWlViNl9Scl9hV2trSUJTeFdPQnBwY0dyWGZJeWNCSzFTSk5XZVIxdzh5TXFNbFMwNGMyQ1ZnN0ZqSFI1Z0lscUt5Zk94dE1UWUJjTU9ScjRNVFROVnl1Z08xYVRab0UtSnlDMEJ1THYwZXVLaTdjTXlBX1AwbWg1NDNEc1NYa1Z6aHVjN01rZmpoai1C0gGyAUFVX3lxTE5OaW53YjNVMm5aZVlOa3g2Y2x6LXgzVi1CZlNyX2xWZVlXVTJxeVZvTVhyYXRWaWRBaTFoSHVraFRxMXYzRGljaEwxdFRXQXVCcnFVVGdkRFZXaVkwSzkxZm5iV3F6c2wxMmFqaW04aloxOVptLVNjYjB1eElSLTBmOG83OWotc2ctVzlHaFdETHljWW1iSWJ5WEdpOUREX3NFWjVmNFNWVjJ3RHQ1TFloQWc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3Z5WUdlM3RiR2NTVXBfTEpfdlIyamNqRXNxQTZiNHo2MWFXM2h4eVkycW5KNGtiM01EQWN3OVdQMDJJMzRmeFVLZ2VwVzl6TWpCZlREQ2E1TlJCbnhrYTZ1UVhkN2FlV2pWTmc4b2NGeU1TRVdqYmM3UnBlUUtIQm4tc2Qza0ZZUU1HNmtoYnBsb1IzaVM3eE5yTUxGNGdtX0NISS1OUXBFZ9IBrwFBVV95cUxOdWZZb0VWWEhFTTFhMndLcmFjQjJtTngzZkpWZ3dDZ1lQa1hwbVZZVkZidFNwVW1lVW43X1BKdmNNM0U4M0ZLekE5Ul8wb2Y2czEzelI0T3g2S2F0c0hSSUJRRV9pU0M1M2dSQUdDUThwQm9YUzZXaU9UQW5HQ28zb1d6cDI0OEl6N0UxN1QtMl9WcWZVeDZfYmxDLWpCd2ktcE9qYmhuc3dneUQ3RzNv?oc=5"
     },
     {
       "n": 16,
-      "title_en": "Bitcoin drops toward $53,000, and US stocks slip after a warning about AI threats to encryption",
-      "source": "Rocky Mount Telegram",
-      "score": 10,
-      "published_kst": "12/04 00:41",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMHF3cEhPc2dQM2hUQzU2NU1zUE1XZ2l0OURqa1FXU0pQSjdsSnRzQzU0VEZzd3Ywc0FVczU4eDVwQ05oUEdZNHBTLWw1RnNUZG9UWURJVllSVTI2Mm5CZGZTV0JIWHFsYUUwbjVpYjh4NUZtTDVzMEw4aHZRMGw5ME5JQVo2d2NpeU1nUVRoalVXUW1Ic040ZmNOUy1ycVBUbVBCRzNJcHRBM3F1T0Z6OXJJZkZySXpMRWZLaVRMVldtTnZnVVFEa2o2Z3FEcXdwTmFlMTJOb0VBUmNZc0RZR3hpaVNqZXVTQjJZRlQwZUhkOTk2TDl1Vm5mX2NvRHJvcXk4UnpB?oc=5"
-    },
-    {
-      "n": 17,
       "title_en": "Bitcoin drops toward $53,000, and US stocks slip on worries about AI threats to encryption",
       "source": "Chicago Tribune",
       "score": 10,
       "published_kst": "12/03 23:57",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1BqUXBMQzctbkNDeVVwNEk1UzByMUR2ZTFiQTA1MnZIMTZxajhvb3ZFelE5Uk5fbmhuOHdiTzAzbmNHX0NmeGd2djRFTEwtMTI4WkRaczU1V2pqaERrckkxdzFiaV9jUGt0MzJoWXNnSVdEOFdFZlR3RGI2aWlpaTZ4WDNac194MlR4bnVyRVM?oc=5"
+    },
+    {
+      "n": 17,
+      "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "source": "EnergyNow.com",
+      "score": 10,
+      "published_kst": "12/03 22:06",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
     },
     {
       "n": 18,
@@ -820,14 +813,6 @@
     },
     {
       "n": 23,
-      "title_en": "Anthropic IPO 2026: $90 billion offering tests AI financing",
-      "source": "www.equiti.com",
-      "score": 9,
-      "published_kst": "12/04 04:21",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3pyUlo1N3dSN2hPVEhMODF3UGEzdmtBT1JLSkNMYlRwWEhEai1QTG8wNTlZSEtQRGlqdXdKYW1INDNYN2dWTlAwLVI3STBDVnlZZjUtakVlS040WkRQV0NvMms1T1RXam5TY1A1UFFjTXYtWkdvVUFnQmpqdm9waG9EMnpyUlpSRHFESlpoZjZlLTNoRURIN0NyUFc?oc=5"
-    },
-    {
-      "n": 24,
       "title_en": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
       "source": "AOL.com",
       "score": 9,
@@ -835,7 +820,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOalgyUThLdU4wbmRoMFJrQldpU2NZTk5GS3djQ3hyRm51ZW1WdS1HUEREMldtSlYtMWdfYl9XVzBkU2c1N0RraWd4SHV6OERQdERLM0hZQnR2QU96QnpsajBjaVdPY3hoU3owUzVaRlVYZXNJelBfbElQMGdsbFU1a00td2hGb0tSVk1CREY5WWhFZw?oc=5"
     },
     {
-      "n": 25,
+      "n": 24,
       "title_en": "KOSPI Stock Market Index Surges Over 3% as Samsung and SK Hynix Lead South Korea's Six-Day Rally",
       "source": "Kotak Neo",
       "score": 9,
@@ -843,7 +828,7 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUxHVG00akxmSEhBVWdXOWdNSURnUzBFcGszZmFBZnpkMUZ4YnA1ZnZvemtuQ1FRZi04TUpzTVlvSFNacFlCOHlnOUtGYjF2QnZuajNBZ1Q3RURrWXI4b0k5eDF4dkZPeC1jbm5lZTlpSkl2bVZvLVBPMzRnWDA4MEV5X3ZXb1FmVlFlMzlnc1ZaMkt4RWFGZE42Nkg5cTlidEZlZHdoSkRUU1JfTnhMOHBR?oc=5"
     },
     {
-      "n": 26,
+      "n": 25,
       "title_en": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
       "source": "Yahoo Finance",
       "score": 9,
@@ -851,7 +836,7 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTV5b3hqeXhPdEpHX2ZTZFdHNW1KSFU3dldYTTMxZGQxOXFWOHItRHZmLS1FQXE0ZXZXUUZFWnF1N1JfUENtNF9xcnNlSmFBcW8zVGc3ZkJJNGlvMS1QVllNMS1WNk42N2JxdlR6Y21nWmdpdS16NTBGZlNTZTI2NVJiZktiSHU3N29PTFhRc3puZ0tPc2dvR05kZU5lMjhwd3RKM0ZJNng0LTJkeDRtN1lUenNrOHlvdjA3eVFVT0J5bXJPNHJDSE40R3VOYVNN?oc=5"
     },
     {
-      "n": 27,
+      "n": 26,
       "title_en": "Bitcoin Holds Near $80K as Fed Rate Hike Odds Jump to 60%",
       "source": "CoinMarketCap",
       "score": 9,
@@ -859,7 +844,7 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2JXejVuYnFLUVlqNHhnaU55UXJ2aEtOTzNFU1dCODAwVXJxVkRLWG5MeFJaSkNVcDNVNWlyVTJvRnVJNURNZlFjZ0ZiVjBWNkFJc2tnak1FVF9uVUpLRzg2NjVxV0RNanZqN0dnbU9vODBobDFrd3NaTE5USkNZTUNxay1iY3JHWWZWLXY2RGRUVlBTaHVTdmszNWVHczlBRjBxbF80d0pHV3ZobGtv?oc=5"
     },
     {
-      "n": 28,
+      "n": 27,
       "title_en": "South Korea's KOSPI Surges 3.17% to Close at 5,518; Foreigners and Pension Funds Drive Sixth Straight Gain",
       "source": "BigGo Finance",
       "score": 9,
@@ -867,7 +852,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RS2ZQbHR0M3VjQm1OdVdNc3JNWTVqcHVEakF5REE0eEhDTGptQVd3NzV6cVJyQU1SYW43UHNQclhRS2xObUEtcDFhTWVIVUltck1UWUVULUFlamJjOHE2T2tfRG5CSDNaRGRSRmZVR2czRXhzS3c?oc=5"
     },
     {
-      "n": 29,
+      "n": 28,
       "title_en": "SpaceX Earnings Today: Analyst Sees ‘Identity Crisis’ As SPCX Stock Enters First Results After $500B Wipeout",
       "source": "Stocktwits",
       "score": 9,
@@ -875,12 +860,20 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXZrRmV4TjNhSEd6T0xOSFF6OUJseklhV0JRcFN3SGZwaFYwS2hjSk1IOEkyb2NCa2VCY2Q1aVVPX1NpYkRxRnJDZ1JfQXVHczJld1lnS0lhb1dwZTFydVJTZjhWNXVkRlpGQ1hhUF9oMXBDOTZxUFVZd2JCM2lacXJxMmlzamNJSmNfYXYyUlhYX3ZBRXRJZzFzeC1Qc3dMaFZfalhpanhzRHNKSTdaQTNyUUhDekE?oc=5"
     },
     {
-      "n": 30,
+      "n": 29,
       "title_en": "CRM Stock Drops After-Hours On Soft Q4 Guidance; Analyst Says It ‘Absolutely Won’t Fly’",
       "source": "Yahoo Finance",
       "score": 9,
       "published_kst": "12/03 08:42",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjF0WDd5bEd4RkNuSE5mbGJ3RXpqLWtocTc2RmxQLUxuUXJUdVo1WWhkTm45Y2FuTmFfTXdGRFFnSHJVRWN5M09FSzR3dnNtWkdYOVpFbEFZVnVzLTVzWUFuOXFKLVVjbTRRUnY2MXdaMXhYSC14TmtyOEc2ZEw3blJWVjRoSlk0VlBwdmJqUTJFdVZkTHc?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq",
+      "source": "BigGo Finance",
+      "score": 9,
+      "published_kst": "12/03 06:36",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYVZTTWNQLXlrQTRMOHhFUEFUb3dyRVBQRUU3LWYwMnRXblFiRjh3aExKbkVUSFJnVzN2MWFPUk1QcUFGZGpnbENVX3lKU0xSbkFRYmpiQU1wWUp0cW5zY0duN2huX0dqazVqcVY3MVpERDdaTmc?oc=5"
     }
   ],
   "earnings_calendar": [
