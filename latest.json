@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-04 19:40",
+  "generated_kst": "2026-12-04 19:46",
   "us_session_date": "2026-12-03",
   "indices": [
     {
@@ -41,8 +41,8 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1321.62,
-      "chg_pct": -0.3,
+      "price": 1322.88,
+      "chg_pct": -0.2,
       "as_of": "2026-12-03"
     }
   ],
@@ -697,14 +697,6 @@
     },
     {
       "n": 10,
-      "title_en": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock",
-      "source": "Rocky Mount Telegram",
-      "score": 11,
-      "published_kst": "12/04 06:02",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeUhEUlh2UWwwcWlkRUNfYmlyT0hkd0NSN2wwRmw1STV3LWhtMEttZUUwcWRzR1F2REx4MjRPT3VydkpmMlNOb19ZdUlma0JpVkZFSlAxSHVkVjVnTXZ0SGNIanlNZ0hHeTRkR2Rpc2Z2YUw2djI2bUltTjRaczhGdnI2dXNDT29CejI5RDdQUFh2bFVPaEFrT1BoTnlIUFBBUXRWZ2hRZGc3aktRUktqWEhqbER1NnkxckVaR1ByVFhmTTVtMHhkMHlVOHFFX1ZVSWlZdE5DWTcwcF9Mam5KMjRLQ0ZnaUFlWlNkWnVkUDN6SnFCZkdSdHAyN2EyZw?oc=5"
-    },
-    {
-      "n": 11,
       "title_en": "Netskope stock soars to new record on AI cybersecurity fears, solid earnings",
       "source": "Yahoo Finance",
       "score": 11,
@@ -712,7 +704,23 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSXRXZGZqWXhRM0hjSnpPeWQ0S25NTzk2X1ZFbTEzbjVHNDljWUl6bzAwUkF0MnJuMmZlQzFvbXRvWHJHaE9SZ0JmN1kwRUh4dHVjY05KM0J1Ym9DMnZEaDdPRmxZYkJPNVhmYjVpazBtejhCTUtTMWdKanpJWmFISGdxWThMRERoYjc3QVlyUkltbEtkU1Bsbnk1ZUNRSjJaLWxGRko0WVBiaW5MM2xMQVcwYnlfaFhQT01jX1ZfcVBoWmk3QmxoX0JhemtMTkdy?oc=5"
     },
     {
+      "n": 11,
+      "title_en": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves",
+      "source": "LancasterOnline",
+      "score": 11,
+      "published_kst": "12/04 05:08",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMnZSVl82TEFsVXFCMVBqNHRfc29wdFRyNjNtWkVBNEluU0t3NF80OUEwc0tfU3haXzVUMExEbDJKQVBDdVhBelg2U0RlVUlqOWxtaGJUcUlidTRNZldwSm45blo0ZVNOMHI5V2N3UmhOM0g4eW1GbGxEQXlCSTNlcFJVUk5JM0MtX3dtX3JfSGIyYXd0VnBpR3JVdHZrZExhYmpSbEhKdlVxeUdQLTMwNWRMSFQ1VzRDY0lhbzNNb0VraUVzSjAtN3M0LUFSYnUtbVVteVNDQk9jNUhqME4wOU5VTjE5c015NGo0RVU0S0dIMU43LWtCakdTOGNvZE90YWc?oc=5"
+    },
+    {
       "n": 12,
+      "title_en": "Bitcoin tumbles below $52,000 as US stocks swing with Nvidia",
+      "source": "LancasterOnline",
+      "score": 11,
+      "published_kst": "12/04 01:44",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeUdSMFUyekpTMlR2TjNCdm8zRHJ4TXprajhseTBNeVNFZTI0WjN0OGE3aUt5cldFVTY0QzN6dnhBLUJRQlhfenppbS1LMGxONUt2VUZKZHZ2eGNueXU2dmIySWVpcEoydUVDd0hSclVPM2ZyMXZmRWhaOVlJeDNIeFRtVU5vR21qbUZrdzF2R25wQkJDQldhQU54WHdERmlNYk4tbmg4TmRxelhYNUJvU01aM0tUZEsyOWZndmptZ2owRzdtZUZaVlpzaldFNFZNMURsQ2tJNmhwdDdOa0RRLWpkUVJUajBkc1FQX2hXSGIzeHJlbE9kNmhzUG9hQQ?oc=5"
+    },
+    {
+      "n": 13,
       "title_en": "[Closing Market] KOSPI Falls 5.01%, KOSDAQ Drops 5.92% on OpenAI Shock",
       "source": "Businesskorea",
       "score": 10,
@@ -720,7 +728,7 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vVWQ5NFZTWlBtM3FBWjZienZESDJOaFg1TjZ1bV80UXpwNy04Q0hzMHV4UVdMTy1iMkxQNmNQU2plc2trX0tlWFN6VXVnX0hVXzVCTEtLR3VWR2RQNXFfWXRGc1E0dlVlS28xQ0oySVJiTkJH?oc=5"
     },
     {
-      "n": 13,
+      "n": 14,
       "title_en": "OpenAI Revenue News Hits AI Trade; Kospi Closes Down 5.02%, Nikkei 225 Falls 2.70%, SoftBank Drops Over 7%",
       "source": "TradingKey",
       "score": 10,
@@ -728,7 +736,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQnpvNXd6ZkJPazlRaFF1cjlvTm1IWU9jbGZlRVRYRldETXVEMWVmbXRrNWNqU1NCZ2xKdWtTWl9NR2ZkY3FvQjdSRUh0dFpKT2JheWhpejU4WEJVQjctVVN6YUY1OU13bHBMQTA3S2g3NDZHcFJScXhJVFlvR3dlc2dxNnNpSHdCMl9LbHJXSzlKd1c4ZHdvTDBCS0FZaklrV2EwczEwWHpZR2NkSnNTZE02VW41SHEwZ3BESnpIRzFnclkwR2J0ZHlpU2R3RG15TEpxeVhn?oc=5"
     },
     {
-      "n": 14,
+      "n": 15,
       "title_en": "Foreign investors turn net sellers after 6 sessions as OpenAI shock sends KOSPI tumbling below 5,400",
       "source": "머니투데이",
       "score": 10,
@@ -736,7 +744,7 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5czVEOS1yY25haFBmTUFYb29ZUzgxWUhMWFZXUmctdlhZeWlIZnQwbVZsbTYxNXVoMjN4VEhmZktOeVZhM0pNRlYwRnE4ZmlWMm5iMnV1WEdIT0lMS0V2MTJCSmtGSzAxOFdDNw?oc=5"
     },
     {
-      "n": 15,
+      "n": 16,
       "title_en": "South Korean stocks extend winning streak to 7 sessions, set for biggest weekly gain since 2008",
       "source": "The Economic Times",
       "score": 10,
@@ -744,20 +752,12 @@
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1lZbXRUbXRpbmxFLUdyWkRGTUZhYnVOcjZ4MUhZTVlqeDNlLWJOdV9YSUpkWUtpVTFoZ3U5cGtDbFI2a3lFWUVqNzA4MklpTnNzQ0F0MnhWcXZuSE5mZVFOUGJXVGVfb0UwMVM1c3R2UUdHaS1Nd3hHRDlFZ0tDUEN6ZkdneWZkTWk2Qzc2QTduVmlZcWN0QWRvNWxpZnE1SC15NllnNXNsVTB3WFpJVVlIQXpRazdXUDhvVHpxRk53QmZRUmVpZ3hmUU4xeExFaXNVSFFlMU9OdzREbkpQTmMxTkh2enlVb2pCVEhoSVV3MkQ3R3loMF80WVFQT0J30gGGAkFVX3lxTE1oYXAzdUVmaGpXbFdXWXFoMG1DNnBaVlhzUVF1MlNhQ2ZTSWFNeE9oWU9nWXZzQmhFTDVHU2ZoQWRvNkNxQ2N5amsxSnY3VFhCNTg4MnJNOHdoWkc0aFdWY1QwMnBuV0pXM2JKQW02Wi13VUZqYUVrWFVRd1V6aWp3U041aEJzTTRmb3JUQVhhN3M4dll6THVkeFlSZFVsOFlzYmRXSGZxYVBDTWRWRVhlUHlQR081cmhqYWRXQksyVzRhRl9XQkRxOWR5VWtuRmx3Qm5pMkYzeVhyVTFtZjl5VGdUNEExNVBsU213c1VybXRKRjl4aUtaX2Faalp2WHRReTYxZUE?oc=5"
     },
     {
-      "n": 16,
+      "n": 17,
       "title_en": "SK Hynix, Samsung Electronics gain over 4%; Asian stocks rise as Korea rallies, Bitcoin sinks",
       "source": "The Business Times",
       "score": 10,
       "published_kst": "12/04 12:37",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTnVVOU1Ka21wV1cwcDB2UkFWNnpMenFOV3lKQXQzUXVqUm9DQ1VQc0lfVTRHdThoMWwwblg4T3IyX2tib2xES0VCalh1X01MTVJpVXI0ZDAxb0taV3c5SW14M3FLZHV2MWhNSFRNUHM2c3RXVVRoSWktYkhTUHNZaDdLdnJfWW1wejBBalM1a3pQX1k5LTRQUkVFOXVmaEdUSHFIYkxHRDdDU3JKX2tMeTRpMFdaTDF0ZkdqdU11MjdRbGJDdFY5UGJWckMtcWl4OU9pa0xXVE9kTEZTT1NQdndlMGNCdy15cHJEY1pIel9sQW45Z093?oc=5"
-    },
-    {
-      "n": 17,
-      "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-      "source": "EnergyNow.com",
-      "score": 10,
-      "published_kst": "12/04 06:56",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
     },
     {
       "n": 18,
@@ -769,19 +769,19 @@
     },
     {
       "n": 19,
-      "title_en": "Oil Prices Rise After Reports Container Ships in Hormuz Hit by Gunfire",
-      "source": "EnergyNow.com",
-      "score": 10,
-      "published_kst": "12/03 22:56",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkJpN2lycDhrcjd3U3JNVUsxVjNsU3ZaY2Nnc294NHFES3dnUjNKR1NtaUZFa29BWHNsZG03NVltS29iTWJYWkJBV0Zic2luNmw4cnRfUTFZczk5dml5ZEhEZ2tHV08tNFBPV29zLUpyWVVPdFROSFAxQTVkY0xBWjBGTm5jUWNRMEV4QUVlYkhfRHVRdzQzTTRCako4NXEzLUdV?oc=5"
-    },
-    {
-      "n": 20,
       "title_en": "U.S. Stocks Fall in Pre-Market Trading as Tech Shares Retreat; Nvidia Drops Over 4% Ahead of Jensen Huang's Senate Testimony",
       "source": "BigGo Finance",
       "score": 10,
       "published_kst": "12/03 22:55",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IbF9HaFJjRWpQUG0waHV0UG95UmNuTGw0SGZzdHFPei1fTW8ySkF5YlZXTlRsRXJfbUJwZlVRbnp4MDVUaEt1MC1FaDI5QTVYU3MxcVFHT1YyWU5vTWdLelhlemlxSERMeHJqTU1mbW9IUm1GUkE?oc=5"
+    },
+    {
+      "n": 20,
+      "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "source": "EnergyNow.com",
+      "score": 10,
+      "published_kst": "12/03 22:06",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
     },
     {
       "n": 21,
@@ -841,6 +841,14 @@
     },
     {
       "n": 28,
+      "title_en": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/04 16:31",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2VPSmFYNWlnWnhKemNiN19EcWlzalQ0d21qRk1kS2VORDhuQkxmOG5IdDVRaXNqQzlYbUd5QWRxVGdrc0JJU0dWZDUzTEVPQk05NjVlLXVUY2JTRzFVMzZfc1RjN0hsVW9ORE1lS1pLdzg4d1NxazkzaDFTSk81Zlk2Q3BERmRSUlZlV2xLV3BuZWJfNGhwaWU0bHBPbTJ3?oc=5"
+    },
+    {
+      "n": 29,
       "title_en": "Veeva Stock Falls 7% After Hours; Q4 Forecast Calls for Flat Sales: Rapid Earnings Reaction",
       "source": "Yahoo Finance",
       "score": 8,
@@ -848,20 +856,12 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOenB6Y2xCaUxOUnQxQ0M4c2NNLVlWWWJKNFY2Y0pmcG9oMGVJbmpMclBKUXlQN2FVVTMzdWN2RE1UX3YwQkdoc2pSVGdDNWtkTEkyLTRpOVJsdnFMbVRqTVlwRDhHeFUtclJHdEUxUEpRUlAzY3hCX2JUbnJiUjhnd2hEdTRfNDdnYUtDTFhZeUlQdkdM?oc=5"
     },
     {
-      "n": 29,
+      "n": 30,
       "title_en": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
       "source": "Yahoo Finance",
       "score": 8,
       "published_kst": "12/04 05:50",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3lZbTg2a3hHM29paWJLVElqNm4wdXpGYTNsOW5zeWZQRVJzSmt3Y2pSeUpfOXJaanNGSnpPSUYxRGtGLW1vZ1YtTGhaU0dSR2ppcXpmakFRMDM3bXpUdEhpWHlsTmtVWEFRVUtVYWFSUnlDcXpkQmY5UnV5NlUwa25RZ2lucURTb3U2eGd4RjdWQ0dZM0E?oc=5"
-    },
-    {
-      "n": 30,
-      "title_en": "SLM Corp (SLM): Temporary Net Interest Income Drag Masks Intact Earnings Power",
-      "source": "Yahoo Finance",
-      "score": 8,
-      "published_kst": "12/04 01:32",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONUpES1hkdUlTTkxMNVNmbUJCeURCNDhNcWpDejgzZkFaWXFHM0kwNTNTNGloYW5hODJ1RGhUNkI5N1k3aG83NFA4dWd0QnRzLTRIMkJKa0NwTzJkb1FZRENfYzRzdk9YRWtjLTlmT1JWRTdUOVlTWnMzRlZnMURITnBjakxteW9qdHFUS25MZ2lITl9KM0E?oc=5"
     }
   ],
   "earnings_calendar": [],
