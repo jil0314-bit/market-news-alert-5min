@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-05 11:52",
+  "generated_kst": "2026-12-05 11:55",
   "us_session_date": "2026-12-04",
   "indices": [
     {
@@ -690,14 +690,6 @@
     },
     {
       "n": 4,
-      "title_en": "3 Semiconductor Stocks, 3 Different Opportunities: Micron, SanDisk, and Intel",
-      "source": "24/7 Wall St.",
-      "score": 14,
-      "published_kst": "12/04 23:33",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNakgtb18zZkkxMHVpVnYxTnVZWmRjUm9vMmpXa3A1ZmZvcE1CWVhYY2dfcUxSM0VubzdRM0M4VWx6RS1aSVVRNnFmVzAwQlVJRVNGMGVCY0F1Q0Q4R21xTjk4YjBoYWpoVUlxUTUxeGw4Y3FzM01UV2tsOFNZYmxoU3U3WGRXU3Z2V2V6OU1YYXJVSDJETmNXMF9wU0xYdGtHR1JZaVd6TFNIYWxDRndVaFdkak9UVENX?oc=5"
-    },
-    {
-      "n": 5,
       "title_en": "Semiconductor Stocks Rise as Micron Climbs 5.8%",
       "source": "Gotrade",
       "score": 14,
@@ -705,7 +697,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONFpmVzNDSElndEdyRFRzbEZ4NGpYUnowYjlueFZBcmtvT0dlWkdHVWFjVzZ5UWdCRWd2UEdWQlN4enI3a3Z0LWRkd0xlNXNGUGRSbFFJTnB1RDd3NUhCVng5LWR0eDRZRVV2YlJPc1A3WUtLSHpYY3c5R1Zaa1J6RmdITm1UMkpVWHZKVVRWOWFSbVZfUktDRw?oc=5"
     },
     {
-      "n": 6,
+      "n": 5,
       "title_en": "NVIDIA delays quarterly filing amid Huang probe and control failures",
       "source": "Yahoo Finance",
       "score": 13,
@@ -713,7 +705,7 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTRxQTFHWlY0SVRRZ2c0RDA4cWhUSVNYUnN4bEhROEdlaHhfQmJTbVdwWEdDY1J5LXFjd2FEYm1MTHgxY0tJbU53WmlpSERiOWN6SkZzVWtJdWotT2phdV96YnFlUzFLTmZuVzFhYVFoTnc0bjc5SjhFb3QtZ3NEUk9PTHFGeXNzbXFHRG42dDJaZHphN2stUHNxZlgtRHFNOUE?oc=5"
     },
     {
-      "n": 7,
+      "n": 6,
       "title_en": "South Korea's Samsung Electronics, SK Hynix Plunge More Than 6% on OpenAI Growth Fears",
       "source": "파이낸셜뉴스",
       "score": 13,
@@ -721,7 +713,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wOW92bUVZSnBGcEpDX3F5UnV0dWhITnhaNEY0Q1dMTTdEUWloT0s3N1lyT3BYMVJpZWpELTR6WjdEYkIyLU9pdmtYTXFKOTRkbUc1UW5sUXQ?oc=5"
     },
     {
-      "n": 8,
+      "n": 7,
       "title_en": "AI Infrastructure Stocks Plunge on OpenAI Growth Slowdown, Tech Stocks Sell Off on Wall Street",
       "source": "아시아경제",
       "score": 12,
@@ -729,7 +721,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFdjg4bzBpSUhadVBWUVRnMmI1bXNOWHhZTnNLY1dneC1JQjJ2WlA2Qm9FN0lLV3oyN2NnaGRVVTlRZjhLeTBJV3ZNR2dJeVhHMzBJRjVxZWtiMURCUEkzNnEtU0I?oc=5"
     },
     {
-      "n": 9,
+      "n": 8,
       "title_en": "The costly bill behind propping up Samsung Electronics and SK hynix: a closer look at Korea's stock market stabilization fund",
       "source": "헤럴드경제",
       "score": 12,
@@ -737,7 +729,7 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKWGtDMUJIanlUb1ZRX09KdGFrbUdlNVZXTFhSWEM5N3lQdVgwdVJqVnpIU1RrcjV0WnB0VG5QM2laZERjeWNhX0NEbW00RTl4bk5EVWtRNA?oc=5"
     },
     {
-      "n": 10,
+      "n": 9,
       "title_en": "US F-16 crashes near Strait of Hormuz, pilot rescued",
       "source": "Iran International",
       "score": 11,
@@ -745,7 +737,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kRXcycHZldmVFOEI0RHBmVWJHeFdJeWpPU2tEdG4zVDdSLWtzNlRDcjhQOUpWeXl1LTIxT1NRZDJUTS1KUUxpNjhweXNhd2RkMlE?oc=5"
     },
     {
-      "n": 11,
+      "n": 10,
       "title_en": "How a Houthi Blockade in the Red Sea Tightens Iran’s Grip on Global Energy Supplies",
       "source": "EnergyNow.com",
       "score": 11,
@@ -753,7 +745,7 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5"
     },
     {
-      "n": 12,
+      "n": 11,
       "title_en": "Micron Shares Drop 5.8% After SK Hynix Scraps $45 Billion New York Chip Plant",
       "source": "BigGo Finance",
       "score": 11,
@@ -761,7 +753,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjeXdKY0FQZmg3LVpud1o5bkc5dVR0bzNhY2ttaVU2LS1qWGxtM3VFMDZFSG92YUlfTkRvaGpHcjYwYlZ4SWtyektPT0o0ODF4UDZlMXNGT1RvNjVQbG1WOGZ3TlY0LUw2WjB0a2U4dDNRUTNySmc?oc=5"
     },
     {
-      "n": 13,
+      "n": 12,
       "title_en": "[This Week in the Stock Market?] After a Six-Day Run, a One-Day Collapse... OpenAI's Warning Shook KOSPI",
       "source": "파이낸셜뉴스",
       "score": 10,
@@ -769,7 +761,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15MlhmMklvZndsWGdHVEt3TmZ0cEh2em5SeEZiVGE5T1JQbURaU1NrOFF4TkEyU2Q3dFJMbWdfdERYZDh4bm90YlRjckZyeXlUeWlBZ09qZTU?oc=5"
     },
     {
-      "n": 14,
+      "n": 13,
       "title_en": "Semiconductor Investor Sentiment Swings Sharply ... KOSPI, Up 3% in Morning; Sell-Sidecar Triggered in Afternoon",
       "source": "매일경제",
       "score": 10,
@@ -777,7 +769,7 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9md18tUHhwOHJuekx5bUFVQlBMY3hvS1FyQUpJOWZscmR3dklmN3MyY2JjX1BDd2xPN0tWaG5pYjFEOTg5a0hxdUd5Zy1weFU?oc=5"
     },
     {
-      "n": 15,
+      "n": 14,
       "title_en": "KCGI Asset Management: 2027 KOSPI to Form a Band Between Semiconductor Boom and Rate Variables",
       "source": "BigGo Finance",
       "score": 10,
@@ -785,7 +777,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MnB3Wnl4YkVtSllCcUs5Q3BLeVZHLVc0Q0MzMFdBaTBQWUVkY1RiaFl0cF9meGdCb0lzSmFLWDJ2UDkwYkhVbHZWRms2ZVdfdEtBSG9RandoUEo2Q0FBbzNOZjFibjRob0cybTFiZTBzTS1HN2c?oc=5"
     },
     {
-      "n": 16,
+      "n": 15,
       "title_en": "INTC, AMD, NVDA, MU: Chip Stocks Open Mixed Premarket After Worst Week In A Month",
       "source": "Stocktwits",
       "score": 9,
@@ -793,7 +785,7 @@
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWUo2THNYam1oek1sajZJMEhvWTc3WlhqSlNSYUYtY3d5U3ZObmJoZmI2ckNmZEFQTXNYYUZzb2NyUzVBQU84LUFacDRmeS0wMVpzSlZWQUtvb3BRdGI1S2kyRTdHbUtEM29RTDlnYUo1N3BNVnhYTG1YbzdaTy1DQ09BVTc5ZlNzRGlVcW1ZMzZVRnBuRXVjdTRfT0FkRjRydGJhcmNlczVsT1IxNF9GWlcwVlhBajQ4MGh1bUhSdnNEMGE5MlNZb2tPc1dPVTJ1NXcyWlBfZ3E?oc=5"
     },
     {
-      "n": 17,
+      "n": 16,
       "title_en": "Nasdaq futures stay down 1.4% after jobs report as chip stocks slide",
       "source": "MLQ.ai",
       "score": 9,
@@ -801,7 +793,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkhQRHZRa0EwdERjMmQ3RE1EMTUtcnVQcm5XNkxvN1ppamhjTjAtR0VrUWtxMWtzc0lHRHBKMFppNy1rbGZjTnZOaEZIMVBDVEIzZE5WVlk0SGMwak1Yd1R4ajYwY2pfZVZEVkJ3MmVhekhoRm5VMTFNeG96SHQtb25mclJvVEdub1lz?oc=5"
     },
     {
-      "n": 18,
+      "n": 17,
       "title_en": "Goldman Sachs Turns Bullish on 2027 Semiconductors: AI Capex Seen Reaching $2 Trillion, Equipment Segment Most Favored",
       "source": "BigGo Finance",
       "score": 9,
@@ -809,7 +801,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzSWdoTDNDd0RlYUxkSTBFdzZmNzduMDQ4UDhRSTlVa0hveWZxS3lFX0RoM0tDdjZBd3F5djRRRnhtYWhWX3BrbFdsaTZKeGM4R0V0YVRMVTlRTXR2cVI2WnNSTEt6MlJOSXVmZEx0U2JNZENSM0E?oc=5"
     },
     {
-      "n": 19,
+      "n": 18,
       "title_en": "Senators Grill Jensen Huang on How Nvidia’s Singapore Sales Hit $23 Billion",
       "source": "Yahoo Finance",
       "score": 9,
@@ -817,7 +809,7 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkJGUzUtZ0E3Mi1iTWo1NTJQOE1IZFdQaktXVzB2QkVrbnVubjNJVTZMX0F2bXRJbTFYTUJURl9DNFZ2Q1Rla0twcFBhM1BjWTJxUW9hdzR3UEpmbkMxNW9FVDFSbGptdXg1Ql9scWpyX0Jqd0xrc1VVOU90TDdxM0ZEeDBuRjNOUmlzb1pKMXBpclE4M045WXlwRmoxSUhJ?oc=5"
     },
     {
-      "n": 20,
+      "n": 19,
       "title_en": "OpenAI $50B Revenue Stall Sparks Global AI Stock Selloff as Samsung, SK Hynix, and SoftBank Plunge",
       "source": "theoptimist.news",
       "score": 9,
@@ -825,7 +817,7 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVYtTDE3NmlDYTV4cWxvY3lqenQ1djlkUnVxaFhlbGI1NmdNZnlpR2ZUc04wMjhqTG5YQXV2T05IektOMlFSd084MnQ2cEFpa2J6UGQ5d2lpSDJFa2U4cmd5WEN0U1JrOV84WG5mc2xEc2IzZjQ5NjBLNzY1c09ZNA?oc=5"
     },
     {
-      "n": 21,
+      "n": 20,
       "title_en": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus",
       "source": "TradingView",
       "score": 9,
@@ -833,7 +825,7 @@
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM1RzNG9HeWpOeXJMTTFhQXpHNlNJMjJENzFibTQtZjJtWXZ5WDU3TVR6SUlqSzdoVGdzVWNwRExsOFo0ajBLSHpQX19Bd0xDZlp4NjFxVXR2VV9WbjBBU0tXeHJqd3ZQa1RtSS1JSWxyc19RbUczRE9tbjlYN2xsc0tERWRQMHhZUzJtT3BZTFdKa2ZESkczVjZFWkkzTkV3Nm5EcDc4LTFiTW9OY29UbmU3WmFUMGhjbzJpdy1MX2xJS0lMMm1CUVpHX0tNOHF2TTlCaGd2SXlEVEwxYi1fa1ljZUNSZzA2X0dRNk1TM1FfRkdsTVAtMGNwMA?oc=5"
     },
     {
-      "n": 22,
+      "n": 21,
       "title_en": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
       "source": "Yahoo Finance",
       "score": 8,
@@ -841,7 +833,7 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5"
     },
     {
-      "n": 23,
+      "n": 22,
       "title_en": "DocuSign Clears Its 52-Week High at $88.28, Up 3.53%",
       "source": "24/7 Wall St.",
       "score": 8,
@@ -849,7 +841,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGxueExneUJ6Q0hNOWFVRDk1M0hUYmVjZVNLT2ZSd2xyb2p6NGtrNkZXSzlvMXNfSWlGeDdmMFUzVTI4Y184V0JUazBFZlYtemEyUWo3enhGQ2RSVkU2WVVuelU3TDRBMjVpb1o2TVcyc1FkVnVxU3NLSDBmNXg1RzJDdmliZWhhUHdzNXBqemxXQQ?oc=5"
     },
     {
-      "n": 24,
+      "n": 23,
       "title_en": "C3.ai (AI) Falls to $6.73, Its Lowest Price in Over a Year",
       "source": "24/7 Wall St.",
       "score": 8,
@@ -857,7 +849,7 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemkyOE94NFMwMGdwQWF0T0FPcFc5dmpiTTBrQU9fWVdIeDRGTkJTc0tSZVZqOVRYYUpmOW1oR3U4Y01lVlE5WTJjTlRYOWRqSFpfdjIzYUVETmJYN2FOdUxVbTlwSzgyVTFkSU03UGNBZ21nbGtwTXJZNFctaC1WYWV5cFpnMzlWQnN2V05taXA5VTBJV3ZITnBsUjFPX3lrUWRjVzFuX3o4WWYxVXFyUWtGdGhuRVRFaDhDdlpqdDhhbjQ2UmJ4WE13?oc=5"
     },
     {
-      "n": 25,
+      "n": 24,
       "title_en": "Opendoor Technologies Hits New One-Year Low at $1.11 Per Share",
       "source": "24/7 Wall St.",
       "score": 8,
@@ -865,7 +857,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdi0zbDZuUHZlU2tEeXh4ZVctbEN4UTJFRDZFSTRwWEZJRmdqRUNSN1lYVVpibGZoUU5TTGoxb1FLN3F3MGllSm1CeGRKSDFUMUZ3VjNyeWNDTFBwdkVaMUNzTzQ1djZDOEVuQ19iYUZ1VVhXd0hRZjYtdWRRU1NoSDc4RFZaRjlMRUI3SkdHUHAtSzA1UUZFOU4za2hRd0NHV3h3?oc=5"
     },
     {
-      "n": 26,
+      "n": 25,
       "title_en": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
       "source": "Yahoo Finance",
       "score": 8,
@@ -873,15 +865,15 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2h6WnlUMTRNbkktMkdkRXJNN3RUSFpGSGluYUYzVVRSMExNbzJSWEQxSmVuVlpVLXJoQmsyVGtleDlUd21JS2FtdEFuZURyVWxwQkpvdGl6cDdPb3ZCTHVoWmRNZFNGS0JPNVVJVlJsQURSMUJsTVJfNkwxSl9MNnlGU01nUXBTcUtEU1I3LTFzV3VJdzNzR25OX0ZaRHJya09N?oc=5"
     },
     {
-      "n": 27,
+      "n": 26,
       "title_en": "OpenAI’s Revenue Stall Sinks the AI Trade, Wiping Out the S&P 500’s Weekly Gain",
       "source": "RealMoney Pro",
       "score": 8,
       "published_kst": "12/05 07:57",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjMzcjNEcHEyS2FXUEVGR2JsTzFqSlpTLXNUbzdjSDNIOV9IQWZPUENLSUxtMC03Y200Ylg2RVNQSXllX1ZHOFlLMW9jVkFzamhKRllyLXpwMVhiX09vU3pfTXdERzNueHFfM2VJb0NYMzA1UDJreHB0TWtoeVhTN0pPaGhTeDRKQ3dIczgxRWlCV0k3YUEzYWM2ZnFLZi02d0tmNUlzOXlLYkRaLWdDTVQzaGhSd21MQ1Fv?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR3dlckJGWDFKMmFhbGJ5UjFURVRud1JCWERYZzh1VXZoVy16dzdac0M0WHhOajVKcF8teUFzMUs4dEQ1VlZpVjZQYWtMVzJaYjFNREN6SFVpdVVSRFJWTTRoNjhxYXNhN1VoQ3BiR0tkdnZfRmxSb0NSTGVPRm5KelRhMTVQOHNKeF9GYkN6OFM0MGpBVEs3Uk84bE5BNWhuejl1elNUSlAzd1pzb2hnVFBCdFpYWHAxbm9Lc0pfSEVmQzg?oc=5"
     },
     {
-      "n": 28,
+      "n": 27,
       "title_en": "MOD Stock Soars After-Hours On $15B Samsung Buyout Report",
       "source": "Yahoo Finance",
       "score": 8,
@@ -889,12 +881,20 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQemJGa19YZG9OeHQtVEFVODFOdERLQ1dhRFUzdGZacURGa3RoejZrUHRJWUdZT3gteURORDZwcGJ5ZFEyNlJJUzRHVWRxWC1zM2dWWnJzRDFQU2g5bkhGdkdZMWUtQWcwZGZZb2RFdEtxZDVPNDNycFFCeVNQOFpnTVdUU25raXBVclVMQzJKMTltbHA0?oc=5"
     },
     {
-      "n": 29,
+      "n": 28,
       "title_en": "After-Hours Movers: MOD and JDZG Lead Postmarket Gainers; FTHM and RETO Slide",
       "source": "ChartMill",
       "score": 8,
       "published_kst": "12/05 07:00",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2plMlVTWHVTN2N0bXJRWVpZcW5qeklyUmFaSDktV2lLWldwSF9zbjdNOTR2VWNxSXNWek1WLU14ck95eV9VNllleHc0MkkyYmVxcWIyeFN6dzY1cGtDTnNkcTUxNU1aOE1Ub2pvRVBBeC1QM00yWWxMQ3NiYjdOTWUxX0xwN3RVMXNOUnBuWFJGaGlMQ0Y0bXhQdEFqYzh3T3NTLUVleGF2WWFWbmdaZjhjamk5Rm5wTXlwZVQ4eDYxc2pt?oc=5"
+    },
+    {
+      "n": 29,
+      "title_en": "A 63-Year-Old Who Bought 1,000 Seagate Shares at $257 Just Watched the AI Selloff Send It Down 6%. Here's What's Left of Her $292,000 Gain",
+      "source": "24/7 Wall St.",
+      "score": 8,
+      "published_kst": "12/05 05:05",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTHRZMWVoSDcwTVB0bVdjY1pJWENYS3Vsa0dtazM5LUxURFlEQ252UUJEd2luNzB5WXNvSnF3eVZXZmtKX1FCTzZmbGd5SVdJTTVjNWdBVzcwRmc2M2lZX0puandlX3VyVUpWb2xtUVJVZ2I0dG1vcUtoQUtZZ0FMSUZUUXJvMVhfX2JkZmNJSEZNNFF0VUwweVVhczFkS2Y0dEk3ZHNwMC1uX1owbGl5eTFUN204aVdDckotMVJQYXhGTFUxSDdoSTNlY3VjOHc4T0oxLTk0NDhBaVZwZkFjczZ6V3poODg4U0VkcGl1Q1lJdGsyZmNUTlBTWldMT3gxNXAtZQ?oc=5"
     },
     {
       "n": 30,
