@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-10 18:43",
+  "generated_kst": "2026-12-10 18:55",
   "us_session_date": "2026-12-09",
   "indices": [
     {
@@ -41,8 +41,8 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1321.24,
-      "chg_pct": 0.3,
+      "price": 1321.13,
+      "chg_pct": 0.29,
       "as_of": "2026-12-09"
     }
   ],
@@ -663,11 +663,11 @@
     },
     {
       "n": 5,
-      "title_en": "Samsung Electronics surges 5% and SK Hynix 6% following rally in U.S. semiconductor stocks",
-      "source": "재경일보",
+      "title_en": "Broadcom (AVGO) vs. Micron (MU): Which AI Chip Stock Looks Stronger After Broadcom’s Earnings Beat?",
+      "source": "TipRanks",
       "score": 17,
-      "published_kst": "12/10 10:55",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vMkF1MzlOMTg3N3pUdDlGSkxYcW5BMFRDR042NHdublR4VkxNMEprWTh2S0gtc2YtNDlFRnZQVjlJX0NLZXVTR2VpQ3N1aFJTVks0N3hjcHNhWVhaV1pXNGdn?oc=5"
+      "published_kst": "12/10 13:34",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTExvdnRyeHM0MTJxdDhBc0xkYzFDX3hUa3pwRy1PWXdWc1lsNWVjT3I0ZG9xeXQtcEJiOTZzY3FLNkZtdFRfZGVwSzRCZElTYjRrMVN6TFFYOFdlbkNQQzBtQko5VEJNT0lLOEZ2TFo1ajd3R2pDM0NVSGp1RmNaVlhFcDczeVZpWDZMM1ZVbVpRMU1IUHNLYURwMVJnTnNTcEFpMGxEMnVwdC1ONGxYci0xQzdUdzdiUmtQUmt3?oc=5"
     },
     {
       "n": 6,
@@ -751,6 +751,14 @@
     },
     {
       "n": 16,
+      "title_en": "Samsung Electronics surges 5% and SK Hynix 6% following rally in U.S. semiconductor stocks",
+      "source": "재경일보",
+      "score": 13,
+      "published_kst": "12/10 10:55",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vMkF1MzlOMTg3N3pUdDlGSkxYcW5BMFRDR042NHdublR4VkxNMEprWTh2S0gtc2YtNDlFRnZQVjlJX0NLZXVTR2VpQ3N1aFJTVks0N3hjcHNhWVhaV1pXNGdn?oc=5"
+    },
+    {
+      "n": 17,
       "title_en": "A Hawkish Fed, a Balanced Warsh and a Late Rally Leave the S&P 500 Flat",
       "source": "RealMoney Pro",
       "score": 13,
@@ -758,7 +766,7 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTZoSVd6aDRWZWZBLWd1TDF0aFV6TVdJODhHNWxDeHh5Tms2Slp3OFlhVW1IeGRCeWhRcXRSanBnZmFqRWZ0cUk5QThqcERIZ2NxSTZfeE1PTjBnNlMycWxUTWRISVFYUFRsS3RmT21FNGwzNkJlRk12Z0thN1FRVzVsZ0tGak1XVEFnV200RnU3UTJXN2RxbTZjc3o1aEVkLV9QWHVOeDhvanJ2ajFKMjFIR1ZXcl92Z3VZ?oc=5"
     },
     {
-      "n": 17,
+      "n": 18,
       "title_en": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
       "source": "Yahoo Finance",
       "score": 13,
@@ -766,23 +774,7 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXlzMW15bXJhTXhweVF5eXhHME5RaDNSaVBOT2JsMGotcGJzZXJKdkpCM2JaWjJBRk5OSUxMUldkM0tMMEtIbl9WRUFtTGNoaGVuTjJobFBXOEVWLXdYaGFTTEdORnpuOUdqS3JQNmQxNUttcVdUUFFnVGlnRGgwNjBRZjVmMnpnc25La2V5QXBVdTZ4RTlvaVZ2VQ?oc=5"
     },
     {
-      "n": 18,
-      "title_en": "Iran Offers Proposal Allowing Ships to Exit Oman Side of Hormuz Free of Attack, Source Says",
-      "source": "EnergyNow.com",
-      "score": 13,
-      "published_kst": "12/09 22:37",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkpiNms4aU92MG1WdER5UV9xVVNNUmRmN0dfVk1xQk5CeXlJTHIzZzQ1S2pfczBfZDRkT0kyOFVWWmk2MEtNb1B1ZzlGN3cyam80ejNpRURkU2hxSjhNTHg2bE15bktiNmsybkFWUzlQU0wzQU5pck9NdWlQVWMzMXpPWDI5akJWZHRmbkdHakt2V1p3aTFWcl9nSkpCRVlmRV9nZXFCaGdBZXRWb3dKQTFEQnU5YlhIWThwV1B3?oc=5"
-    },
-    {
       "n": 19,
-      "title_en": "Stock futures rise after Fed-day market reversal, CNBC reports",
-      "source": "Digg",
-      "score": 12,
-      "published_kst": "12/10 10:54",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PTWZnOHdaRjhUYW5ZTUNzbDViYURBTGFiQ0xhU1ZkU3hKcU1nVkd1RWVlbmFoeDJYTWRXZTdIWi1HXzdVSzNYVmtKbUl0YjVpeUE?oc=5"
-    },
-    {
-      "n": 20,
       "title_en": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
       "source": "Yahoo Finance",
       "score": 12,
@@ -790,15 +782,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5"
     },
     {
-      "n": 21,
-      "title_en": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes",
-      "source": "The National",
-      "score": 11,
-      "published_kst": "12/10 15:43",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlRQRk1fSi11LWMwdzZpZ2p3SXlHYnJla3ZjMkM5cC13TXJwdmdaSnNlU2dGZWoxYkJzU1oySlVMcUo0VldZTU15U21mOEV0czUwZWtmZ0ZyLUtITTN4SUdiOEl4MnFpa2Y2WlhqbTExTklrUDBnb1VZSUdaVnk1ZDhraGhpbTlmbnRlMS1UMGN0VlFTWnpablZzenJuRTBHTDNmcDhHcVNycUxwX3BIUm9VaEpJYlVMNG5yWg?oc=5"
-    },
-    {
-      "n": 22,
+      "n": 20,
       "title_en": "Dow futures plunge ahead of Fed decision: 5 things to know before Wall Street opens",
       "source": "TradingView",
       "score": 11,
@@ -806,7 +790,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaTB4Rk9hTmpMUFAwY2puQ0swZVlIZWU5NVZNbHRUV2ZlYVg3b0FXUk8tNDNobjNPM0xpemFoRzZLQ3BhMTlTdXZmXzBUcHAxbENSN0lIX1l6Rk5VRkZfVE9RaTNKQlNsbHJTSlI4LWxwRDJ5Q3RaSDlGcDNqckhIYzNWTlQ4ZWExbzJDc3lNY0NtbUxWakxxaDU5WGhienF1OTRESEVkZWhydmFxNzdQX0ZYVnRqZldpSGhFODF3N2dYLVlqMFdKMlZMeThFeE9wcTloS0d3?oc=5"
     },
     {
-      "n": 23,
+      "n": 21,
       "title_en": "Samsung, SK Hynix 2028 Net Profit Growth Seen Slowing Sharply as Estimates Slip",
       "source": "bloomingbit",
       "score": 10,
@@ -814,7 +798,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FWGFkT1BlWTJ0RmFWSnU4alpYel91RjFZb2tFZWNDUmlwczJZZXRabWtZUWpyT3U4THpKNmxZa3c2d29qWkp4cGphWUlIYmF1R21sQg?oc=5"
     },
     {
-      "n": 24,
+      "n": 22,
       "title_en": "For Samsung and SK hynix to Beat 'U.S. Rates': Memory Is Scarce, AI Investment Likely to Continue",
       "source": "뉴스1",
       "score": 10,
@@ -822,7 +806,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MZXdRRVV0RVFSeEU5bUEzRlJOWG12a0lZVUh3ZW9mdktrSU5jMDJEN3lzUUktWUFXSGVSMEwzdEU3aGtxYzFiOE1LWklIMXlpeC1Hbg?oc=5"
     },
     {
-      "n": 25,
+      "n": 23,
       "title_en": "LS Securities, Meritz Securities: \"Q1 Stock Market to Stay Rangebound; Gold Most Attractive Among Alternative Assets\"",
       "source": "BigGo Finance",
       "score": 10,
@@ -830,7 +814,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ITjEtaHpwdDZkaG9RY1huejBVTnFqSFVDb2tLb2FqSzR1elZTTVVac0JHTWxxVlVzbGxmRTFtZU16d09VUWlLSU5wYXMzTFlmRjg1UE1WOG5YMTh3YjhzTnhwNlpiWEU0dDRYZDdsUUVHMGwzd3c?oc=5"
     },
     {
-      "n": 26,
+      "n": 24,
       "title_en": "Why SK Hynix (SKHY) Is Rising in South Korea While Falling in U.S. Overnight Trading",
       "source": "TipRanks",
       "score": 10,
@@ -838,7 +822,7 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3lzOUxJdDVicGpHQkdpN2Y1bElKZGFCanBOTnhxbGZCbFV0ZG9rNVhvblFGWWtzLUVwRlB5VnNuSng5aFJ4Y3ZyTEw5YjBveVlzRFpxMWV6WFZUVU0xWGVHdDVVZnRLcFIxVzIydjZfS3Ffektlbl84WmdDM2xIYU5DdjdUOW5ocm1NVmI3ZFZ1aS1kZ1BydjR0M3Rrd2tIcU4tUzU0djBpZldtNkkyNg?oc=5"
     },
     {
-      "n": 27,
+      "n": 25,
       "title_en": "KOSPI holds gains as institutions buy, foreigners turn sellers",
       "source": "Aju Press",
       "score": 10,
@@ -846,7 +830,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJc08yWTZhdG5OMzBTNkhOZ3ppSzR0NlQyQndYOTZwMkFQMHFpcUN2ZDVnU0gtZ09neUFQWWF2WWtYYjRSX0EzWEYybWxRZ0d1Q3gzeEdCclJCa0k?oc=5"
     },
     {
-      "n": 28,
+      "n": 26,
       "title_en": "US urges shipowners to increase oil shipments through Strait of Hormuz - FT",
       "source": "Iran International",
       "score": 10,
@@ -854,7 +838,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ITmpTTWlQdVBMNkU4RmMxUW42YTUyUDlxWUhTVGx0WVBHNUFKMkoxb3VXV1RzVktOX3pqX1NwVUJkNVV5SVItZWJHUnVUaW4zN3c?oc=5"
     },
     {
-      "n": 29,
+      "n": 27,
       "title_en": "Iran war live: Oil prices reverse gains as US crude and fuel inventories rise",
       "source": "Arabian Business",
       "score": 10,
@@ -862,12 +846,28 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
     },
     {
-      "n": 30,
+      "n": 28,
       "title_en": "Petco Stock Is in the Doghouse, Dropping 24% on Wednesday",
       "source": "Yahoo Finance",
       "score": 10,
       "published_kst": "12/10 05:50",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWZCWTdpTEN4dkI0Q0dGaHJNVGVXRUZ6VG1WNDdpUElxSHh6NlpKeW13YUhBTW9JcWEzYjZGWXpuNnNveVhCdlN6SGZJM0pLakpqVXZvU0F4WV9mM0pQTXJlcXdkWlR5N0dXQXVfb2Q1TDRQTnZNMV9JWnlGS3REQklfMzZRSE1XUjNXUldIYUxESkNUVGptTy1BYmtMUQ?oc=5"
+    },
+    {
+      "n": 29,
+      "title_en": "NEWSLETTER: From the Gulf bureau: Nine months of war",
+      "source": "Reuters",
+      "score": 10,
+      "published_kst": "12/10 05:38",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbE1HS2lDTnhfWHdSTzZyaF95bzA3LV9MbzR5c1RyaW1jOVg2ZmtkZUpILUFmd1pkaVFmOTctSWRndllHblBiMElBZ0lLajVXZHZMT1hEZmc3bUU3TEZwcXZRS1JNZ0hKLS16aE5sQU8tMFk2bHY0N01WX2czS0cwOFJhNTJITXNs?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "source": "EnergyNow.com",
+      "score": 10,
+      "published_kst": "12/09 19:23",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
     }
   ],
   "earnings_calendar": [
