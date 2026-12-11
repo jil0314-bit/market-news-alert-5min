@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-11 19:52",
+  "generated_kst": "2026-12-11 19:55",
   "us_session_date": "2026-12-10",
   "indices": [
     {
@@ -41,8 +41,8 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1324.23,
-      "chg_pct": 0.54,
+      "price": 1323.58,
+      "chg_pct": 0.49,
       "as_of": "2026-12-10"
     }
   ],
@@ -677,14 +677,6 @@
     },
     {
       "n": 4,
-      "title_en": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
-      "source": "Yahoo Finance",
-      "score": 16,
-      "published_kst": "12/10 22:24",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEdTR2EyYWpIaUhndExfT0MwYVVOd21MQXVLWmZaYi1XdVNZUWZIeUpTVk1zUGpSWFVjbmIwcDBaNndidjc2MTEyaXJVWFU1MVZGeVNNRkZDOTZKbElSU08yNE5ZTW9kckdWczNWRUo1LUQ0dmpmSmRLX0FfNjQ0SzQ4NWxsQ1hjb3c5TXpQNkx2eGtNeG9zRWdkalppQQ?oc=5"
-    },
-    {
-      "n": 5,
       "title_en": "US Dollar Index tests 21-month high as CPI bolsters Fed outlook",
       "source": "www.tmgm.com",
       "score": 15,
@@ -692,12 +684,20 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObHVidEhiZnFEbUUybkRYMnBIamxTVV8xOW83VWdDQkgxNlJGMU83dXdmQXdEZU1lZEZHV0RtcUJXRzJETGFqNnR1OEk5NXhPc2xaZ2plYjlYTk9uWkl2WTlUdG51d0NjMlhiczNQQjNiWHI4SFFBR0ZJUTZUaGZnZEtTUlA0UlVaVFM0OHd6TDlEUlJFYXhSbG83dTUxQW02QXg1Q2xtOGxqT0ZNdUxOTDF0VkZDaWJtd3BrdVRob2k5cmVDMVNPag?oc=5"
     },
     {
-      "n": 6,
+      "n": 5,
       "title_en": "Oil Prices Fall Nearly 5% as US Congressional Vote and Israeli Leadership Change Reduce Geopolitical Risk Premium",
       "source": "Yahoo Finance",
       "score": 14,
       "published_kst": "12/11 19:02",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmVkUXluUHZUc0JZTnk4ck1DOVo5SVk5WmFvNmFqVWtQZ0tlbW1kWWFMS2NscHo0UEFPc1M4UDBlbXZ1cWtYZmgtc3RaTWY3XzdqS0dyb1VfaEZMbU5iczJyajZLUk9iTlFMem82ZHVMMWJ4WVN6MTZ5V205MGlGVEtPQXNRYXBw?oc=5"
+    },
+    {
+      "n": 6,
+      "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "source": "EnergyNow.com",
+      "score": 14,
+      "published_kst": "12/11 17:28",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
     },
     {
       "n": 7,
@@ -733,14 +733,6 @@
     },
     {
       "n": 11,
-      "title_en": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "source": "Yahoo Finance",
-      "score": 13,
-      "published_kst": "12/11 19:06",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
-    },
-    {
-      "n": 12,
       "title_en": "New York Chill Sparks Foreign Investor Exodus ... KOSPI Plunges More Than 5% [fn Market Close]",
       "source": "파이낸셜뉴스",
       "score": 13,
@@ -748,15 +740,15 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhcUEyU01TNk9GbTJOZFpxdGc3TjNVcDE3VlJsaGluQ0IwelFqN2xRQTA3c1BqbG1MRkVIX3c1S2E0NmJDZkd1ZmRZd193TnFwM1FZTnNlM0M?oc=5"
     },
     {
-      "n": 13,
-      "title_en": "South Korean stocks tumble over 4% as AI concerns, Fed tightening fears weigh",
-      "source": "The Economic Times",
+      "n": 12,
+      "title_en": "U.S. Stock Trend (December 11): Dow Plunges 1,586 Points, Nvidia Falls 5.46% Nearing Yearly Lows, AI Data Center Financ…",
+      "source": "深潮TechFlow",
       "score": 13,
-      "published_kst": "12/11 13:07",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYUFrT1lxVEVoWjBwYmxRa294SDJ5VUFJdUUyMVBfS3lrMWhBaFNkS01mTWhpUVFyQ2Qyd3dvZzNEdWR0Sm9hblRHaVBibDBCbWpNeVZZZDVXckl0UUtQY29pTno5cXc0VDhQRjNXdG5rOFdrZ3VLMW1WWU50eEwta0dBdzlOQUpqamNWX3RsRW5remRKcjR4YVRFQ0lKY2xKTTFZTWUzQ1BGQ3ZzdzM0MG9qNktUUEd6cDVyX2dfY0RNVmV5SUtMMEhqNmhvSThpdFF6YWJFNEJUTXpPLV9qTWsydklQTHPSAewBQVVfeXFMTllTclVLZUhMZG0wY1lvdWgwcUNKaGlnc1NSS0VaTE9CV0dfQkJabnhKUVNhdUJoYjNsQzlPR0E5NFE2UWpybzlHdm1CMzQ1ZkFDNkg4X2tORHhUei1feUJyVjNVQXR3X1NFY0xBVmptY2lpQkprcUh6LVhQN0FZQ0FVNjlQOVBsRFVRUW8yNHE1UnBGd1Y4WmdRZ1JfdEpCSXdkdlFpV05SdkU4b1V5enJxUDVkYmMwTmdVbGwycVFJYy1MQkZkbWJlSmdqUG9sTi1UV0FDLWZMN1FqMFlGdUxuUlVhQVNZZkV0SVM?oc=5"
+      "published_kst": "12/11 10:18",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanFuZVI4aDZoZmtyQVd4aGxLdDBHRFd5ZW9Idzl4VGZDbUJLNGZRcThBR2VyVlRPWF9MeHlRZFQ0VEt5R0kxd1JqUnB3WXNibUdFR3pmZUw5MVpwSDdxNnBIbE5OOENIaENxckZad0hqOHlleWszLVZ5R3VOV01wS3EwVGFDWTFyejZLLTZhVXRkdUUzZUFySlc0OG5QckYwckxVNjc1ZTU2YXpPT3FGRm9lQUEyTmJpU3U5ZGdSZ0NCV1Q4QVM0?oc=5"
     },
     {
-      "n": 14,
+      "n": 13,
       "title_en": "Gold plunges as hawkish Fed propels US Dollar higher",
       "source": "www.tmgm.com",
       "score": 12,
@@ -764,7 +756,7 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb1Zab3o4ZW4xUV9CblkxajFRNXUyR1FsMnhkRUdaUzZOZDVmNHhfRkZYVExPU28tdkpFTlZKZDJITGVKUE51aDVYTE5GZ0tZb2Y3c3JEM0tYU1JSVGo0WHluSW9CTXRxSUZ3eE9OOVh5NE4xMGR2aGdOb2ttVC14WGQzSU1CYjBwbzJENldZLW54Y0FtU0JpTGRDUThyR2xUYmgyMXdyVGZsS1AzdWdJY3NYQlhNRVZRS3c?oc=5"
     },
     {
-      "n": 15,
+      "n": 14,
       "title_en": "U.S. futures sink and global stocks are mixed after the Fed hikes rates",
       "source": "BNN Bloomberg",
       "score": 12,
@@ -772,15 +764,7 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa1FEc2ZmWU9zZGRYUFFmVTZTVkxoaWxmV3dJLTNzdy1IT29lSjA0RVI1eXAxbXNVZ01SN2c5SlB4TnluRjFycWp2cTY1cEhfMWcwT0lXR0dSREd2aTQ0VGtvVEJPZXpSbjJadTlsRE9zYmxmQXI3WTRrLVJvVVhSR0FqTXItc2FhcTBCSEY3aXZkTkozcTFoMkl0NVFTcE54MGJsLXZkYmdSM055ZkI4YXdicElaeFUz?oc=5"
     },
     {
-      "n": 16,
-      "title_en": "Wall Street Drops 3% on a Hawkish Fed and AI Funding Fears as Birkenstock (BIRK) Loses a Fifth of Its Value",
-      "source": "ChartMill",
-      "score": 11,
-      "published_kst": "12/11 17:45",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlNVZDNTVk96dkZTYmgzSW54T1liU1lvQ0Z5ZWxDdjMxUHZMcDRYNXdpVUZrSDZQMkRsZzFzbktJVVZ3aW8yTTBnT29hencwelcwOXAyMEJnWDlYWnh4WHE2dFREOHVwbEd2R0RjR3BiZmNGQk1QUjFxb3hBZTJpTUNiRjUxUnA0emwybDVVenBiSUVtc2Z6QkhaMHQ1ejBC?oc=5"
-    },
-    {
-      "n": 17,
+      "n": 15,
       "title_en": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns",
       "source": "TipRanks",
       "score": 10,
@@ -788,7 +772,7 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmVOTTRNY0t5VUhLMVlqUzF5N29iVjAtT3lWWHg1UUFNeWpOb2FGM0tkQ2N5NjEzTy1YaDVmbkJfbTNMckpYTVVsQ0Z1NWY5b01yNkRmOWpqS1BYSzZHamxkUUZBeEw4NDM5UUlZTi1RR3h5cnoxaldDaVZPb0hydXdXQ3VDbGpVWUhkeXRCTHAyRkhrSzctRDhjUkVTU3pmN3BrZkQ3VXhRWGxMNnlMeGNMWW1JSW5LdGllVWZB?oc=5"
     },
     {
-      "n": 18,
+      "n": 16,
       "title_en": "AI Funding Concerns Hit Japan and South Korea Stocks; Kospi Falls Over 5%, SK Hynix and Kioxia Drop Over 8%",
       "source": "TradingKey",
       "score": 10,
@@ -796,7 +780,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUZLSHY3cTRUVWRid3BWTW4xdFdZRnZPVFZDblJRYnlVMVN2cXZvbGFNUUZlbmdNRkY0ZUFkdm81aDdsREhTeFktXzl6RjgtdnFIX2kwQVh5b00tMk1ySjFLMk1WU25iNmFQUUlTSVdTQ3kwazZ4Vk83b2FvdHdfSUtib3JBOWNLYUlhQzkyRjJuOWk1eldRTnlrMDBXTHN5NDhneFpBREZkY1VGc0N4M1hnM2RCVTh2cm1jNXZuay1iS1E4OFliTUJYOTQtS0NlUnNYVE9n?oc=5"
     },
     {
-      "n": 19,
+      "n": 17,
       "title_en": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
       "source": "TradingView",
       "score": 10,
@@ -804,7 +788,7 @@
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLW9GeHF5a0VYaHlVTURWUmQxWUNxc0JKZXlGZjJzMmtYclFjeVlLb0hOaEE5YUhsN3VVaXhweWZ1S05SODhYY1ZGOFljY01ScENkcUxpUndxSG5BSndBZ2pDT3JYNFZ6c1FpTHpmQjBiT2JmTTNTSkY3dVY2Z1RCUDdrcEFqNHpVVmt2Wm5jM2V6RU5SeXdhMExfenNhY2ZiYVFoc0lEZlBRaXRwS01PTzJWRHVtOFZ0SkVKSGpGWFNfV1REc3FjdmNxU3llVGxPaHVzY1ZsNmt6RHBOUzdEZmluTUxRZlcy?oc=5"
     },
     {
-      "n": 20,
+      "n": 18,
       "title_en": "Dolphin Daily | More AI Supply-Chain Scares: Nvidia Flags Risks, US Stocks Drop 3%",
       "source": "Longbridge",
       "score": 10,
@@ -812,7 +796,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Wk1DcXZMT25TeUtGS2hZb3hOT1FDdFdOcUVTdkNCOHU1bEtDTXBaYzhBUm04ME5uTE1pRzFPNURKbnRiYXFVZk1pdnB2eExmUDRjbU5zajE0TEk?oc=5"
     },
     {
-      "n": 21,
+      "n": 19,
       "title_en": "Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade",
       "source": "EnergyNow",
       "score": 10,
@@ -820,7 +804,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0dobWFMMG9yT29rOFBobWVVVkk1XzJaN0JtVWMzMHZiQmphdEk4d2JSb2xDMG1oODhzVW9BbGVOYVBISFRKd0p1QWMxUkItcmFmaGhIbTB6aWtaUzlsWFVhSHIxQ3lhZmlEQl9nZGxKT1dCcGFnUm90eWtlaE1YRGpsUG14VVNzbWpiLTR0SGgybVFWay0w?oc=5"
     },
     {
-      "n": 22,
+      "n": 20,
       "title_en": "Anthropic IPO: Impact on Amazon, Google & Nvidia Stocks",
       "source": "www.equiti.com",
       "score": 10,
@@ -828,7 +812,7 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3VEREZZcnNIU0FLaDhXR1ZZRUI3SnZ0V1NBbUR6dXpPWXlYaWtZeTZJY01tQVh3TjUzYWhWeUwzQkFwckEwMmFnR2JmbHVqSWdmT2JoN1d2cmxyMVNOa1NjUVd0VDROVnlfNW5TVDNSWnA5SThIYzlQR2ltU0hyRTZiblZtTjdtbmw1c3NRVUNVcTdsRlNZMW16TjJxYWx2Y3c?oc=5"
     },
     {
-      "n": 23,
+      "n": 21,
       "title_en": "Chip Stocks Micron, Marvell, Intel, and SanDisk Are Falling in Pre-Market Despite Strong TSMC and Broadcom Results. Here’s Why",
       "source": "TipRanks",
       "score": 10,
@@ -836,7 +820,15 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTk5bEl5NWpFbnpYYmptdHlqdU1YeXI4RjZ5N1MyRTZRTXM5MTR5T1FwVzk4Y1ZNQmN6YzFzUC1UMXJlYjFLLWU3VFFVaHdaWFZRSlNyNDBVVTY2QVhJT0tTOVJPVVM1SC0zanQ3Q3Z6SkwzWWxCY2JjVm44NTlFU2xZcmJKWmJDNEdsNDMyeVlFMVlOREtUYUVwdHNlcEJDcHNsZXNXeWc1UjVFOGV3TUszN1BiQkNMN01PWGw0MFZTTzl2?oc=5"
     },
     {
-      "n": 24,
+      "n": 22,
+      "title_en": "KOSPI Plunges Into 4% Range, Threatening 5,100 Level; Foreign Investors Net Sell 1 Trillion KRW",
+      "source": "뉴스1",
+      "score": 9,
+      "published_kst": "12/11 11:15",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pd2Y0eF9qc3c5SW1QUk5JUUxoNlRFRU9WQVZHZ1RZeS1hMEtpRVRSdExPaUZrV2JDakpxdUZFUVB5aGVSZi1XXy1MRzZ3RlJzS0JWdw?oc=5"
+    },
+    {
+      "n": 23,
       "title_en": "KOSPI Plunges 4%, Triggers Sell-Side Circuit Breaker; AI Funding Crunch Slams Samsung Electronics, SK Hynix",
       "source": "BigGo Finance",
       "score": 9,
@@ -844,7 +836,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nVmxhbVdZQTZLRG5KdWpZLTJ1TjV0bE1IdVhmQlhjVU1XWGhacXJqSDFOVk8tdHlwNXUyemNWTHZSUVN6eVZDaFhySUZFZU9oZEFtVmtJNXZsUFh5bER5X2lMZGg3QnZfMy10UjhiNkwwekZJZHc?oc=5"
     },
     {
-      "n": 25,
+      "n": 24,
       "title_en": "KOSPI plunges more than 4 percent, triggers sell sidecar within 7 minutes",
       "source": "디지털투데이",
       "score": 9,
@@ -852,15 +844,7 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzIyRzJKNnFHQnlQcE9OTkp2bkpWZ0RZRUF4WG1DNkQxeTd3UXhlZTBjNWgya2RvN0hHd1U5UDlsLWtYbDc0NGdma0pKT2pPQ0NJQ0JjQ05Ca0lNNk0ydlpBaXA5YnctMGczd0hCZG5QQWJXTWhpcVFXOXZqN3NOYlFjdVA3dDM5aUYyRnRJWGY5OFBOWEtWWUpCN3ZqUzlWME1DYWd4OTd0ck44WGpWWV8xQTlBQXhyZXc?oc=5"
     },
     {
-      "n": 26,
-      "title_en": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
-      "source": "Yahoo Finance",
-      "score": 9,
-      "published_kst": "12/11 07:15",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjhVRmF2ejhtWUtGSXhFeFdxOGsxX0tiVW1taGt4Vi1YdnIzLTVBcHMycW5oY1FMTmdXUnJYQUJJa29SQ0VDUFZRelY1WXNGQmRHZ1oxbG04S2ZSN0h2VjFvWUM0YXB2STNNY0RaUERYZjVSM0FyR0hVWGE5T3ZuUlJPNVNEdWVxdG0zSnU4WmxhdXNp?oc=5"
-    },
-    {
-      "n": 27,
+      "n": 25,
       "title_en": "SMH Stock Drops 3.23% as Semiconductor ETF Falls 37%",
       "source": "JournalArta",
       "score": 9,
@@ -868,7 +852,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFpLRlRBSFV5bHdRblVpOEMwNzBELUZpS3oxRV9yNm1XaGdqbHZQdHc4QmZSZUx1TGdDUkZiMWVYNlppT29abUg4QU56QXQ0WVRLSkluVWNiN2VkaDh5WnFEUjV5YnRhMi1aQlZuYWVxTlJuYktIYTdoTDJLY3dRZTVkZTBwYjZKaG1va2s4eGN0T3dQSnd1dm1n?oc=5"
     },
     {
-      "n": 28,
+      "n": 26,
       "title_en": "Dollar Rallies on the Prospects of More Fed Rate Hikes",
       "source": "TradingView",
       "score": 9,
@@ -876,7 +860,7 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFEwSFRNdEp6WWRHYUdvX2VaMUVkR0Uyald1cWZnSE9pSGxCdDVVRHRrRzBDTkhSN3Nqb01uWjRLaVNNd1FySmloNGhKWDVpOXF2cEMwV2tsNGJvWU9HeEMyaHJyMGM1WHVaUGp4dkVMUWFyX0swZGVCTi14Q0pJSnBfcFhBd1UzTmZxOVUzUVM3UzU5MGhYeE1xUEV0eHVHbzJoajkzYTB4aXh6alhwSDg4UQ?oc=5"
     },
     {
-      "n": 29,
+      "n": 27,
       "title_en": "Risk Appetite Constrained: Asia-Pacific Stocks Surge Then…",
       "source": "Longbridge",
       "score": 9,
@@ -884,19 +868,34 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPaXZza0tvcEtqRE84YW9fM2twTW8wYWxrSGNVOEk0OHlRRVp2TEZNMTJ0WUxBWHlMY2cyRnd4RDJvdFVpaUxjUTZkdnpYUWRvdmc?oc=5"
     },
     {
-      "n": 30,
-      "title_en": "Biggest stock movers Friday: SFIX, PL, and more",
-      "source": "Seeking Alpha",
+      "n": 28,
+      "title_en": "Dow Plunges 1,586 Points, Nasdaq Sinks 3% as AI Infrastructure Financing Warning Sparks Chip Stock Selloff",
+      "source": "BigGo Finance",
       "score": 8,
-      "published_kst": "12/11 18:02",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zUUhkeHhTZUk1RmpYdUdpU2VMWnZUWEJVbXNsTXotVGRTSTg1TU9vbUg3UTNIMFk4TEI2ZmV3ZzViYmpYd0N3c3JrU2tFS0NYWUh4b3FRNnNMdTFHQnVQMk9EUlNpeUd4Y0RTWkdZeEFzdE0?oc=5"
+      "published_kst": "12/11 08:56",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TRDNrdjh4WGNrd2U0V1ZXZXBaLTloeFo2SEtpNUVNTmJ2YXoyNldYTkpYUkU4X3pYZ25OMXRHNDRuWkRKWkJ2MUF1VnRyVDctb3FBcDlQSndTcjZlQlh4NFl3aEdBQWxEcmFVZzh4M3ktQzBvNkE?oc=5"
+    },
+    {
+      "n": 29,
+      "title_en": "US Stocks Plunge, Dow Falls More Than 1,000 Points at One Stage as AI Data Center Funding Woes Hit Tech Shares",
+      "source": "BigGo Finance",
+      "score": 8,
+      "published_kst": "12/11 06:55",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wR0RGWnhGeWtURF8xejRnVkljTEczSWNUSDB4YjY2TGNwXzZJcnRGWUUyZW1hdDVUeGJxaklrMG9kZXcydVJKbnR1cTZKMV96ck5GS2FJS090TF9qS2dxYmFxREZtZmVsUWs4MVZ3NXU1UXQyLXc?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "AI Financing Stalls, Rate-Hike Fears Loom: Dow Plunges More Than 1,000 Points Intraday, Taiwan Futures Night Session Tumbles",
+      "source": "BigGo Finance",
+      "score": 8,
+      "published_kst": "12/11 01:25",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4ta2NOczJac1ZWUEV1TGk0bWhocjBZeERIN0VGcGV3d0JacTlZZVRHYUJzLUpLSHN1NDJPaGVqUWpJV01rbm80blk0c0NOaTlrMjEyYWJwbzRiYjhmX0htb0RiczZuaUFoNTlmTFVwTDVLbDBDREE?oc=5"
     }
   ],
   "earnings_calendar": [],
   "korea_points_rule_based": [
     "필라델피아 반도체 약세: 국내 반도체 시가와 외국인 선물 방향 경계",
     "나스닥 변동 확대: 국내 성장주·코스닥·선물 갭 출발 가능성 점검",
-    "원·달러 상승: 외국인 현·선물 수급과 수입 원가 민감 업종 확인",
     "미국 AI·반도체 감시군 동반 약세: 국내 반도체 추격매수보다 지지 확인 우선"
   ]
 }
