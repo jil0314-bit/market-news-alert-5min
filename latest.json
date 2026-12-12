@@ -1,902 +1,899 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-11 20:06",
-  "us_session_date": "2026-12-10",
+  "generated_kst": "2026-12-12 20:00",
+  "us_session_date": "2026-12-11",
   "indices": [
     {
       "name": "나스닥 종합",
       "symbol": "^IXIC",
-      "price": 23334.34,
-      "chg_pct": -3.03,
-      "as_of": "2026-12-10"
+      "price": 23587.96,
+      "chg_pct": 1.09,
+      "as_of": "2026-12-11"
     },
     {
       "name": "다우",
       "symbol": "^DJI",
-      "price": 49148.59,
-      "chg_pct": -3.13,
-      "as_of": "2026-12-10"
+      "price": 48993.88,
+      "chg_pct": -0.31,
+      "as_of": "2026-12-11"
     },
     {
       "name": "S&P500",
       "symbol": "^GSPC",
-      "price": 7046.57,
-      "chg_pct": -2.91,
-      "as_of": "2026-12-10"
+      "price": 7066.17,
+      "chg_pct": 0.28,
+      "as_of": "2026-12-11"
     },
     {
       "name": "필라델피아 반도체",
       "symbol": "^SOX",
-      "price": 8794.95,
-      "chg_pct": -4.69,
-      "as_of": "2026-12-10"
+      "price": 9167.84,
+      "chg_pct": 4.24,
+      "as_of": "2026-12-11"
+    },
+    {
+      "name": "VIX 공포지수",
+      "symbol": "^VIX",
+      "price": 23.25,
+      "chg_pct": -11.36,
+      "as_of": "2026-12-11"
     },
     {
       "name": "미국 10년물",
       "symbol": "^TNX",
-      "price": 4.93,
-      "chg_pct": -0.16,
-      "as_of": "2026-12-10"
+      "price": 4.88,
+      "chg_pct": -0.93,
+      "as_of": "2026-12-11"
+    },
+    {
+      "name": "달러인덱스",
+      "symbol": "DX-Y.NYB",
+      "price": 105.51,
+      "chg_pct": -0.15,
+      "as_of": "2026-12-11"
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "price": 77.2,
+      "chg_pct": -5.75,
+      "as_of": "2026-12-11"
     },
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1324.39,
-      "chg_pct": 0.55,
-      "as_of": "2026-12-10"
+      "price": 1323.7,
+      "chg_pct": -0.17,
+      "as_of": "2026-12-11"
     }
   ],
   "sectors": [
     {
-      "sector": "제약바이오",
-      "avg": -1.99,
-      "up": 1,
-      "down": 9,
-      "count": 10,
-      "expected_count": 10,
-      "top": [
-        "애브비 +0.5%",
-        "화이자 -1.1%",
-        "길리어드 -1.3%"
-      ],
-      "worst": "모더나 -4.7%"
-    },
-    {
-      "sector": "AI·빅테크",
-      "avg": -3.73,
-      "up": 0,
-      "down": 11,
-      "count": 11,
-      "expected_count": 11,
-      "top": [
-        "메타 -0.3%",
-        "테슬라 -0.3%",
-        "아마존 -3.0%"
-      ],
-      "worst": "델 -6.8%"
-    },
-    {
-      "sector": "광통신",
-      "avg": -5.16,
-      "up": 0,
-      "down": 6,
-      "count": 6,
-      "expected_count": 6,
-      "top": [
-        "코히런트 -0.7%",
-        "파브리넷 -3.2%",
-        "POET테크 -3.5%"
-      ],
-      "worst": "시에나 -11.6%"
-    },
-    {
       "sector": "반도체",
-      "avg": -5.48,
-      "up": 1,
-      "down": 11,
+      "avg": 3.55,
+      "up": 12,
+      "down": 0,
       "count": 12,
       "expected_count": 12,
       "top": [
-        "브로드컴 +2.0%",
-        "ASML -4.8%",
-        "TSMC -5.0%"
+        "브로드컴 +8.7%",
+        "ASML +5.3%",
+        "어플라이드머티리얼즈 +4.4%"
       ],
-      "worst": "어플라이드머티리얼즈 -8.9%"
+      "worst": "엔비디아 +1.6%"
+    },
+    {
+      "sector": "광통신",
+      "avg": 3.12,
+      "up": 5,
+      "down": 0,
+      "count": 6,
+      "expected_count": 6,
+      "top": [
+        "코히런트 +7.0%",
+        "시에나 +4.0%",
+        "루멘텀 +4.0%"
+      ],
+      "worst": "POET테크 +0.0%"
     },
     {
       "sector": "메모리",
-      "avg": -6.14,
-      "up": 0,
-      "down": 4,
+      "avg": 2.55,
+      "up": 4,
+      "down": 0,
       "count": 4,
       "expected_count": 4,
       "top": [
-        "마이크론 -4.0%",
-        "웨스턴디지털 -5.8%",
-        "씨게이트 -6.2%"
+        "마이크론 +6.6%",
+        "웨스턴디지털 +2.4%",
+        "씨게이트 +1.0%"
       ],
-      "worst": "샌디스크 -8.6%"
+      "worst": "샌디스크 +0.2%"
+    },
+    {
+      "sector": "전력전선",
+      "avg": -0.35,
+      "up": 3,
+      "down": 3,
+      "count": 6,
+      "expected_count": 7,
+      "top": [
+        "버티브 +1.1%",
+        "파월인더스트리 +1.0%",
+        "이튼 +0.1%"
+      ],
+      "worst": "넥스트에라 -2.9%"
+    },
+    {
+      "sector": "제약바이오",
+      "avg": -0.45,
+      "up": 4,
+      "down": 6,
+      "count": 10,
+      "expected_count": 10,
+      "top": [
+        "리제네론 +0.5%",
+        "일라이릴리 +0.4%",
+        "노보노디스크 +0.2%"
+      ],
+      "worst": "길리어드 -1.9%"
+    },
+    {
+      "sector": "AI·빅테크",
+      "avg": -1.32,
+      "up": 4,
+      "down": 7,
+      "count": 11,
+      "expected_count": 11,
+      "top": [
+        "메타 +5.9%",
+        "아마존 +1.0%",
+        "아리스타 +0.8%"
+      ],
+      "worst": "델 -8.8%"
+    },
+    {
+      "sector": "원전",
+      "avg": -1.91,
+      "up": 1,
+      "down": 7,
+      "count": 8,
+      "expected_count": 8,
+      "top": [
+        "카메코 +1.5%",
+        "BWX테크 -0.3%",
+        "나노뉴클리어 -1.3%"
+      ],
+      "worst": "비스트라 -4.7%"
     },
     {
       "sector": "양자",
-      "avg": -6.17,
+      "avg": -3.99,
       "up": 0,
       "down": 5,
       "count": 5,
       "expected_count": 5,
       "top": [
-        "아르킷퀀텀 -5.2%",
-        "리게티 -5.7%",
-        "퀀텀컴퓨팅 -6.0%"
+        "퀀텀컴퓨팅 -1.1%",
+        "아이온큐 -3.4%",
+        "리게티 -3.7%"
       ],
-      "worst": "디웨이브 -7.3%"
-    },
-    {
-      "sector": "원전",
-      "avg": -6.42,
-      "up": 0,
-      "down": 8,
-      "count": 8,
-      "expected_count": 8,
-      "top": [
-        "콘스텔레이션 -3.8%",
-        "비스트라 -4.0%",
-        "카메코 -5.0%"
-      ],
-      "worst": "뉴스케일파워 -9.4%"
-    },
-    {
-      "sector": "전력전선",
-      "avg": -6.82,
-      "up": 0,
-      "down": 6,
-      "count": 6,
-      "expected_count": 7,
-      "top": [
-        "넥스트에라 -2.9%",
-        "이튼 -4.9%",
-        "콴타서비스 -6.5%"
-      ],
-      "worst": "파월인더스트리 -12.0%"
+      "worst": "디웨이브 -6.5%"
     }
   ],
   "stocks": [
     {
       "name": "엔비디아",
       "symbol": "NVDA",
-      "price": 125.57,
-      "chg_pct": -5.46,
-      "as_of": "2026-12-10"
+      "price": 127.53,
+      "chg_pct": 1.56,
+      "as_of": "2026-12-11"
     },
     {
       "name": "AMD",
       "symbol": "AMD",
-      "price": 407.45,
-      "chg_pct": -6.94,
-      "as_of": "2026-12-10"
+      "price": 420.28,
+      "chg_pct": 3.15,
+      "as_of": "2026-12-11"
     },
     {
       "name": "브로드컴",
       "symbol": "AVGO",
-      "price": 322.66,
-      "chg_pct": 1.99,
-      "as_of": "2026-12-10"
+      "price": 350.8,
+      "chg_pct": 8.72,
+      "as_of": "2026-12-11"
     },
     {
       "name": "TSMC",
       "symbol": "TSM",
-      "price": 324.26,
-      "chg_pct": -5.03,
-      "as_of": "2026-12-10"
+      "price": 330.97,
+      "chg_pct": 2.07,
+      "as_of": "2026-12-11"
     },
     {
       "name": "ASML",
       "symbol": "ASML",
-      "price": 1247.01,
-      "chg_pct": -4.75,
-      "as_of": "2026-12-10"
+      "price": 1313.11,
+      "chg_pct": 5.3,
+      "as_of": "2026-12-11"
     },
     {
       "name": "퀄컴",
       "symbol": "QCOM",
-      "price": 151.96,
-      "chg_pct": -5.6,
-      "as_of": "2026-12-10"
+      "price": 155.65,
+      "chg_pct": 2.43,
+      "as_of": "2026-12-11"
     },
     {
       "name": "인텔",
       "symbol": "INTC",
-      "price": 53.28,
-      "chg_pct": -7.42,
-      "as_of": "2026-12-10"
+      "price": 54.65,
+      "chg_pct": 2.57,
+      "as_of": "2026-12-11"
     },
     {
       "name": "ARM",
       "symbol": "ARM",
-      "price": 152.12,
-      "chg_pct": -5.6,
-      "as_of": "2026-12-10"
+      "price": 156.95,
+      "chg_pct": 3.18,
+      "as_of": "2026-12-11"
     },
     {
       "name": "마벨",
       "symbol": "MRVL",
-      "price": 145.17,
-      "chg_pct": -5.66,
-      "as_of": "2026-12-10"
+      "price": 148.86,
+      "chg_pct": 2.54,
+      "as_of": "2026-12-11"
     },
     {
       "name": "램리서치",
       "symbol": "LRCX",
-      "price": 177.87,
-      "chg_pct": -7.22,
-      "as_of": "2026-12-10"
+      "price": 182.15,
+      "chg_pct": 2.41,
+      "as_of": "2026-12-11"
     },
     {
       "name": "어플라이드머티리얼즈",
       "symbol": "AMAT",
-      "price": 296.9,
-      "chg_pct": -8.92,
-      "as_of": "2026-12-10"
+      "price": 309.87,
+      "chg_pct": 4.37,
+      "as_of": "2026-12-11"
     },
     {
       "name": "KLA",
       "symbol": "KLAC",
-      "price": 136.25,
-      "chg_pct": -5.12,
-      "as_of": "2026-12-10"
+      "price": 142.1,
+      "chg_pct": 4.29,
+      "as_of": "2026-12-11"
     },
     {
       "name": "마이크론",
       "symbol": "MU",
-      "price": 709.77,
-      "chg_pct": -3.97,
-      "as_of": "2026-12-10"
+      "price": 756.75,
+      "chg_pct": 6.62,
+      "as_of": "2026-12-11"
     },
     {
       "name": "웨스턴디지털",
       "symbol": "WDC",
-      "price": 296.74,
-      "chg_pct": -5.83,
-      "as_of": "2026-12-10"
+      "price": 303.89,
+      "chg_pct": 2.41,
+      "as_of": "2026-12-11"
     },
     {
       "name": "씨게이트",
       "symbol": "STX",
-      "price": 504.57,
-      "chg_pct": -6.2,
-      "as_of": "2026-12-10"
+      "price": 509.54,
+      "chg_pct": 0.98,
+      "as_of": "2026-12-11"
     },
     {
       "name": "샌디스크",
       "symbol": "SNDK",
-      "price": 85.43,
-      "chg_pct": -8.55,
-      "as_of": "2026-12-10"
+      "price": 85.59,
+      "chg_pct": 0.19,
+      "as_of": "2026-12-11"
     },
     {
       "name": "코히런트",
       "symbol": "COHR",
-      "price": 239.19,
-      "chg_pct": -0.65,
-      "as_of": "2026-12-10"
+      "price": 255.83,
+      "chg_pct": 6.96,
+      "as_of": "2026-12-11"
     },
     {
       "name": "루멘텀",
       "symbol": "LITE",
-      "price": 552.6,
-      "chg_pct": -5.15,
-      "as_of": "2026-12-10"
+      "price": 574.78,
+      "chg_pct": 4.01,
+      "as_of": "2026-12-11"
     },
     {
       "name": "어플라이드옵토",
       "symbol": "AAOI",
-      "price": 34.46,
-      "chg_pct": -6.92,
-      "as_of": "2026-12-10"
+      "price": 34.99,
+      "chg_pct": 1.54,
+      "as_of": "2026-12-11"
     },
     {
       "name": "시에나",
       "symbol": "CIEN",
-      "price": 233.57,
-      "chg_pct": -11.61,
-      "as_of": "2026-12-10"
+      "price": 243.01,
+      "chg_pct": 4.04,
+      "as_of": "2026-12-11"
     },
     {
       "name": "파브리넷",
       "symbol": "FN",
-      "price": 325.8,
-      "chg_pct": -3.2,
-      "as_of": "2026-12-10"
+      "price": 332.9,
+      "chg_pct": 2.18,
+      "as_of": "2026-12-11"
     },
     {
       "name": "POET테크",
       "symbol": "POET",
       "price": 3.91,
-      "chg_pct": -3.46,
-      "as_of": "2026-12-10"
+      "chg_pct": 0.0,
+      "as_of": "2026-12-11"
     },
     {
       "name": "일라이릴리",
       "symbol": "LLY",
-      "price": 1369.98,
-      "chg_pct": -2.68,
-      "as_of": "2026-12-10"
+      "price": 1374.86,
+      "chg_pct": 0.36,
+      "as_of": "2026-12-11"
     },
     {
       "name": "노보노디스크",
       "symbol": "NVO",
-      "price": 40.57,
-      "chg_pct": -2.26,
-      "as_of": "2026-12-10"
+      "price": 40.67,
+      "chg_pct": 0.25,
+      "as_of": "2026-12-11"
     },
     {
       "name": "화이자",
       "symbol": "PFE",
-      "price": 28.05,
-      "chg_pct": -1.13,
-      "as_of": "2026-12-10"
+      "price": 27.82,
+      "chg_pct": -0.82,
+      "as_of": "2026-12-11"
     },
     {
       "name": "머크",
       "symbol": "MRK",
-      "price": 139.48,
-      "chg_pct": -1.71,
-      "as_of": "2026-12-10"
+      "price": 139.17,
+      "chg_pct": -0.22,
+      "as_of": "2026-12-11"
     },
     {
       "name": "애브비",
       "symbol": "ABBV",
-      "price": 293.04,
-      "chg_pct": 0.51,
-      "as_of": "2026-12-10"
+      "price": 290.78,
+      "chg_pct": -0.77,
+      "as_of": "2026-12-11"
     },
     {
       "name": "암젠",
       "symbol": "AMGN",
-      "price": 471.67,
-      "chg_pct": -2.13,
-      "as_of": "2026-12-10"
+      "price": 472.32,
+      "chg_pct": 0.14,
+      "as_of": "2026-12-11"
     },
     {
       "name": "모더나",
       "symbol": "MRNA",
-      "price": 238.7,
-      "chg_pct": -4.66,
-      "as_of": "2026-12-10"
+      "price": 235.11,
+      "chg_pct": -1.5,
+      "as_of": "2026-12-11"
     },
     {
       "name": "리제네론",
       "symbol": "REGN",
-      "price": 1035.6,
-      "chg_pct": -1.56,
-      "as_of": "2026-12-10"
+      "price": 1041.1,
+      "chg_pct": 0.53,
+      "as_of": "2026-12-11"
     },
     {
       "name": "버텍스",
       "symbol": "VRTX",
-      "price": 524.58,
-      "chg_pct": -3.05,
-      "as_of": "2026-12-10"
+      "price": 521.38,
+      "chg_pct": -0.61,
+      "as_of": "2026-12-11"
     },
     {
       "name": "길리어드",
       "symbol": "GILD",
-      "price": 169.39,
-      "chg_pct": -1.27,
-      "as_of": "2026-12-10"
+      "price": 166.23,
+      "chg_pct": -1.87,
+      "as_of": "2026-12-11"
     },
     {
       "name": "GE버노바",
       "symbol": "GEV",
-      "price": 691.76,
-      "chg_pct": -6.71,
-      "as_of": "2026-12-10"
+      "price": 684.93,
+      "chg_pct": -0.99,
+      "as_of": "2026-12-11"
     },
     {
       "name": "이튼",
       "symbol": "ETN",
-      "price": 319.93,
-      "chg_pct": -4.94,
-      "as_of": "2026-12-10"
+      "price": 320.37,
+      "chg_pct": 0.14,
+      "as_of": "2026-12-11"
     },
     {
       "name": "콴타서비스",
       "symbol": "PWR",
-      "price": 598.57,
-      "chg_pct": -6.52,
-      "as_of": "2026-12-10"
+      "price": 596.07,
+      "chg_pct": -0.42,
+      "as_of": "2026-12-11"
     },
     {
       "name": "버티브",
       "symbol": "VRT",
-      "price": 170.46,
-      "chg_pct": -7.87,
-      "as_of": "2026-12-10"
+      "price": 172.29,
+      "chg_pct": 1.07,
+      "as_of": "2026-12-11"
     },
     {
       "name": "파월인더스트리",
       "symbol": "POWL",
-      "price": 147.35,
-      "chg_pct": -11.98,
-      "as_of": "2026-12-10"
+      "price": 148.78,
+      "chg_pct": 0.97,
+      "as_of": "2026-12-11"
     },
     {
       "name": "넥스트에라",
       "symbol": "NEE",
-      "price": 82.43,
-      "chg_pct": -2.92,
-      "as_of": "2026-12-10"
+      "price": 80.04,
+      "chg_pct": -2.9,
+      "as_of": "2026-12-11"
     },
     {
       "name": "콘스텔레이션",
       "symbol": "CEG",
-      "price": 233.16,
-      "chg_pct": -3.78,
-      "as_of": "2026-12-10"
+      "price": 225.93,
+      "chg_pct": -3.1,
+      "as_of": "2026-12-11"
     },
     {
       "name": "비스트라",
       "symbol": "VST",
-      "price": 131.62,
-      "chg_pct": -3.96,
-      "as_of": "2026-12-10"
+      "price": 125.45,
+      "chg_pct": -4.69,
+      "as_of": "2026-12-11"
     },
     {
       "name": "뉴스케일파워",
       "symbol": "SMR",
-      "price": 2.78,
-      "chg_pct": -9.45,
-      "as_of": "2026-12-10"
+      "price": 2.74,
+      "chg_pct": -1.44,
+      "as_of": "2026-12-11"
     },
     {
       "name": "오클로",
       "symbol": "OKLO",
-      "price": 18.4,
-      "chg_pct": -6.6,
-      "as_of": "2026-12-10"
+      "price": 18.13,
+      "chg_pct": -1.47,
+      "as_of": "2026-12-11"
     },
     {
       "name": "센트루스",
       "symbol": "LEU",
-      "price": 74.25,
-      "chg_pct": -7.23,
-      "as_of": "2026-12-10"
+      "price": 70.94,
+      "chg_pct": -4.46,
+      "as_of": "2026-12-11"
     },
     {
       "name": "카메코",
       "symbol": "CCJ",
-      "price": 62.6,
-      "chg_pct": -5.02,
-      "as_of": "2026-12-10"
+      "price": 63.53,
+      "chg_pct": 1.49,
+      "as_of": "2026-12-11"
     },
     {
       "name": "BWX테크",
       "symbol": "BWXT",
-      "price": 126.24,
-      "chg_pct": -6.58,
-      "as_of": "2026-12-10"
+      "price": 125.85,
+      "chg_pct": -0.31,
+      "as_of": "2026-12-11"
     },
     {
       "name": "나노뉴클리어",
       "symbol": "NNE",
-      "price": 7.01,
-      "chg_pct": -8.72,
-      "as_of": "2026-12-10"
+      "price": 6.92,
+      "chg_pct": -1.28,
+      "as_of": "2026-12-11"
     },
     {
       "name": "아이온큐",
       "symbol": "IONQ",
-      "price": 30.02,
-      "chg_pct": -6.68,
-      "as_of": "2026-12-10"
+      "price": 29.0,
+      "chg_pct": -3.4,
+      "as_of": "2026-12-11"
     },
     {
       "name": "리게티",
       "symbol": "RGTI",
-      "price": 10.66,
-      "chg_pct": -5.66,
-      "as_of": "2026-12-10"
+      "price": 10.27,
+      "chg_pct": -3.66,
+      "as_of": "2026-12-11"
     },
     {
       "name": "디웨이브",
       "symbol": "QBTS",
-      "price": 9.24,
-      "chg_pct": -7.32,
-      "as_of": "2026-12-10"
+      "price": 8.64,
+      "chg_pct": -6.49,
+      "as_of": "2026-12-11"
     },
     {
       "name": "퀀텀컴퓨팅",
       "symbol": "QUBT",
-      "price": 5.52,
-      "chg_pct": -5.96,
-      "as_of": "2026-12-10"
+      "price": 5.46,
+      "chg_pct": -1.09,
+      "as_of": "2026-12-11"
     },
     {
       "name": "아르킷퀀텀",
       "symbol": "ARQQ",
-      "price": 17.14,
-      "chg_pct": -5.2,
-      "as_of": "2026-12-10"
+      "price": 16.23,
+      "chg_pct": -5.31,
+      "as_of": "2026-12-11"
     },
     {
       "name": "마이크로소프트",
       "symbol": "MSFT",
-      "price": 441.6,
-      "chg_pct": -3.56,
-      "as_of": "2026-12-10"
+      "price": 439.91,
+      "chg_pct": -0.38,
+      "as_of": "2026-12-11"
     },
     {
       "name": "알파벳",
       "symbol": "GOOGL",
-      "price": 271.98,
-      "chg_pct": -3.74,
-      "as_of": "2026-12-10"
+      "price": 268.85,
+      "chg_pct": -1.15,
+      "as_of": "2026-12-11"
     },
     {
       "name": "아마존",
       "symbol": "AMZN",
-      "price": 249.89,
-      "chg_pct": -2.97,
-      "as_of": "2026-12-10"
+      "price": 252.39,
+      "chg_pct": 1.0,
+      "as_of": "2026-12-11"
     },
     {
       "name": "메타",
       "symbol": "META",
-      "price": 649.34,
-      "chg_pct": -0.28,
-      "as_of": "2026-12-10"
+      "price": 687.34,
+      "chg_pct": 5.85,
+      "as_of": "2026-12-11"
     },
     {
       "name": "애플",
       "symbol": "AAPL",
-      "price": 341.43,
-      "chg_pct": -3.08,
-      "as_of": "2026-12-10"
+      "price": 338.65,
+      "chg_pct": -0.81,
+      "as_of": "2026-12-11"
     },
     {
       "name": "테슬라",
       "symbol": "TSLA",
-      "price": 347.87,
-      "chg_pct": -0.33,
-      "as_of": "2026-12-10"
+      "price": 349.17,
+      "chg_pct": 0.37,
+      "as_of": "2026-12-11"
     },
     {
       "name": "팔란티어",
       "symbol": "PLTR",
-      "price": 180.87,
-      "chg_pct": -4.0,
-      "as_of": "2026-12-10"
+      "price": 179.83,
+      "chg_pct": -0.57,
+      "as_of": "2026-12-11"
     },
     {
       "name": "슈퍼마이크로",
       "symbol": "SMCI",
-      "price": 22.37,
-      "chg_pct": -6.28,
-      "as_of": "2026-12-10"
+      "price": 21.58,
+      "chg_pct": -3.53,
+      "as_of": "2026-12-11"
     },
     {
       "name": "아리스타",
       "symbol": "ANET",
-      "price": 188.07,
-      "chg_pct": -3.55,
-      "as_of": "2026-12-10"
+      "price": 189.56,
+      "chg_pct": 0.79,
+      "as_of": "2026-12-11"
     },
     {
       "name": "델",
       "symbol": "DELL",
-      "price": 329.99,
-      "chg_pct": -6.79,
-      "as_of": "2026-12-10"
+      "price": 300.8,
+      "chg_pct": -8.85,
+      "as_of": "2026-12-11"
     },
     {
       "name": "코어위브",
       "symbol": "CRWV",
-      "price": 43.93,
-      "chg_pct": -6.41,
-      "as_of": "2026-12-10"
+      "price": 40.75,
+      "chg_pct": -7.24,
+      "as_of": "2026-12-11"
     }
   ],
   "expected_stock_count": 63,
   "missing_symbols": [
-    "AES",
-    "CL=F",
-    "DX-Y.NYB",
-    "^VIX"
+    "AES"
   ],
   "big_movers": [
-    "카메코 -5.0%(원전)",
-    "TSMC -5.0%(반도체)",
-    "KLA -5.1%(반도체)",
-    "루멘텀 -5.2%(광통신)",
-    "아르킷퀀텀 -5.2%(양자)",
-    "엔비디아 -5.5%(반도체)",
-    "퀄컴 -5.6%(반도체)",
-    "ARM -5.6%(반도체)",
-    "마벨 -5.7%(반도체)",
-    "리게티 -5.7%(양자)",
-    "웨스턴디지털 -5.8%(메모리)",
-    "퀀텀컴퓨팅 -6.0%(양자)",
-    "씨게이트 -6.2%(메모리)",
-    "슈퍼마이크로 -6.3%(AI·빅테크)",
-    "코어위브 -6.4%(AI·빅테크)",
-    "콴타서비스 -6.5%(전력전선)",
-    "BWX테크 -6.6%(원전)",
-    "오클로 -6.6%(원전)",
-    "아이온큐 -6.7%(양자)",
-    "GE버노바 -6.7%(전력전선)",
-    "델 -6.8%(AI·빅테크)",
-    "어플라이드옵토 -6.9%(광통신)",
-    "AMD -6.9%(반도체)",
-    "램리서치 -7.2%(반도체)",
-    "센트루스 -7.2%(원전)",
-    "디웨이브 -7.3%(양자)",
-    "인텔 -7.4%(반도체)",
-    "버티브 -7.9%(전력전선)",
-    "샌디스크 -8.6%(메모리)",
-    "나노뉴클리어 -8.7%(원전)",
-    "어플라이드머티리얼즈 -8.9%(반도체)",
-    "뉴스케일파워 -9.4%(원전)",
-    "시에나 -11.6%(광통신)",
-    "파월인더스트리 -12.0%(전력전선)"
+    "브로드컴 +8.7%(반도체)",
+    "코히런트 +7.0%(광통신)",
+    "마이크론 +6.6%(메모리)",
+    "메타 +5.9%(AI·빅테크)",
+    "ASML +5.3%(반도체)",
+    "아르킷퀀텀 -5.3%(양자)",
+    "디웨이브 -6.5%(양자)",
+    "코어위브 -7.2%(AI·빅테크)",
+    "델 -8.8%(AI·빅테크)"
   ],
   "top_gainers": [
-    "브로드컴 +2.0%(반도체)",
-    "애브비 +0.5%(제약바이오)"
+    "브로드컴 +8.7%(반도체)",
+    "코히런트 +7.0%(광통신)",
+    "마이크론 +6.6%(메모리)",
+    "메타 +5.9%(AI·빅테크)",
+    "ASML +5.3%(반도체)"
   ],
   "top_losers": [
-    "파월인더스트리 -12.0%(전력전선)",
-    "시에나 -11.6%(광통신)",
-    "뉴스케일파워 -9.4%(원전)",
-    "어플라이드머티리얼즈 -8.9%(반도체)",
-    "나노뉴클리어 -8.7%(원전)"
+    "델 -8.8%(AI·빅테크)",
+    "코어위브 -7.2%(AI·빅테크)",
+    "디웨이브 -6.5%(양자)",
+    "아르킷퀀텀 -5.3%(양자)",
+    "비스트라 -4.7%(원전)"
   ],
   "news_candidates": [
     {
       "n": 1,
-      "title_en": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
-      "source": "TradingView",
+      "title_en": "Iran war live: Oil prices plunge more than 6% to lowest levels since August",
+      "source": "Arabian Business",
       "score": 17,
-      "published_kst": "12/11 11:49",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNTNtMjlqZEdLUlZuTUxnd29UR2NicmcyTTVMMjQ3YnpUZ0U3aTNYNGlsRTROVHZTQU90S182MnljVE1hNjVvNzhmaW1pbEdydUEybzY0Z1htUmVVbExfX2xWMXd2NmFQY0RqcU1WZmgydUUtZFhUUk1hNUJpX3hvVExqTldrODJWeW9KbHdiTWtIXzlpTEFZVHh0ZWFnS2VpbWQ2cTZXem9MS2I0V3hIRzJQWFZLNVVKLXRPaFB1dThjb0tZbkQ5dWVyRDFNVHJCRldKOExtSFZRLVlqY3lUOGoxMzl3d19NaEV5MjJSbHFqaHV2dWNtMDEteTZvbFpaSEpHbUtGckZxUm9qOGdTNEo5Ym9VTmV6ZFV6d05R?oc=5"
+      "published_kst": "12/12 16:43",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
     },
     {
       "n": 2,
-      "title_en": "[Closing Market] KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears",
-      "source": "Businesskorea",
-      "score": 16,
-      "published_kst": "12/11 17:26",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ocUZvWUtraUwyRWNIcXhfSHlrd21XTHFoOGJjcDNCNDBVaUtBazRKRGFsYnVYYjNab21lR1dkOHl5X1hnbjM0X1ZCTVNibW5CeElXSHNQYkNEekpfSkRZTzFOZl9ac2VxSGZlQmRTOW91YlRr?oc=5"
+      "title_en": "Oil prices plunge 6% to lowest level since August",
+      "source": "Aaj English TV",
+      "score": 17,
+      "published_kst": "12/12 13:25",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tb1lDWFB3UFNac1FoMm5ia1N6c2lTMndLOEYyb0k0VlFyQ1o0UTJrNllvUFd1djBmd1BDR2dCeVZNaVdNTDcxbU5OVVFiZ9IBU0FVX3lxTE9tUmxrbGMtUUVkemdFSDdWcUxzOUVacjFYdjFHLTUzV3F6TllqZVA3elFJaXVPUGplM0N2akZFVGhqSnMtRVBiX0wteE1IUjhpRHpz?oc=5"
     },
     {
       "n": 3,
-      "title_en": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
-      "source": "Yahoo Finance",
-      "score": 16,
-      "published_kst": "12/10 22:24",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEdTR2EyYWpIaUhndExfT0MwYVVOd21MQXVLWmZaYi1XdVNZUWZIeUpTVk1zUGpSWFVjbmIwcDBaNndidjc2MTEyaXJVWFU1MVZGeVNNRkZDOTZKbElSU08yNE5ZTW9kckdWczNWRUo1LUQ0dmpmSmRLX0FfNjQ0SzQ4NWxsQ1hjb3c5TXpQNkx2eGtNeG9zRWdkalppQQ?oc=5"
+      "title_en": "US Stock Market Trends (December 12): Crude oil prices plunge 6%, the Philadelphia Semiconductor Index rebounds 4.24%,…",
+      "source": "深潮TechFlow",
+      "score": 15,
+      "published_kst": "12/12 10:37",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaVA2cjk1SzNQN3pBd0NmYTdkeks4RjB0Mk9yMTY1VlItWEdEWXFHVXVWWXU4YldWWHdRV0RRVmRmVmhMd3I5MjdlSnB3VklINU1EZ01HeEtSN1FXS25OLU04ZXZvaDRxU3RLY19zblFFdEh0ZHRvWS1lX0hPRTExTXotM0h6SkJNaTNoRE1jYXJfM3VaVlFTbkYzeUVaSnhwWmxuTkVBcUhOQjJYRDUtZFZwMjAxdjg?oc=5"
     },
     {
       "n": 4,
-      "title_en": "US Dollar Index tests 21-month high as CPI bolsters Fed outlook",
-      "source": "www.tmgm.com",
+      "title_en": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
+      "source": "Yahoo Finance",
       "score": 15,
-      "published_kst": "12/11 02:06",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObHVidEhiZnFEbUUybkRYMnBIamxTVV8xOW83VWdDQkgxNlJGMU83dXdmQXdEZU1lZEZHV0RtcUJXRzJETGFqNnR1OEk5NXhPc2xaZ2plYjlYTk9uWkl2WTlUdG51d0NjMlhiczNQQjNiWHI4SFFBR0ZJUTZUaGZnZEtTUlA0UlVaVFM0OHd6TDlEUlJFYXhSbG83dTUxQW02QXg1Q2xtOGxqT0ZNdUxOTDF0VkZDaWJtd3BrdVRob2k5cmVDMVNPag?oc=5"
+      "published_kst": "12/12 01:47",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3ZUTTM3NW0xVGhVekx1Yl9NeDhlWjZJQjd1a1V5aGFkb1FEQ0JMSHJLZHlyVXlJZUo4aE8xUHdkZEpwN0M0MlFBelRBVUp1VnczQkZfbk1XMUk1UDVLdldXOTB3NHlYYXR5R3hhSHJ1Qm40a3RyemxJWmJpb1N6REFSNUxFOGl3blVzSHBMUTkwQlRWTjNV?oc=5"
     },
     {
       "n": 5,
-      "title_en": "Oil Prices Fall Nearly 5% as US Congressional Vote and Israeli Leadership Change Reduce Geopolitical Risk Premium",
+      "title_en": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
       "source": "Yahoo Finance",
-      "score": 14,
-      "published_kst": "12/11 19:02",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmVkUXluUHZUc0JZTnk4ck1DOVo5SVk5WmFvNmFqVWtQZ0tlbW1kWWFMS2NscHo0UEFPc1M4UDBlbXZ1cWtYZmgtc3RaTWY3XzdqS0dyb1VfaEZMbU5iczJyajZLUk9iTlFMem82ZHVMMWJ4WVN6MTZ5V205MGlGVEtPQXNRYXBw?oc=5"
+      "score": 13,
+      "published_kst": "12/12 09:07",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2JFb1RoTldvYktwUnpnMWFRM1BjSXpma3VlM18zamprNjhoMjM5WFplU2lCM1FZZElVS3lXSXNJWWloRkxkU3BPd1ZEanpUenRkMC1EOF9FSC11dEdWQUZYaFpvTjN5TWloWjVhWG4zSnRCQU1WemFIU3dBeUh1STVqclZYV0JoTjVpcXF5dUNyX2k0OUNpMmdqdEtxNWM?oc=5"
     },
     {
       "n": 6,
-      "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-      "source": "EnergyNow.com",
-      "score": 14,
-      "published_kst": "12/11 17:28",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
+      "title_en": "How a smugglers’ cove became front line in Iran’s war on shipping | Gulf Times",
+      "source": "Gulf Times",
+      "score": 13,
+      "published_kst": "12/12 06:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWRrc3QwZXBTT2VhRzdHQTM4SWdSTlROVWVITUFHWWxpRVdKQk45LUdnUi15bGMxakllZHQ5TGRlS1FBWUZtUUEwbHA3c3Y3UDNQWllTbHotUG4tOThqV2dlVTJEd0IyZ3NiaFVCVElXeFhoQUJuV3U2UHV1cndEdksyQlVXem9QQXVCdXREOF9GV1lYU0NNTlQ5MnhEaWhOME1WeEcxbDlkRzdudmdnMDNQNNIBuAFBVV95cUxNdG1RSUFqYjZ5dEpwZjF1d09oc25VM00wN2xzMEtnU2VLVnVzZ3p3M09tbE9iVE1qY1lKSzdPaXdxWUhublRkWktYcGc0NUZRNndpUVdVUVhNTGJGR3JIV2FrRld0WVhnbktxMjZYVVF0RTU0MTRrWHZzblRDcFlyby1CcW1kT2YxTGtzeEotTG5xRlRxRVI4S3I1V05BOWFuYWt6R09ZOEpzd3U2Y3VOaDctUTNwTWNa?oc=5"
     },
     {
       "n": 7,
-      "title_en": "Korea’s Semiconductor Boom Meets Wall Street’s AI Reality Check, Despite Massive Exports",
-      "source": "Businesskorea",
-      "score": 14,
-      "published_kst": "12/11 14:24",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xODY2R3RfdlgzcEtLWXdPLXVlTEVncXQ3cGI0cDhSWW5GX0Jfb0ZoaUNPQVprTzIwT0ZWSl9PSW90RmQ0ajNzT1V4eFc0djBUWmRLQUZlNGhubmRKcm1SR29MZVotbTRSTlptbnBscm5yaUxk?oc=5"
+      "title_en": "AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+      "source": "24/7 Wall St.",
+      "score": 13,
+      "published_kst": "12/12 05:09",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeF9UaGk3VmlwWk9xOUVVYjduanh5WnhKWjZ1OFJYR2NFczhWNGMwc0pKN2g0MW1BR28xRnA3emdHQ24tbksxaWtxLTdORk5wdVJJWjhOLXFZSkJkN2Q4MlZ1bHpmMzl2TUxYcndObFNoeUlfd2NSRHRtR1NKbTdhNFV3NVFiaU5KbWtCSUQweE12T2xQZl95NHdJQVNsNUl3a2Foell5ZnZoSmhEbzNfQllsYmQwS1NDU1NLd3FJT2VqSEJXTHVOeGFweXE1ZVNMUW5aNktKN1JLa1Q5OVNwTEtFeHdVSWZqUFcyREs5OFpOV0lqZ21Dcm5MU3RQRm0tNUZtUTM0V3VCTnlGY3ZhODByeUY2VzQzc2c?oc=5"
     },
     {
       "n": 8,
-      "title_en": "Fed Rate Hike Weighs on Chip Stocks in Pre-Market Trading; Broadcom Bucks Trend With 1% Gain; U.S. CPI in Focus Tonight",
-      "source": "BigGo Finance",
-      "score": 14,
-      "published_kst": "12/10 20:35",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRkJpLTZhbHJoSVpaU1FBcjZpc3B1TTZIR0gwVDBBWUptT1FMOFNiSzZvZEt6aktPOWRGVzdLVE5kY0p1VVNKN2FKOHMwSjl2dXhxV00ydFdYZHRWVk5xUXpxMENPQjhuWGNnZEFtRjFlcF9YUXc?oc=5"
+      "title_en": "Hedge Funds Retreat From AI Data Centers as Spending Outlook Falls 40%",
+      "source": "Seoul Economic Daily",
+      "score": 10,
+      "published_kst": "12/12 13:31",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEkxTFlNLW0yd2VkRENiV2NmRm1LdFRGUDc2SF9rSzFSRmpITFZtdFVDd1FUUlJGU2x6amljenpTaEl1QWpDaUxqTWpwTTZ5Nk9uMUFzVTVXV2dJUmY2aDEyWDg1V1drRW1mcjBtTTdHRUhxbXdYNmJRbjdpS19QWlM4YV9vaFF5cWxNUmNQbEo4bTdleHlR?oc=5"
     },
     {
       "n": 9,
-      "title_en": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "source": "Yahoo Finance",
-      "score": 13,
-      "published_kst": "12/11 19:06",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+      "title_en": "Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade",
+      "source": "EnergyNow.com",
+      "score": 10,
+      "published_kst": "12/12 08:21",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPelFMVUg3TmhGN1ZXdnVQODdKYmRzTzFvNG1DWGYyYVdmLXk1N1NvcDBwNjhROWJ0SEJYNTNjQWpmOERSSjRXRjVBVm00eFFYSjhEMVlwM3IyOWNjZmNlYW5MOUI2ZUJoQXhkWUtwLVg5VnRhQXVDOXl4aC1qM2FfLWwwZUhTRm5ka1c5UnVhckltNlhveHNlYXR3?oc=5"
     },
     {
       "n": 10,
-      "title_en": "New York Chill Sparks Foreign Investor Exodus ... KOSPI Plunges More Than 5% [fn Market Close]",
-      "source": "파이낸셜뉴스",
-      "score": 13,
-      "published_kst": "12/11 15:46",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhcUEyU01TNk9GbTJOZFpxdGc3TjNVcDE3VlJsaGluQ0IwelFqN2xRQTA3c1BqbG1MRkVIX3c1S2E0NmJDZkd1ZmRZd193TnFwM1FZTnNlM0M?oc=5"
+      "title_en": "Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz",
+      "source": "EnergyNow.com",
+      "score": 10,
+      "published_kst": "12/12 08:16",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMDkwVmRyeVVoMDB2N3dYVFFmeERKajZmVWJLWWRaM2ZKMV8zODdGSGFEOHpqWEpHSG1wM1JpOW5CMUV3angxLUtSNzRTMGFwSmJPQUNuUzFnZWUwTlIwRFNpcWk4OE9nZ1l0N2ZvamxZVl9zSE1lVWpyNWthdmJEUXlpeDQtaWd0R0lTbXZ5OWhzbTBNbVd5bC1sTVk2T3dvazFMWTZvUzlybTNOTmRGYWlTM280Ynl5?oc=5"
     },
     {
       "n": 11,
-      "title_en": "[Opening Market] Korean Markets Plunge Over 4% Amid AI Debt, Inflation Fears",
-      "source": "Businesskorea",
-      "score": 13,
-      "published_kst": "12/11 12:02",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUX0VhZ09KeVpYYnhNZDNoRUZ3c1RsOW5zaFd6bEVDOHM5NmctVWFUbzdrOFNaMW5Od3dObGRPams5U2pleGgwN0ZhYm9IZWxzTFRzMnZxYmxrN1NpZmdkRlRDOENYX0ZveW5HWDRyTUR6Q04z?oc=5"
+      "title_en": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+      "source": "The Standard (HK)",
+      "score": 10,
+      "published_kst": "12/12 06:24",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZl85R3BLQ01FTFFmdDhIVWMyLVNiWndqVll0dnZoY2ZGTU05RHdOeG9DdlltWUVRdkhlNE5QdTdjWERGb0FIckZFZ1NORl9qd25nNF8ySlZSeWl6cEhfb25rZ294YkU0TFAzenIzZ3IxRVhuQ1BqQndFQ0NqUzd5SnNBbTluSGxGd2VFVVg3eWFzMjVoS2VtaUZ1b1JxdDFqNEF5WF9teEZ1U1U1MzRvTnlEM0R5NVhi?oc=5"
     },
     {
       "n": 12,
-      "title_en": "U.S. Stock Trend (December 11): Dow Plunges 1,586 Points, Nvidia Falls 5.46% Nearing Yearly Lows, AI Data Center Financ…",
-      "source": "深潮TechFlow",
-      "score": 13,
-      "published_kst": "12/11 10:18",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanFuZVI4aDZoZmtyQVd4aGxLdDBHRFd5ZW9Idzl4VGZDbUJLNGZRcThBR2VyVlRPWF9MeHlRZFQ0VEt5R0kxd1JqUnB3WXNibUdFR3pmZUw5MVpwSDdxNnBIbE5OOENIaENxckZad0hqOHlleWszLVZ5R3VOV01wS3EwVGFDWTFyejZLLTZhVXRkdUUzZUFySlc0OG5QckYwckxVNjc1ZTU2YXpPT3FGRm9lQUEyTmJpU3U5ZGdSZ0NCV1Q4QVM0?oc=5"
+      "title_en": "Holdings Rally Despite Semiconductor Slump…Expectations of Policy Benefits [Kim Geun-hee's Market Wrap-Up]",
+      "source": "머니투데이",
+      "score": 10,
+      "published_kst": "12/12 06:08",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRenlwaHhBZTMxTkhGNDFjV01IS3JHVjdzQjl2UzlYLU0tSnNxUF95cjFGWF91Wl9rQ1o3MmpFTEFmaGZZc2xVS1ViRmE3Vi1JQXFMdXJjVHlFQWhxMWlYNEdOZkEwU3lKSlNicQ?oc=5"
     },
     {
       "n": 13,
-      "title_en": "Gold plunges as hawkish Fed propels US Dollar higher",
-      "source": "www.tmgm.com",
-      "score": 12,
-      "published_kst": "12/11 04:03",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb1Zab3o4ZW4xUV9CblkxajFRNXUyR1FsMnhkRUdaUzZOZDVmNHhfRkZYVExPU28tdkpFTlZKZDJITGVKUE51aDVYTE5GZ0tZb2Y3c3JEM0tYU1JSVGo0WHluSW9CTXRxSUZ3eE9OOVh5NE4xMGR2aGdOb2ttVC14WGQzSU1CYjBwbzJENldZLW54Y0FtU0JpTGRDUThyR2xUYmgyMXdyVGZsS1AzdWdJY3NYQlhNRVZRS3c?oc=5"
+      "title_en": "Why are oil prices falling today? Iran war bets push Brent to its lowest since August",
+      "source": "Nacionale",
+      "score": 10,
+      "published_kst": "12/12 01:53",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaV9yNy1JMTR2aThuVWN4OHUtQmliX2Mza0ktSzRVZ2s0Y1ItZ21iQ0JvbDRaekxuVVcyN0hzUGlIamJteXBaNTlvaWV1SnlqcmhOREY4aUE3NDFOdU1VUU9LNnpSc25HNExUdFZOUVBSVkwzOWQwN1Q4SGRyS1JNV2QxWW5fNzJZalUxNVJIdEZiZG9EeDdtaEZ2RHAxLUxXdTFNLTB5UjVXTWpwRlJJUWRQOHJRQ0lD?oc=5"
     },
     {
       "n": 14,
-      "title_en": "U.S. futures sink and global stocks are mixed after the Fed hikes rates",
-      "source": "BNN Bloomberg",
-      "score": 12,
-      "published_kst": "12/10 20:28",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa1FEc2ZmWU9zZGRYUFFmVTZTVkxoaWxmV3dJLTNzdy1IT29lSjA0RVI1eXAxbXNVZ01SN2c5SlB4TnluRjFycWp2cTY1cEhfMWcwT0lXR0dSREd2aTQ0VGtvVEJPZXpSbjJadTlsRE9zYmxmQXI3WTRrLVJvVVhSR0FqTXItc2FhcTBCSEY3aXZkTkozcTFoMkl0NVFTcE54MGJsLXZkYmdSM055ZkI4YXdicElaeFUz?oc=5"
+      "title_en": "C3.ai withdraws full-year guidance after 29% revenue drop, shares fall 21.5% in a week",
+      "source": "PrimeXBT",
+      "score": 10,
+      "published_kst": "12/11 23:02",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnpTRlpodmprWEYtYUpQeEZ3Q0szOU5aWlhXNjRXcU4zMF9HRGd3S0JESmJ3X01qYjgzQ2xKVHp6LTY4R1hueDFaQTNuVktLOXJlQXJITUowMkFMUUhoTWFtS25zUzZCdC1NNURLeXhxTWRpcFU3bS1adXRiNDlFQ1B1YnVJWVl5NWEwYWhXYWgxdVZtUjRoMmFQT09DUWVlT2Nsb3czT2Z2TEU?oc=5"
     },
     {
       "n": 15,
-      "title_en": "Wall Street Drops 3% on a Hawkish Fed and AI Funding Fears as Birkenstock (BIRK) Loses a Fifth of Its Value",
-      "source": "ChartMill",
-      "score": 11,
-      "published_kst": "12/11 17:45",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlNVZDNTVk96dkZTYmgzSW54T1liU1lvQ0Z5ZWxDdjMxUHZMcDRYNXdpVUZrSDZQMkRsZzFzbktJVVZ3aW8yTTBnT29hencwelcwOXAyMEJnWDlYWnh4WHE2dFREOHVwbEd2R0RjR3BiZmNGQk1QUjFxb3hBZTJpTUNiRjUxUnA0emwybDVVenBiSUVtc2Z6QkhaMHQ1ejBC?oc=5"
+      "title_en": "Oil Just Erased 78% of the Iran War Premium",
+      "source": "FinanceFeeds",
+      "score": 10,
+      "published_kst": "12/11 22:22",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KclgyVGtETFRGc3pZaTZtUldVT3UzcWxrNXAyZHZmU1N0dXFEMUpOQU40SEJOT0xwaWZkZnE4R2NEcXl6bGt2VlVSMVdlUktEMlBzajdqVk80a2FoVkRqMWpsOXJVRmhVNFIwZU1CcXRYanBpVTN4ZjJlQ0I4QQ?oc=5"
     },
     {
       "n": 16,
-      "title_en": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns",
-      "source": "TipRanks",
+      "title_en": "Treasury yields sink to two-week low as AI stock selloff drags into Friday",
+      "source": "CEO Economy",
       "score": 10,
-      "published_kst": "12/11 18:13",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmVOTTRNY0t5VUhLMVlqUzF5N29iVjAtT3lWWHg1UUFNeWpOb2FGM0tkQ2N5NjEzTy1YaDVmbkJfbTNMckpYTVVsQ0Z1NWY5b01yNkRmOWpqS1BYSzZHamxkUUZBeEw4NDM5UUlZTi1RR3h5cnoxaldDaVZPb0hydXdXQ3VDbGpVWUhkeXRCTHAyRkhrSzctRDhjUkVTU3pmN3BrZkQ3VXhRWGxMNnlMeGNMWW1JSW5LdGllVWZB?oc=5"
+      "published_kst": "12/11 21:39",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0FxcnZ3QnJidHRZcnh1RHI2Q1hObVI2dUVxRV9mNHBqbDkxOUM2Skw5dWItQ0lOSHI1dTI3X01kMlg3eHJ3d2RIQldFUFJjLU8tLUpXWXBXQVNlQnh5dHFaanVZWTc0c2tYWG1zVl9kV3pqV3MyZkk4VGZGUjBOWGlFZVRjZWR4LVhRMVI4NDBMUlMzNHNNblRoeUlSaThOZ3Q0?oc=5"
     },
     {
       "n": 17,
-      "title_en": "AI Funding Concerns Hit Japan and South Korea Stocks; Kospi Falls Over 5%, SK Hynix and Kioxia Drop Over 8%",
-      "source": "TradingKey",
-      "score": 10,
-      "published_kst": "12/11 16:00",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdUZLSHY3cTRUVWRid3BWTW4xdFdZRnZPVFZDblJRYnlVMVN2cXZvbGFNUUZlbmdNRkY0ZUFkdm81aDdsREhTeFktXzl6RjgtdnFIX2kwQVh5b00tMk1ySjFLMk1WU25iNmFQUUlTSVdTQ3kwazZ4Vk83b2FvdHdfSUtib3JBOWNLYUlhQzkyRjJuOWk1eldRTnlrMDBXTHN5NDhneFpBREZkY1VGc0N4M1hnM2RCVTh2cm1jNXZuay1iS1E4OFliTUJYOTQtS0NlUnNYVE9n?oc=5"
+      "title_en": "Broadcom Inc. (AVGO) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "score": 9,
+      "published_kst": "12/12 18:24",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qXzRWdUxtYWZUaG1mV3F2SUJqcXpPSGZwWDVlM3pUVElHVXJoWTBvcmlBdjl0MjJ1U3J1YU1acHhXbi1JN0I5Zk5hcDdhS0ZWSGc?oc=5"
     },
     {
       "n": 18,
-      "title_en": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
-      "source": "TradingView",
-      "score": 10,
-      "published_kst": "12/11 14:24",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLW9GeHF5a0VYaHlVTURWUmQxWUNxc0JKZXlGZjJzMmtYclFjeVlLb0hOaEE5YUhsN3VVaXhweWZ1S05SODhYY1ZGOFljY01ScENkcUxpUndxSG5BSndBZ2pDT3JYNFZ6c1FpTHpmQjBiT2JmTTNTSkY3dVY2Z1RCUDdrcEFqNHpVVmt2Wm5jM2V6RU5SeXdhMExfenNhY2ZiYVFoc0lEZlBRaXRwS01PTzJWRHVtOFZ0SkVKSGpGWFNfV1REc3FjdmNxU3llVGxPaHVzY1ZsNmt6RHBOUzdEZmluTUxRZlcy?oc=5"
+      "title_en": "TSMC Shares Face 2027 Valuation Upside as AI Demand Grows",
+      "source": "bsinews.id",
+      "score": 9,
+      "published_kst": "12/12 17:58",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5abmthT3lCSmlHbEJQRkVtU0J4dzJMNDlYOXR5T1ZnNUd4MDRoMnFwdzZNbUtsNTVsYjRHenh1b1lYdGlCdnAzUnBSVmc2WVJfNktaZGtoeDdFNUJaeURaNWJtRQ?oc=5"
     },
     {
       "n": 19,
-      "title_en": "US stocks tumble, KOSPI sinks 4.9%: How Nvidia’s AI warning sparked a global selloff",
-      "source": "The Financial Express",
-      "score": 10,
-      "published_kst": "12/11 11:59",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONE9UODg3ZnU1c0thaEUwdEpFUnVpMGd2Z1BqSzA4RmNNSmVnQnhtYV9MWmU0TEF2NEF2azB5ZkwxT3dSY3lWRWVITkdfYzBicXIyOTBNQjZSVmplRXg3VWdhUUR0dmRxYUJ1bHVtbGY5MUk3dXdTWlo2UUZzWTdNNnVtTy10M1FKMlBkWktvc0F0NjlFS1Z0ZExSc1hQRWlhYkhKZEFTam9uTW15UWRkRVdXMjlJWGVUcWU0ck5Cb3VsTXg2cVgxWkpNRURNc0x6dDlEMzZNcU1FZ29t0gHjAUFVX3lxTFBKclpVVWlMSEFrTjRveFRpem11LTJJZGNuTWJzQmdGSzlyeW1NTXdWLVByNzNFbjN6clVZdVhtWjVfZmk1d20zeFVaMXRPQ2ZjX3N5WXlnS2JvOGloN2htVU5jWWRLVFdKUnZ2eVBGS3ZzTkR3REVkUFd5ZGV6OHFXSUxieGdYOVVfaDYzZ3hiZEUxdTViTzdENGQ4SmJuQW1admRETVdIbElYVlNIVFFTYVE0aUNnM3RjRjdqT0owNmJGaFVBWm80QjE2Q0tzZnRnWDNEZmR0bWgzRFhHSmVFRnZF?oc=5"
+      "title_en": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+      "source": "The Guardian",
+      "score": 9,
+      "published_kst": "12/12 02:42",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5"
     },
     {
       "n": 20,
-      "title_en": "Dolphin Daily | More AI Supply-Chain Scares: Nvidia Flags Risks, US Stocks Drop 3%",
-      "source": "Longbridge",
-      "score": 10,
-      "published_kst": "12/11 10:07",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Wk1DcXZMT25TeUtGS2hZb3hOT1FDdFdOcUVTdkNCOHU1bEtDTXBaYzhBUm04ME5uTE1pRzFPNURKbnRiYXFVZk1pdnB2eExmUDRjbU5zajE0TEk?oc=5"
+      "title_en": "Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor’s Most Scarce Resource Keeps Me Buying",
+      "source": "24/7 Wall St.",
+      "score": 9,
+      "published_kst": "12/12 00:45",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbFg0N3lFcXBvSlQ1b0VaSmlFZUxhRXJrX0h5UktHeTAwNVF5R0tpQlMwLTJENTYwNi1jMHBmeGNMTHdlVUJWU1dxME9LYU9kRjBOOVpBbk9LeTdha2xpdnd3Y0xWdlVnNkhfRXZya1VLVEJ2cGUycHpxTGZCMHpwdW5rTEVCS3QyUGZOOE55UjVMNUFSWjg0S2VvLUVBcWxOZ2psM3hkR0hhWTQ2ZVZYWHhYelVCLW02cGdsNXlYV0IzTk1RMm9mdnVUSzBmUzFLRF91VENSTFBZQkVVSnEweWd1SFJlYXExdHM0?oc=5"
     },
     {
       "n": 21,
-      "title_en": "Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade",
-      "source": "EnergyNow",
-      "score": 10,
-      "published_kst": "12/11 06:47",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0dobWFMMG9yT29rOFBobWVVVkk1XzJaN0JtVWMzMHZiQmphdEk4d2JSb2xDMG1oODhzVW9BbGVOYVBISFRKd0p1QWMxUkItcmFmaGhIbTB6aWtaUzlsWFVhSHIxQ3lhZmlEQl9nZGxKT1dCcGFnUm90eWtlaE1YRGpsUG14VVNzbWpiLTR0SGgybVFWay0w?oc=5"
+      "title_en": "Investors seek balm in tech earnings after bruising week",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/12 06:29",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2lxZXFzMVV3X0ZXNFpJdVFwVm5QRk1ld21TX1dyVndhWTdfVUVUcHBwV0ozcDBmLWJHcGJicGt3MU9wcEJtbWk4SDBKcWVUUE1RMFBtcTA3aDlrd1VlaERBVkVlRDZ2c0o3SU5rblZBTUhZUU1ldzA4cDFyeHpjX3RtUm9vQ1pfZzFKaE1MSzRZYlM4RDZMbXZHWXdocVE?oc=5"
     },
     {
       "n": 22,
-      "title_en": "Anthropic IPO: Impact on Amazon, Google & Nvidia Stocks",
-      "source": "www.equiti.com",
-      "score": 10,
-      "published_kst": "12/11 00:32",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3VEREZZcnNIU0FLaDhXR1ZZRUI3SnZ0V1NBbUR6dXpPWXlYaWtZeTZJY01tQVh3TjUzYWhWeUwzQkFwckEwMmFnR2JmbHVqSWdmT2JoN1d2cmxyMVNOa1NjUVd0VDROVnlfNW5TVDNSWnA5SThIYzlQR2ltU0hyRTZiblZtTjdtbmw1c3NRVUNVcTdsRlNZMW16TjJxYWx2Y3c?oc=5"
+      "title_en": "Earnings Calendar and Analysis for This Week",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/12 00:59",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5"
     },
     {
       "n": 23,
-      "title_en": "Why South Korea’s KOSPI is facing another brutal AI-driven sell-off",
-      "source": "Invezz",
-      "score": 9,
-      "published_kst": "12/11 14:57",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWZRUno2cHJ5Z3ltLUd5dXN5OUVZNlZfZlRQVDdENGZpX3Q5TzdzZEVVa3c2WXVEUHZ4UWExVy1sRG05cWhfTV9XM1l5OXo5WDlEdkM2WEFaMFNrbXc5dW1YVnZSdzFnenV4VlotdUl4Njd5UENuT0tHR2RQREI3a095eDZMYVZYd3c2ei1UcTk0dno3dEtRdHZzeTg1YlRvM3Y3b0Z3amMyMzNX?oc=5"
+      "title_en": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low",
+      "source": "Yahoo Finance",
+      "score": 7,
+      "published_kst": "12/12 07:36",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTNvYUliSVFOTUNZd1VWTFVtdGhEZXRiUjVkeXpodkl2UXE3WWVWeVlicDNtOTNfTW05Q25zUUVsandkZ053N1pHV0xVOVV0cERfeThweGhNMmM5c185dzJyWUJsLTNmdlZJVTNxRWwzVGRvOVNWajNNNU5FaVMwOUJNcTJiSHNRNFRfczVDU3lwbkdG?oc=5"
     },
     {
       "n": 24,
-      "title_en": "KOSPI Plunges Into 4% Range, Threatening 5,100 Level; Foreign Investors Net Sell 1 Trillion KRW",
-      "source": "뉴스1",
-      "score": 9,
-      "published_kst": "12/11 11:15",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pd2Y0eF9qc3c5SW1QUk5JUUxoNlRFRU9WQVZHZ1RZeS1hMEtpRVRSdExPaUZrV2JDakpxdUZFUVB5aGVSZi1XXy1MRzZ3RlJzS0JWdw?oc=5"
+      "title_en": "Planet Labs Stock Plunges 17% Despite Beating Estimates",
+      "source": "Yahoo Finance",
+      "score": 7,
+      "published_kst": "12/12 01:27",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmdxTHBzN2RHWlJ6VVVheVFXSUFNVDFTQXM4MDZWNVd1d2VONzdKTTh0U3NFSW5FZWtpODZnMDBCMDE1LTRpNUVGMzdqbzk5eDdQQlFjR3M0LVFrbDhEa0hjaEZTa05CMlV3ZTdQRGw1TVpiWEMtLUNFYkxOWE93NkkzWTM2TjJKUzYwZ05wTnNwYkc5ck5HQQ?oc=5"
     },
     {
       "n": 25,
-      "title_en": "KOSPI Plunges 4%, Triggers Sell-Side Circuit Breaker; AI Funding Crunch Slams Samsung Electronics, SK Hynix",
-      "source": "BigGo Finance",
-      "score": 9,
-      "published_kst": "12/11 09:35",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nVmxhbVdZQTZLRG5KdWpZLTJ1TjV0bE1IdVhmQlhjVU1XWGhacXJqSDFOVk8tdHlwNXUyemNWTHZSUVN6eVZDaFhySUZFZU9oZEFtVmtJNXZsUFh5bER5X2lMZGg3QnZfMy10UjhiNkwwekZJZHc?oc=5"
+      "title_en": "MercadoLibre Stock: A Director Just Made the Biggest Insider Buy on Record",
+      "source": "Yahoo Finance",
+      "score": 7,
+      "published_kst": "12/11 23:07",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0wydDkxTXlNYnFvUVl2ZHU2RzBfMm56SUt5dE54OGsyV0d0YmcxWmdMN21OUVllZXB0NzQ0SWtHYno4cHNSeGItaUJ5RUZHM1RlNmxiWG1INUdLTks5b1R1Z0dSVVpudHR2WmlkcGFiQ2Vrb3pNYWk4aXRValo0eEJEUGJybjYwZ1QydENBNVRNcnV6QlpLQ1p0MFFkS3RjZ2pCTQ?oc=5"
     },
     {
       "n": 26,
-      "title_en": "KOSPI plunges more than 4 percent, triggers sell sidecar within 7 minutes",
-      "source": "디지털투데이",
-      "score": 9,
-      "published_kst": "12/11 09:13",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzIyRzJKNnFHQnlQcE9OTkp2bkpWZ0RZRUF4WG1DNkQxeTd3UXhlZTBjNWgya2RvN0hHd1U5UDlsLWtYbDc0NGdma0pKT2pPQ0NJQ0JjQ05Ca0lNNk0ydlpBaXA5YnctMGczd0hCZG5QQWJXTWhpcVFXOXZqN3NOYlFjdVA3dDM5aUYyRnRJWGY5OFBOWEtWWUpCN3ZqUzlWME1DYWd4OTd0ck44WGpWWV8xQTlBQXhyZXc?oc=5"
+      "title_en": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
+      "source": "Yahoo Finance",
+      "score": 7,
+      "published_kst": "12/11 20:12",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzA5NGhBT29DM0xiMG5fOWZYRnIwSGV5aFpTckNLWldRWTBvdk0xN3NlYVFDcEFIY1c0emtzWGtldmFKblVKWF9fVjFlbU9qeDBrdlFUSnRTcXhicmhJcGVFRUlZZ05UM2FFZDFRaTltcTA4RUE4Zk0wY0V2VWdVa3Q0S1ZjNEI1RkV4X3NuOVVPc2N1amdfUHhEaVhidw?oc=5"
     },
     {
       "n": 27,
-      "title_en": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
-      "source": "Yahoo Finance",
-      "score": 9,
-      "published_kst": "12/11 07:15",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjhVRmF2ejhtWUtGSXhFeFdxOGsxX0tiVW1taGt4Vi1YdnIzLTVBcHMycW5oY1FMTmdXUnJYQUJJa29SQ0VDUFZRelY1WXNGQmRHZ1oxbG04S2ZSN0h2VjFvWUM0YXB2STNNY0RaUERYZjVSM0FyR0hVWGE5T3ZuUlJPNVNEdWVxdG0zSnU4WmxhdXNp?oc=5"
+      "title_en": "KOSPI Faces Another Test of 5,000 Line as Buyback Support Nears End",
+      "source": "Seoul Economic Daily",
+      "score": 6,
+      "published_kst": "12/12 10:44",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVJHVjFJQWVLRXYtREczamZaODBIUnhyVjYtY0ZYMlRua05iOUxHSjVqZlNKZkF4aWdlcl9QYVlIdmZ5Z3FEN2llRU83TlU4S0VoVGJrQkx0SkNRVXR2QWpXQ1dMY2VMZjk4YmY5VDBKZTczMXR5dnlub201V2ZzMFJTdnNFNW9zWkRBWVRXRDJhVkI4WjZOTXV0dlBoS0E?oc=5"
     },
     {
       "n": 28,
-      "title_en": "SMH Stock Drops 3.23% as Semiconductor ETF Falls 37%",
-      "source": "JournalArta",
-      "score": 9,
-      "published_kst": "12/11 01:53",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFpLRlRBSFV5bHdRblVpOEMwNzBELUZpS3oxRV9yNm1XaGdqbHZQdHc4QmZSZUx1TGdDUkZiMWVYNlppT29abUg4QU56QXQ0WVRLSkluVWNiN2VkaDh5WnFEUjV5YnRhMi1aQlZuYWVxTlJuYktIYTdoTDJLY3dRZTVkZTBwYjZKaG1va2s4eGN0T3dQSnd1dm1n?oc=5"
+      "title_en": "What’s on tap next week? US retail sales and three big central bank decisions",
+      "source": "investingLive",
+      "score": 6,
+      "published_kst": "12/12 06:25",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0pvZHh2clJ4a0FqUzdfRWF4Zm5xQWtBNkNKUWtPOWlUNE9GZHZkb2ZYb19XS3U5S0kxMzhVZHJKcTl4SDBYeUhGbjZQWkhvUWFIUUhjUlNPMEhPdVlESEdqdmZpOWVQSURMbWR4OEd2SElDUDNoa3h6bkZuNEJrWDlFdzNZbkRtQy1vSVlVWTkyM3lrSFFWV1FGYUFIU2hDVlUwb2pBTHFxSU5o?oc=5"
     },
     {
       "n": 29,
-      "title_en": "Dollar Rallies on the Prospects of More Fed Rate Hikes",
-      "source": "TradingView",
-      "score": 9,
-      "published_kst": "12/11 00:37",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFEwSFRNdEp6WWRHYUdvX2VaMUVkR0Uyald1cWZnSE9pSGxCdDVVRHRrRzBDTkhSN3Nqb01uWjRLaVNNd1FySmloNGhKWDVpOXF2cEMwV2tsNGJvWU9HeEMyaHJyMGM1WHVaUGp4dkVMUWFyX0swZGVCTi14Q0pJSnBfcFhBd1UzTmZxOVUzUVM3UzU5MGhYeE1xUEV0eHVHbzJoajkzYTB4aXh6alhwSDg4UQ?oc=5"
+      "title_en": "Foreign Investors Withdraw $26.7bn From Asian Stocks as AI Concerns Hit Taiwan and South Korea",
+      "source": "Tekedia",
+      "score": 6,
+      "published_kst": "12/11 22:23",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMm45UHh6OWpHd2hza0Y4RFdwdEx1S2J2bDBhVkRXdlRad3V4VWZaSGZNS25xc2o3Nkl3ZGl1Z09kaWNjZHhzdTBQckswOU51OUtFRFM5dURxUFd5bU50QjdhX2xBNDF2LVJLaEw1UFNHNWo0cEtnOFBoVldSb3NWRG83TFVSYTM5MmZSaVdaMnZ6U3hvYzZWY3VvR3JjeU1xdnM1dVpjWlluVk5Kb2ZSalU3dERUeTE3bmc?oc=5"
     },
     {
       "n": 30,
-      "title_en": "Risk Appetite Constrained: Asia-Pacific Stocks Surge Then…",
-      "source": "Longbridge",
-      "score": 9,
-      "published_kst": "12/11 00:26",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPaXZza0tvcEtqRE84YW9fM2twTW8wYWxrSGNVOEk0OHlRRVp2TEZNMTJ0WUxBWHlMY2cyRnd4RDJvdFVpaUxjUTZkdnpYUWRvdmc?oc=5"
+      "title_en": "Global Stocks Fall as Risk-Off Sentiment Sets In",
+      "source": "Morningstar",
+      "score": 6,
+      "published_kst": "12/11 22:20",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1BSaWRmNWN5OEVDYmo0NEx4bDIxcmRUM3pRenpUWXJHb2NKcFo3Q1M5cTJiZmVlX2t0WG9ZblZndUlISjF4UGc5S3RJMldJazlLSnVzTEpkWFZpcER4YWZobEJLMTR2Qk9HZWVDUW8zY1BWbUZDOGxHZ3VOa0tCelRWeHpmSE5ROEZKalg3TEQ?oc=5"
     }
   ],
   "earnings_calendar": [],
   "korea_points_rule_based": [
-    "필라델피아 반도체 약세: 국내 반도체 시가와 외국인 선물 방향 경계",
+    "필라델피아 반도체 강세: 삼성전자·SK하이닉스·반도체 장비주 수급 확인",
     "나스닥 변동 확대: 국내 성장주·코스닥·선물 갭 출발 가능성 점검",
-    "원·달러 상승: 외국인 현·선물 수급과 수입 원가 민감 업종 확인",
-    "미국 AI·반도체 감시군 동반 약세: 국내 반도체 추격매수보다 지지 확인 우선"
+    "유가 급락: 항공·운송 비용 완화와 정유주 약세 가능성 동시 점검",
+    "VIX 20 이상: 지수선물 변동성 확대와 옵션 프리미엄 과열 경계",
+    "미국 AI·반도체 감시군 동반 강세: 국내 HBM·기판·장비 대장주 우선 관찰"
   ]
 }
