@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-12 20:11",
+  "generated_kst": "2026-12-12 20:26",
   "us_session_date": "2026-12-11",
   "indices": [
     {
@@ -825,6 +825,14 @@
     },
     {
       "n": 23,
+      "title_en": "Investors seek balm in tech earnings after bruising week",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/12 06:29",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2lxZXFzMVV3X0ZXNFpJdVFwVm5QRk1ld21TX1dyVndhWTdfVUVUcHBwV0ozcDBmLWJHcGJicGt3MU9wcEJtbWk4SDBKcWVUUE1RMFBtcTA3aDlrd1VlaERBVkVlRDZ2c0o3SU5rblZBTUhZUU1ldzA4cDFyeHpjX3RtUm9vQ1pfZzFKaE1MSzRZYlM4RDZMbXZHWXdocVE?oc=5"
+    },
+    {
+      "n": 24,
       "title_en": "Earnings Calendar and Analysis for This Week",
       "source": "Yahoo Finance",
       "score": 8,
@@ -832,7 +840,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5"
     },
     {
-      "n": 24,
+      "n": 25,
       "title_en": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low",
       "source": "Yahoo Finance",
       "score": 7,
@@ -840,7 +848,7 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTNvYUliSVFOTUNZd1VWTFVtdGhEZXRiUjVkeXpodkl2UXE3WWVWeVlicDNtOTNfTW05Q25zUUVsandkZ053N1pHV0xVOVV0cERfeThweGhNMmM5c185dzJyWUJsLTNmdlZJVTNxRWwzVGRvOVNWajNNNU5FaVMwOUJNcTJiSHNRNFRfczVDU3lwbkdG?oc=5"
     },
     {
-      "n": 25,
+      "n": 26,
       "title_en": "Planet Labs Stock Plunges 17% Despite Beating Estimates",
       "source": "Yahoo Finance",
       "score": 7,
@@ -848,20 +856,12 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmdxTHBzN2RHWlJ6VVVheVFXSUFNVDFTQXM4MDZWNVd1d2VONzdKTTh0U3NFSW5FZWtpODZnMDBCMDE1LTRpNUVGMzdqbzk5eDdQQlFjR3M0LVFrbDhEa0hjaEZTa05CMlV3ZTdQRGw1TVpiWEMtLUNFYkxOWE93NkkzWTM2TjJKUzYwZ05wTnNwYkc5ck5HQQ?oc=5"
     },
     {
-      "n": 26,
+      "n": 27,
       "title_en": "MercadoLibre Stock: A Director Just Made the Biggest Insider Buy on Record",
       "source": "Yahoo Finance",
       "score": 7,
       "published_kst": "12/11 23:07",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0wydDkxTXlNYnFvUVl2ZHU2RzBfMm56SUt5dE54OGsyV0d0YmcxWmdMN21OUVllZXB0NzQ0SWtHYno4cHNSeGItaUJ5RUZHM1RlNmxiWG1INUdLTks5b1R1Z0dSVVpudHR2WmlkcGFiQ2Vrb3pNYWk4aXRValo0eEJEUGJybjYwZ1QydENBNVRNcnV6QlpLQ1p0MFFkS3RjZ2pCTQ?oc=5"
-    },
-    {
-      "n": 27,
-      "title_en": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
-      "source": "Yahoo Finance",
-      "score": 7,
-      "published_kst": "12/11 20:12",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzA5NGhBT29DM0xiMG5fOWZYRnIwSGV5aFpTckNLWldRWTBvdk0xN3NlYVFDcEFIY1c0emtzWGtldmFKblVKWF9fVjFlbU9qeDBrdlFUSnRTcXhicmhJcGVFRUlZZ05UM2FFZDFRaTltcTA4RUE4Zk0wY0V2VWdVa3Q0S1ZjNEI1RkV4X3NuOVVPc2N1amdfUHhEaVhidw?oc=5"
     },
     {
       "n": 28,
@@ -881,11 +881,11 @@
     },
     {
       "n": 30,
-      "title_en": "Foreign Investors Withdraw $26.7bn From Asian Stocks as AI Concerns Hit Taiwan and South Korea",
-      "source": "Tekedia",
+      "title_en": "Why 5-Year Treasuries May Be an Attractive Hedge for Stocks｜Goldman Sachs: The Markets",
+      "source": "finance.biggo.com",
       "score": 6,
-      "published_kst": "12/11 22:23",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMm45UHh6OWpHd2hza0Y4RFdwdEx1S2J2bDBhVkRXdlRad3V4VWZaSGZNS25xc2o3Nkl3ZGl1Z09kaWNjZHhzdTBQckswOU51OUtFRFM5dURxUFd5bU50QjdhX2xBNDF2LVJLaEw1UFNHNWo0cEtnOFBoVldSb3NWRG83TFVSYTM5MmZSaVdaMnZ6U3hvYzZWY3VvR3JjeU1xdnM1dVpjWlluVk5Kb2ZSalU3dERUeTE3bmc?oc=5"
+      "published_kst": "12/12 03:21",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qX3Q5WEEzSGRRd0ZUakRpaHhjeWtkV2ZxR1VlRDhnYkJ6R2dBTVNMdlhvcWRrNmJvcGtFX2hKWUdsZ3c3bFZjN3hCUFhGaHNyem1DOE81Q1V2RE9zNERv?oc=5"
     }
   ],
   "earnings_calendar": [],
