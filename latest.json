@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-16 18:29",
+  "generated_kst": "2026-12-16 18:30",
   "us_session_date": "2026-12-15",
   "indices": [
     {
@@ -41,8 +41,8 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1357.88,
-      "chg_pct": 2.62,
+      "price": 1357.47,
+      "chg_pct": 2.59,
       "as_of": "2026-12-15"
     }
   ],
@@ -720,6 +720,14 @@
     },
     {
       "n": 13,
+      "title_en": "KOSPI Rebounds Over 3% as SK Hynix Surges Over 5%; SoftBank Drops Over 4%",
+      "source": "TradingKey",
+      "score": 13,
+      "published_kst": "12/16 13:00",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ3NMM0NmTEhVT1JyYjQxNW5QX2cwS0lwZmtaZWxMSzFnU0R4UjRlbVRPZzU2Q2U2bUlhOXVmU2EyekI5TVl0ODh0MTZjaG5OSTFaU25UNjM1Mm9LeFRDUEFJOTRORFNoVkdfNjFyRWxfN1Q5bnV2QmZERGQtdjBSVFotU0N4WmNTT0dsdFVGYmw3aUwxM2tkZjAtUGFuaEhITXJaZzJ0RU9tZEQwOEt0dUh5LXZpUlVxZmtzX1pHTnpTSG9JbEt2VUFxSlNlQVVVb2Nra05taDR3Nzd4d2ltOEJad0ZscTlHUlpmY2dQT2lqbWxLTlFN?oc=5"
+    },
+    {
+      "n": 14,
       "title_en": "Iran warns US warships will come under fire if they enforce Hormuz blackade",
       "source": "The Times",
       "score": 13,
@@ -727,7 +735,7 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmhUQkVZWVBKSXpHLS1Cemd6VHFmVk1UMkJ2RUZqcVF1eW9neFpJYS1SNS1GT3pZSVhGY29IcFBUZko0aGd3S2xuejNxWWM2SWFsbFhxWklyalNMVU82TlFTd2JsdEpPanBJc2xlSW8yc1pIWkRMdm1GV3dJQ05uTU9IRUNXdDlkREtHclJUb2tuZjNvYUJLbjBEdTRVcDVPaUk4X3BPSnBDdWZhTllz?oc=5"
     },
     {
-      "n": 14,
+      "n": 15,
       "title_en": "South Korea's Single-Stock Leverage ETFs Lose Four-Fifths of Principal in Six Months as Trading Value Evaporates 97%",
       "source": "BigGo Finance",
       "score": 10,
@@ -735,7 +743,15 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52S1FRVHl6ZjhvbTlzb2VPekVCY084VEZGOVNDOThxT2J1TXFRQ0JrWW92TENyZVFoZVgyWkJIUENlMGt1R1kxWlM1cWFscVV4cmlPOUNwdUZjT01jTFFYM3ZXMWRBVWF5VXNmWC1pdlpPNndjT1E?oc=5"
     },
     {
-      "n": 15,
+      "n": 16,
+      "title_en": "South Korea's KOSPI Seen at 5,000–10,000 Next Year as Brokerages Map Out 2027 Investment Strategy",
+      "source": "BigGo Finance",
+      "score": 10,
+      "published_kst": "12/16 13:55",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOMXdfVTVTZnNOVHkzc1NQZTQ4N3lQclhINGc5NU1TVjVMUXE3aHk1MllUMmtqM1pjUHRua2FvWDBJNkx1SDdrZ2l5OFQxWEhGVjFFNVMxczlqUGZ4V3AxVVNQaHFycjlidzhLQlhtd244eEQ3OVE?oc=5"
+    },
+    {
+      "n": 17,
       "title_en": "Kospi enters bull market as SK Hynix rallies 6.8% in Seoul",
       "source": "scanx.trade",
       "score": 10,
@@ -743,15 +759,7 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3Y2WnpZenlpVTVOSWphcFo2SHFsU1FzcUlRLUw1ald2REp5OFdVSVZxMUtTTjVnX3JOWEstakE0VnByejRsbGF1anhRSDdwdlRFTnZLVk5FODRjMC10dEF1YkcwZVhrcE82SXYyX0tuWW9JYjM3QThMdDdlQXM4cHJiSEdmcEdpME5TQkJVVDJEODNXZ3VoUzhWNXMxQTE5cGQ3WmI2YUtJOWdNUFVlU2l4alJnc2s?oc=5"
     },
     {
-      "n": 16,
-      "title_en": "South Korea’s KOSPI rebounds as chip stocks recover, won weakens",
-      "source": "The Economic Times",
-      "score": 10,
-      "published_kst": "12/16 13:20",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1pHeTBsei1VeDdEYUpEQUpoN3dpdjlMSm9QTGlDTUNhMWstN2cyTzdIcl9kcmlfSW51MVdvcXNFbVpRM0VNS0pYa2dWSm9ndFY3YlYwYS14NzNUZmxQRF83ZFE1M2VrdHdlMTV2RGhNdVhXWnpLUDJHeG5kYmlZN05KUW1zbngycTNfa09BaDRuYl9tdjBEcEtWWEhKLXY1RWU1cVlTNDAtLVh6UmUwVG9aXzhyVEFPbGtkNjNaeHRxeEs1Vy1DRG52NjVOVlBQakFvazBR0gHbAUFVX3lxTE1JazdQTzROTmZBblZrQ2o0SXlEWkVkTFZfelpSVGM5UUdqSXN1X0ZrOGZ4R1ZaMm54bjdXemtpV0VQZzZRNjJ4ajBBMTNJZTc1enNMSHJRbFZYcXpoYmhpTm4yaEcxQVZ5WmJ3dEJsLWdjX2JBcmRJNW1KN0NhMzZaVnFzWHFFTFhmcG5PWUFxUzY2WGZkYnBvTFB1VTF2VXY5M21oZWZSdmVXYkhTUXdNQ3ZlZUh1dkJvU3ZZZVlJcGVvenNmdVpUUE83c0FxRERPeU1nREdMVDEycw?oc=5"
-    },
-    {
-      "n": 17,
+      "n": 18,
       "title_en": "Foreign Selling Streak Sends KOSPI Below 4,900 as ETF Payout Adds Pressure",
       "source": "Businesskorea",
       "score": 10,
@@ -759,7 +767,7 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jUEYtWU8wWU1abmlPRnNkOXA3anVOcmljM3Rfa2p4VjlHT1JhZ1RQZV9IcXQyT05vT2FDQkFfUU9QdG9QUzFrRThTdnRrVmJIQlVqdHpDMkZ1U2dmU3F4Y0VQTE1xeVNpX1EzTzlqZWVLZm9h?oc=5"
     },
     {
-      "n": 18,
+      "n": 19,
       "title_en": "Samsung market cap slips below $740bn as chip stocks tumble",
       "source": "mkbn.mk.co.kr",
       "score": 10,
@@ -767,7 +775,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TeV9tVTJERlJxRU1ueWF2NGlhVnBiR2I0VDk1ekQtby1URm1qclFobTAyMElnSTAwS0haZ2p0ZE9KMFVTWmZiOGx3WUdRR1hINXJrZ0Fn?oc=5"
     },
     {
-      "n": 19,
+      "n": 20,
       "title_en": "Top Stock Investors Now: Buy Samsung, SK hynix, Take Profits on Rainbow Robotics",
       "source": "매일경제",
       "score": 10,
@@ -775,7 +783,7 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwcjBybExBRV9fd2J1UW5zb2UxSGt1Tzc0Yl9iVF9KbGRjX1lIVDZOUFZIWXJ6Nm02OHpRTlQySENvRDVJZlRkUC1rZGFrMzg?oc=5"
     },
     {
-      "n": 20,
+      "n": 21,
       "title_en": "Nvidia Has Given Back the Reinstatement Rally Prof G Markets Called “a Sugar High.” Is the Worst Over?",
       "source": "TIKR.com",
       "score": 10,
@@ -783,7 +791,7 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOVhhRkNBdEt3N1RZWGliWGY1RUpVSzRyT3FpZGdJbUdjOW1WajhiOVlIX3VNcmFDaWNaVHlWTXhQTjhObG5zQTBaV1F3b0hzNmRfTFBLS0hzVG5teWpObFdZTDgzSGR2SEEyOEJBRGR2SnRfVUtETXB0cjNFRHJZcmZZOVRhR3dyZUEyb0RvOFFwSzhCZWJpZ2gzVmcxYm03dUZrOUh4Vkg4UFY3TE5sSXA3SzVPd0VGbmZYNEdhY1Z0RTFPaHdsVlNlMmNaYTFINHlz?oc=5"
     },
     {
-      "n": 21,
+      "n": 22,
       "title_en": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
       "source": "The Motley Fool",
       "score": 10,
@@ -791,7 +799,7 @@
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5"
     },
     {
-      "n": 22,
+      "n": 23,
       "title_en": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
       "source": "TradingView",
       "score": 9,
@@ -799,7 +807,7 @@
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeHpsamplc3BQbkwwdEtYZFNLWS1oZDhvN0xLWXJ1d2xGRGdNQXdxeGhHRUQ2VThyYU1JajNGT3BJc3NRdDMyQjJjMnZhbXZGM3BaWmZuUHJtZDBRa3ZRQV93UXMyREx6S0VvN0Q3YmhvTEtheHFVQUc2MFkyY1pyUHlWNFEzUlE2SGJUQkN2Ql9sdEhKdTBjaWNwWEpfZHYtb0poYzBtc19USkZpU1R5N29faEpFQm9QaTN2LUo4aFd4Q3BJZ0hpR09lcmVwbk1WWTZGMGVadUtOdE00NkJxSVFkakxlNHpfa1hLeENKNVUxTEd2S09ocE9oZw?oc=5"
     },
     {
-      "n": 23,
+      "n": 24,
       "title_en": "Korea Investment Management Launches 'ACE US AI TOP6 Plus' ETF Combining AI Models and Infrastructure — Anthropic Takes Top Weight at 23%",
       "source": "BigGo Finance",
       "score": 9,
@@ -807,7 +815,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95RW44U1pub2V5WTdDMlhSMU9DejFzTXYwMXRWTUNEX1pVcDFGSlBSemJDSmoxVkdCb19EWnNsVmhzNjd1b3laclZnRmhyOURJUEp6TkdRSXl4ZTBaRy1EX0NIN1VjUDJKUndiSjJlUVRqRWlTeGc?oc=5"
     },
     {
-      "n": 24,
+      "n": 25,
       "title_en": "Korea Investment Management ETF invests across AI models and infrastructure",
       "source": "Chosunbiz",
       "score": 9,
@@ -815,7 +823,7 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2o0WHBXblF2UWR6UE83dUtISnlqaFdqcWdJWVpCbmIwaHE2Y3FKNW9JX201bWxTcm1TOU0wOXJ5eGRpTkVFN3BLSEVCSXVKNFpWNmpwbzBnYnZMaWRVdTRsWGtBZE5PdnhIUEZ2OVZ0Q3N6NjNKSndwNHlIUlZRSNIBlAFBVV95cUxPQnVNX2hxWW5MUnhnRmdYMFctc1N5amlzOWN2UXkyS1Jwai13S25tc1RqQnFYUHRZVmFobGY5X2FWa3ZIOF9vUmoxbUZ0cEVuMzhEbnoyVldWNEtXWV9kdHVZSVZBWndReE1wN0VIQjk3WXhCbEJoaDdzUVNwM3BYUUVWdUFQOE9pemx5QnBaMnpVb3NM?oc=5"
     },
     {
-      "n": 25,
+      "n": 26,
       "title_en": "AMD Stock Rises 1.8% to $415.79 (Dec 15)",
       "source": "Gotrade",
       "score": 9,
@@ -823,7 +831,7 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kNl9PeDVXcEJFa0hmekdzWFo2OFZJc29wOHIwU3h0MG9Idy1nMUhwbXZRRnhXSk9uUjhTUklVNVFBdi0tV2ZBeWlHX3BRR0J6OEtCakItbDUxakhOdXFJY3FMOHBXYjM3R0tUd3VwOFMyUGdTd0VfQ19Ldw?oc=5"
     },
     {
-      "n": 26,
+      "n": 27,
       "title_en": "Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout",
       "source": "TradingView",
       "score": 9,
@@ -831,20 +839,12 @@
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOODlKc3hQNHdMMC1PXzEtTFlUZklnclQ4RUNlSHJLX1VENkxYLV9mYTVkNnNLLUUxRF83ZEs4c1JlZm5KQkFRdFZ5VDZjSWJXSjNpRkdsc1VKYmtTSFFVYnluOXVqdEhtNGdjbHNOQkxNS1ZaMzIxTUt4YTVNSkNkX1dFRGdnYnFTZzFsWVVjbWp5eVVxRWZUTklXb0xaU2RzNDhUcGtWQy1mUGViaDczUXFJRWt0UXY0VU9FMUNZVkcwazl6YUQzTE1wSENYby1aX1p3VHhRVHlXX0R5bWUySGhmc2NRdHpJcDRQUFdyWmxYbGtIUGVNcklxR2VHUQ?oc=5"
     },
     {
-      "n": 27,
+      "n": 28,
       "title_en": "Robot Stocks Surge Ahead of CES 2027 as Samsung, Hyundai, and LG Prepare",
       "source": "조선일보",
       "score": 9,
       "published_kst": "12/16 10:03",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGpkSW9OZ3hXbHBtWnJScDh3X1A2czdyVXJ1T1hybEp2enBsUVlaWUZmT1BtNHcxQnFoSkV5dWFpSl9udDJRd3VoSDZBQVNFNkNuenQ4YXZFdm14VUdaY2U5UjJya1AtWmVLeDFJZ0FXelEtZGZTSlpEOWsxOF9CVGpsR1JRME4zWXdlYzJn?oc=5"
-    },
-    {
-      "n": 28,
-      "title_en": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
-      "source": "The Economic Times",
-      "score": 9,
-      "published_kst": "12/16 09:46",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPclFqT0lkUkVPVF9ObTJleHlydmV5ZG9KRktaM2lUZEVqOUpJeEt3YVdtbHBBV1JRTnQwcmtmbFI2SWEtVW9yRVpqQmxOU1VFM3diMndfMURvMnlldWhuc3dERWZDZEtyaUV5UDRhSEM0NFRhUlg5cGRfMlk3Zklac0g0QWM3TmFLalJoN2h2a3BXY0F0RHpXRjZrZEQzRnhCVUlkczdrNkVtSnRyY1o0TEYwTHhRYV9BN200ZFRxcUM2WERmNEhVbE5LOEsxOTdVU1ZDTVhqVUtnd9IB3wFBVV95cUxOczRkZnBuak9PMFNvOHY2R1VYc1BVcVNiOFFyRlNjYWZpa3ZvelJ5VTBwdXhTY1RvbXNzY09WZDhFS2s0SU1XZHZNSVphUnpVR2hLTTFsU2hBUEE2S0Q0ZXF2bGRJRjV1WERZVElMV1dfYlRpSm41b0Q1S0ZHUVpMTU1DeUNVVUFKM2lfcFl1RU41RS01dWQtUldHN0dBcnVlOEQ4Tkx2ZlRKZHlfSmhkQi1PZ2JqMjhCMmp2RnZISzJpQi0xYzRNMk9EVkZvZmQtandabFNCRlZkY2tnaVZJ?oc=5"
     },
     {
       "n": 29,
