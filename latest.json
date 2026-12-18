@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-18 09:27",
+  "generated_kst": "2026-12-18 09:39",
   "us_session_date": "2026-12-17",
   "indices": [
     {
@@ -55,15 +55,15 @@
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 80.54,
-      "chg_pct": 2.81,
+      "price": 80.53,
+      "chg_pct": 2.8,
       "as_of": "2026-12-17"
     },
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1337.18,
-      "chg_pct": -1.18,
+      "price": 1338.68,
+      "chg_pct": -1.07,
       "as_of": "2026-12-17"
     }
   ],
@@ -678,11 +678,11 @@
   "news_candidates": [
     {
       "n": 1,
-      "title_en": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
-      "source": "Yahoo Finance",
-      "score": 22,
-      "published_kst": "12/18 07:06",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMk1vdHhhbmR3UDNnZGxCTG5lZEUzb2p6LW93bTNqbXlQR0hIb0dMdHByWUVMbnZkRjZyRnpzdElKN05GU2FrY3BCbWVjeFBPLTN3Z3gzSnIzcndkMHZhWkVuN3VWS0hiWmNtd21ibzh2WUxRckk2ci0zMm9valgzWmw4eTA2alZXX1RYeUN6OUstTGhX?oc=5"
+      "title_en": "Micron Earnings Impact Japan, South Korea Stocks; Nikkei Rises Over 1%, Kospi Gains 0.19% While SK Hynix, Kioxia Fall",
+      "source": "TradingKey",
+      "score": 19,
+      "published_kst": "12/18 09:37",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMk1JdFpqRko4TzNiVXBtX25WNWpkMzM5T1FwTkc2dVRzMmsyTWJhOVFLUTVPVmNKY2Y1azk2bWRuMHIyc1h4MmFRQW9Kek1ad3pPTEdfTzFCa0p1bERPRmpDYW9EaXdVX0xCUm5UTW03NzcxY0lxTUo0V1BXUzNDWTYxVDlKVTFtYTNiaHpiRlVlVkN3d3hjQ1B0LXM3TnV0V1NyZUxxUjRnX0pDUWpIVUVrSWR2RFAtX1FtcndLSDd2S1hFOTZZUU8tSU9zdExaajBweEk2bnBnZjBP?oc=5"
     },
     {
       "n": 2,
@@ -742,6 +742,14 @@
     },
     {
       "n": 9,
+      "title_en": "KOSPI Opens Lower as Micron Outlook Disappoints",
+      "source": "조선일보",
+      "score": 15,
+      "published_kst": "12/18 09:24",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHBNQUZjdmcwOXJwSFFEVERGb1FQY0RHWmI3WEtYTVNxdEZnZkVzT0ZFaklIalM2R2YwUnVWRDNCM1Z1bG1qTXJZOHIwQkRGLUx6Z1V0RGM4Rkk3LU5DOHRpbjRONngxcFgxcGphUTJ3ZVlWLXkxa1dXUkk5NXZYYTNMdTlTdEVPRGN4ZHpn?oc=5"
+    },
+    {
+      "n": 10,
       "title_en": "Samsung, SK hynix Rise 1% as Nvidia Soars 12%; Samsung Back Above 180,000 Won",
       "source": "Seoul Economic Daily",
       "score": 15,
@@ -749,7 +757,15 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaTRhWk9Ob3JjVGxINXdxOHZsWXZFV2ZmcmFtbFg1eXdZZThmaWpuS25OVy1mc29BbFVNT2RsWnkxbHk3cUpadWlrd1hYWWFrNzhnRjVPeHdrQlRLZXpkZDhPRWZOME5aMFdhUTFZZnNqUW11SDd0cXVvWW12Zm1HT0lULW1sVnRNZWlUSDVaVVZrWW9UUERST1hBTjJOdXdS?oc=5"
     },
     {
-      "n": 10,
+      "n": 11,
+      "title_en": "Seoul shares trade nearly flat despite semiconductor boost from US AI stocks",
+      "source": "머니투데이",
+      "score": 14,
+      "published_kst": "12/18 09:28",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12b0hUTGxlM3JhY2lmU1RrY1lidG8ydFRYSExlQnlKaC1Ub0I0WkFNb20wSC1lX3ZJWVdtWE5wU2VmOFVpbmZQNEpIZ1dmY2RsdWlBYzVjWXRDMlcyenZTLV9EejRQN2JYRVNONg?oc=5"
+    },
+    {
+      "n": 12,
       "title_en": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
       "source": "Yahoo Finance",
       "score": 14,
@@ -757,7 +773,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGNKVHNsSlBhWDBGUXlkU3FjQV94ajFrbV9ucExDSkFDYWIxN3NYb2Nkc0pnRUNNeXh3a203Z2kzeVJhckdzZE9fN2NOdXc1T0hrQzBBNmpuRmNNMFlqSTY0X0hsNlhZb0lKQjdJem0tSm9lYjUxT1RtRk15YXlqOU1FaThySEl6Q2FNNWNsWElnX0N0UWJmRlRR?oc=5"
     },
     {
-      "n": 11,
+      "n": 13,
       "title_en": "Micron Just Blew Past Its Forecast. Wall Street Still Wanted More.",
       "source": "Yahoo Finance",
       "score": 13,
@@ -765,7 +781,7 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1QzMk5NUDBoYU5mMGNvT1kzc2FMXzVYTE1PUF91UW9TX0tYZnV4MU5yUEpEM0dMNlY0aFhEYmlTMVhzRjYzTl9kQ2VadHAzZWlSckpCbi1RVm5wTFJuQmc0XzN5Smd0em9RYldDeXUtT1B1eXhXUFpOV3FhV0lXQzR0cHpWMHR5X1FxR3lobURzalM2RU9GNUE3UQ?oc=5"
     },
     {
-      "n": 12,
+      "n": 14,
       "title_en": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
       "source": "Yahoo Finance",
       "score": 13,
@@ -773,7 +789,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5"
     },
     {
-      "n": 13,
+      "n": 15,
       "title_en": "KOSPI Rebounds Over 3% as SK Hynix Surges Over 5%; SoftBank Drops Over 4%",
       "source": "TradingKey",
       "score": 13,
@@ -781,7 +797,7 @@
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ3NMM0NmTEhVT1JyYjQxNW5QX2cwS0lwZmtaZWxMSzFnU0R4UjRlbVRPZzU2Q2U2bUlhOXVmU2EyekI5TVl0ODh0MTZjaG5OSTFaU25UNjM1Mm9LeFRDUEFJOTRORFNoVkdfNjFyRWxfN1Q5bnV2QmZERGQtdjBSVFotU0N4WmNTT0dsdFVGYmw3aUwxM2tkZjAtUGFuaEhITXJaZzJ0RU9tZEQwOEt0dUh5LXZpUlVxZmtzX1pHTnpTSG9JbEt2VUFxSlNlQVVVb2Nra05taDR3Nzd4d2ltOEJad0ZscTlHUlpmY2dQT2lqbWxLTlFN?oc=5"
     },
     {
-      "n": 14,
+      "n": 16,
       "title_en": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq rise for second day; Nvidia jumps 8%",
       "source": "CNBC TV18",
       "score": 13,
@@ -789,7 +805,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWNzSERuVkVob0dYRk5ZeUxWM09EVmt2VTk1eExidlF6RW5USDZZbEU5TW95WWJhdS1TcUlEeXNrRFFwNGdTRXV3eWtwV0NuaFl6WmUzU3Y3VFotMzBPOFBLZGNrdnJReXMya3lLNlJWdVZHdEhBRkljOWJEQmo2RVQ1eGhRZXhjc3Zhd0lnd24wLVVOQlBtc9IBngFBVV95cUxOVEZibl9BOWE0RkcwM1FodUh5Z1A5VkYxR3M3c1pGVHlEQzdNV25NT1A5bnlSNkJnNk91ZjJFbXZQLW82a2R5ZVdIUjg2bEp1RTVudFRwLUxCa3BDc0l3bXVFcHh4UVVKaEswaEhNNXFSSXZlTy00OFBJbzhpNVlsMzVrNWV5dEZXSllMcng1eGdwT19FMktxMWZOWmE0UQ?oc=5"
     },
     {
-      "n": 15,
+      "n": 17,
       "title_en": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further",
       "source": "Yahoo Finance",
       "score": 12,
@@ -797,7 +813,7 @@
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkR3VlYwTk1wbkpJR19qWFlNUHE0NkUzVkxYU0NacVlrdWJJV2hIUlNGamNCWmEzZFNKMGd5T3dIcGVXSVJOWlZjeEhLa21LMjZObFB0V3NsZmczQTBJQUJXUkFnT1Ywd1N2YWxIWjZkc3A0Yl9jZXpSOUNKVW9XNXJZcmJCNE53aThXR3F2Tm4zZFo2ZGZ0ZURNcWRxeENEQmRrdThvTko2MFBIWHY3bm81TlR5SGVxZWtXNUQ4eVRaVXN1TWJ6cGJJX0VjOV8zbVFoRUN3NGtxUjNwVWo4VGYzaw?oc=5"
     },
     {
-      "n": 16,
+      "n": 18,
       "title_en": "UK PM Burnham to confront Putin at G20 summit, rules out walkout",
       "source": "The Business Standard",
       "score": 11,
@@ -805,7 +821,7 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeGJZbHFuUDk1ay02Mmw5Ui1hWlZUMmV1ZTFiUElxY1NXaF9jME95N0RlUjhRUmZCRklaWE5LTFRxMUpFeGFoMGhKekZaUFg3NzQ4V1cyb0RIbzRZTzdOQjI3ZGdfbm1rODVLclI4YjFndGpLc2V6Q1pPT29pUmxCdWY2TTlNQ1F4YkFHNHhiajNUY0lkSFlyWWNibw?oc=5"
     },
     {
-      "n": 17,
+      "n": 19,
       "title_en": "Mediators Set Up De-Escalation Channels Ahead of US-Iran Talks, Source Says",
       "source": "EnergyNow.com",
       "score": 11,
@@ -813,15 +829,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9XY1RIS0dyRHREWmRIQThiVmp4RklrTmJlOXhoMHVPcFhMOUNqVzBWY2NqY24xVjh0TTM0YmZDZXJzNDF1WHFkTTdEZHlzTzVuWlRGUHNRNG4zY3NZcnMwQkQ2MlRQMFhCLUY0eG9UVl9VQ245d3d0LVZGMmFzb29mVWJnU3dCREF6azlmbi1IaldNVHZqTFBXWTRrd2hIbUtfTktORE4?oc=5"
     },
     {
-      "n": 18,
-      "title_en": "Micron Rally Boosts Japan, South Korea Stocks; Kospi Gains Nearly 2%, SK Hynix Jumps Over 5%, SoftBank Advances Nearly 5%",
-      "source": "NewsBreak: Local News & Alerts",
-      "score": 11,
-      "published_kst": "12/17 09:28",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNem9LdFY1Qk1yS2h4WjdRMXBkQUQ4eTQzUW5semc5dzlBTF8zNVhGSjZJMWxLX1NsZ3NXT21ZMlJvek4tdmE3ZWk1M3pYQzFjNDQ5THRuOXJmaXVWb29BNWpGbWM0ZEwzdUFzdjlMeU9fOXV4VEZxYTNDOTMzS083YkdITGVVaDBJUEMwSU5wczY2dkhwbDl5Mm5laG4tVmxqR1ZHWlNpeC12V1lRSDktcjZhMzRpM2h2d2VFdVVWUkFpbEZsLU1JWUdSTXRrdWhEcXJQXzJ5VzlIRUhEczliZTZLWFdPUWZUZWhnRVhmckVxazZ5VEIzSG8wZVRmOGZqLUZzYkhn?oc=5"
-    },
-    {
-      "n": 19,
+      "n": 20,
       "title_en": "Macroscope | Is Asia heading for an AI-induced financial crisis in 2027?",
       "source": "South China Morning Post",
       "score": 10,
@@ -829,7 +837,7 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDRuXzRJcTZhQWQ1NUJtSVVrT0hncC1rRG5yTHRicDgtVmtES0p1MzY4Y0NTcVdId3JiRDladVNpWkE4RUQ5Yzd6NGUzcjF0eEN3TUZTclNTejVzWHNEdGZ3azhnOS1laVQ2eW1kNVJFV2k4UmMyQlQzRkdUVkNoczJVdzF5VlphNXJlel9lN3lZV0NEakFxN1U4U3l4OUlOb3d0bkt30gGmAUFVX3lxTE1pM3BQSXRuN1MteDVMUjNENGhBSFhkemRVOC1fSGtNUWtWQlJhNTV2RTJ2RzIxMTRabktYMlRWTlZ1aUt5LTJuNnJvdEZFNFhwUkdnMGllMTFnZEM2ZnpReml1cWJXTkFfdEpvdkRLdmthT296UGYzZzNkRTNFZzV6VkhXR2NUM09TYUVIQ2otLW5qeGU2RGN6ZmlQUC1lLUFwTFJwb3c?oc=5"
     },
     {
-      "n": 20,
+      "n": 21,
       "title_en": "ClearBridge Emerging Markets Fund Q3 2026 Commentary",
       "source": "Seeking Alpha",
       "score": 10,
@@ -837,7 +845,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDRwRTRaZTJFeXl6OUZpcEZqRVljWDh6NUNfSzFrS0JVQ3VWZmdQOUFXR3EwVVBWV1l1eFZxb29GZE1EZ1NzbFU2QUhQaVJnRkMwbzlBbGpJeWN5TFoyQnpNeWtTMDFRc2RCVzBxT0R5dnVpM1RXZjdNMlpRbzExMDlpbFJ4bnZMY0RKbG95MXJPd3hoeUxWaQ?oc=5"
     },
     {
-      "n": 21,
+      "n": 22,
       "title_en": "Michael Burry Buys Nvidia Calls Amid AI Market Decline",
       "source": "BeritaJejaring.co.id",
       "score": 10,
@@ -845,20 +853,12 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xU3U3RHBSMm9KTGVuaWNHbFI0S1ppYUo0NjZydHBsM3dhU21DRGJtRW5CMG1pSEduR0R1cmdhM2RaYzMwMUZiWmxIeVVPSXRzWWxIdDc2SzJLX0VwbzJ6WXdDNUJqUQ?oc=5"
     },
     {
-      "n": 22,
+      "n": 23,
       "title_en": "Oil Falls After Lebanon and Israel Agree to Ceasefire",
       "source": "EnergyNow.com",
       "score": 10,
       "published_kst": "12/17 19:00",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWdNNFhOakNzanM4OEJDMDJ0SnFnYTNzb2hjV3VjVzdua0VXWS1maXZqNnBOX0h3WEdwb2I4NGRDSllZMlBjalQ2OE95NDFKUGdDWGZjbWNNX0tPaVN1OVRMWVlWNlB1OURmRS1Nc2tEc0JDV1Z3b25aRm5WeGlsYmlhR19DaGxGUC0wSA?oc=5"
-    },
-    {
-      "n": 23,
-      "title_en": "Exchange Rate Rises Again Despite Semiconductor Boom, With Next Year's '1,200-Won vs. 1,500-Won' Forecasts",
-      "source": "뉴스1",
-      "score": 10,
-      "published_kst": "12/17 18:53",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42WkNIRG5OelVpZHRYM0ZTT3hlQ2xZTXBUX3c4NFJ0Y3ZaZnVVYm9sMkY1RkE5MS1ldlBVRE1ENlcxZzFOd0tfZ2pXNTQySWp2UjY0cA?oc=5"
     },
     {
       "n": 24,
