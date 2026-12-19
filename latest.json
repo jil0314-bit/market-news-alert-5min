@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-19 09:32",
+  "generated_kst": "2026-12-19 09:51",
   "us_session_date": "2026-12-18",
   "indices": [
     {
@@ -57,6 +57,13 @@
       "symbol": "CL=F",
       "price": 81.05,
       "chg_pct": -0.56,
+      "as_of": "2026-12-18"
+    },
+    {
+      "name": "원·달러",
+      "symbol": "KRW=X",
+      "price": 1344.02,
+      "chg_pct": 0.39,
       "as_of": "2026-12-18"
     }
   ],
@@ -612,8 +619,7 @@
   ],
   "expected_stock_count": 63,
   "missing_symbols": [
-    "AES",
-    "KRW=X"
+    "AES"
   ],
   "big_movers": [
     "아르킷퀀텀 +25.5%(양자)",
@@ -653,6 +659,14 @@
     },
     {
       "n": 2,
+      "title_en": "Micron Posts Record Results, Shortages to Persist Through 2028, Lifting Samsung, SK Hynix Earnings Hopes",
+      "source": "뉴스1",
+      "score": 18,
+      "published_kst": "12/18 10:14",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5McnVzUGU2MXN5NXJXSUQtNGVaTFRCZWwwOHNkXzhMX0RmdW9EakZrcjZ3ck1oMHZ0cjNCMFY2bVFtaGxqWmhFeVUzSkNhaWo0N0d6WFd3?oc=5"
+    },
+    {
+      "n": 3,
       "title_en": "Shafaq News..Oil dips but eyes 5% weekly gain amid attacks",
       "source": "شفق نيوز",
       "score": 16,
@@ -660,7 +674,7 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UNXBXTTNIQnQ4N25xX0IzZHFyTkJHa2xQV2RFRGJUMm5GWjBkNVpzNkVMVDI4RTVJVmdjMmtZcVNKajRZT245OGQ2amZjUEpVMWVTY2FMNXRjMlFFU1YxbFJMeGdpcEx6ZWpmbzZ4UG5LcEw0d2MwOFhiUTRBUFU?oc=5"
     },
     {
-      "n": 3,
+      "n": 4,
       "title_en": "SK hynix Slips as Micron's Post-Earnings Drop and Memory Demand Worries Hit Chip Stocks",
       "source": "BigGo Finance",
       "score": 15,
@@ -668,7 +682,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KMzVreXRfSlFZWG0xMHFyRWVyalRpMUMtcUY4aHZleFJPa3lHV1F6QzJDQmZvLWVPRFNHTjFMUENhNXlOaWpNb215aWdOYW50LTdwc3BWc2RiejhNczFqRmVHb0R3Qk5tUW5CcGE0MmpleTUzOVE?oc=5"
     },
     {
-      "n": 4,
+      "n": 5,
       "title_en": "Micron's Strong Results Fail to Revive South Korea's Semiconductor Investor Sentiment",
       "source": "매일경제",
       "score": 15,
@@ -676,7 +690,7 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOSmczRUN1cDdwSEI4NURVMGppV3hLRzFLdDZuRHpLWXZpYjdoeVU2SUZjdURNeGFGc1p6cG9wZWpZMlJlZW5VV2VoeXlkRmc?oc=5"
     },
     {
-      "n": 5,
+      "n": 6,
       "title_en": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks",
       "source": "Invezz",
       "score": 15,
@@ -684,15 +698,15 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdjRrbTBaVHFzdEFTUExKMnI5MVIwMzJFcXlRRmp5WVk0R3FKbnNPVWhOQmhTYUFkOXFhXzQzNUw2YjcwNF93RFRyRlItanNqekUwX0c3MjhubUN4X2s1SVlON3pydll6d2R6cjZVSmJZeHdrLTdPM1JUcWc3ZWNwYTZFRjU1bjJsMnc?oc=5"
     },
     {
-      "n": 6,
-      "title_en": "Micron Earnings Impact Japan, South Korea Stocks; Nikkei Rises Over 1%, Kospi Gains 0.19% While SK Hynix, Kioxia Fall",
-      "source": "TradingKey",
+      "n": 7,
+      "title_en": "Lutnick Defends Jensen Huang, Micron Posts Strong Results... Semiconductor Stocks Rebound as AI Fears Ease",
+      "source": "아시아경제",
       "score": 15,
-      "published_kst": "12/18 09:36",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMk1JdFpqRko4TzNiVXBtX25WNWpkMzM5T1FwTkc2dVRzMmsyTWJhOVFLUTVPVmNKY2Y1azk2bWRuMHIyc1h4MmFRQW9Kek1ad3pPTEdfTzFCa0p1bERPRmpDYW9EaXdVX0xCUm5UTW03NzcxY0lxTUo0V1BXUzNDWTYxVDlKVTFtYTNiaHpiRlVlVkN3d3hjQ1B0LXM3TnV0V1NyZUxxUjRnX0pDUWpIVUVrSWR2RFAtX1FtcndLSDd2S1hFOTZZUU8tSU9zdExaajBweEk2bnBnZjBP?oc=5"
+      "published_kst": "12/18 10:23",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hMEJBZVZKVF9JWXZUU2dSNXBKVGh1VzZIUWZNV2RKdFZ0d2hEd2lLZnUyb3JncWlRUjc1TUZHRDh0Z1E5aDI5b29QTWhTUk9lRnN0dUV0UHlQLU81bjM4SzFoTEQ?oc=5"
     },
     {
-      "n": 7,
+      "n": 8,
       "title_en": "Micron Technology, Inc. | MU Stock Price & Real-time Quotes",
       "source": "finance.biggo.com",
       "score": 14,
@@ -700,7 +714,7 @@
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JY1FBemF6ZXZXbjkwSHR6eGh6U2RGeHJWNWVuLW5EVFBiTUtFbEJxMzd6b21lYWVLZ0sxSFI3dkxMUTlBTEhGOTlR?oc=5"
     },
     {
-      "n": 8,
+      "n": 9,
       "title_en": "Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD",
       "source": "Yahoo Finance",
       "score": 14,
@@ -708,7 +722,7 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1lsWUNlRENacVI1WDNrdWJDTTRxVVE0dkVlTGdmODZNSjBmc2FnMFpSVFJ6WGtUMklmMy1zQXlOUE9DRUVrOHNJVXRfNlZXTHRMSWpXbmJqeFM4NXAxdkJUdV9LYk1SdUpwNWd1aGdzMzBmNGMxREg0T2tySi1sX2xJeV81XzBQQ1MwdWRtNnVrN2piZFlZV1A2aHY?oc=5"
     },
     {
-      "n": 9,
+      "n": 10,
       "title_en": "Iran's economy is under siege, but resisting collapse",
       "source": "Reuters",
       "score": 14,
@@ -716,7 +730,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
     },
     {
-      "n": 10,
+      "n": 11,
       "title_en": "Micron Forecasts Revenue to Triple as AI Skeptics Dig In",
       "source": "The Tech Buzz",
       "score": 14,
@@ -724,7 +738,7 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQREJmNHZrN2tXVnFTR1BYNHhEbVBBbE5zeDhfZzhGaGd5ZWxkWndFTkdEVlZodGFEMlppa2tUTmUyRFlsTzRGVGZEYjFQa0NvY3VaQU9rVDlsSWFuUTNkTkxEUWpsZzJVZFIwbUhCazIwcmlJN2NTZGhpUFJmaVRTdFVid0l6anFxN1p2NHl3bW55dU0?oc=5"
     },
     {
-      "n": 11,
+      "n": 12,
       "title_en": "KOSPI Closes Flat at 5,150 as Foreign Selling Hits 11th Day and Samsung, SK Hynix Miss Nvidia's 12% Surge",
       "source": "International Business Times Australia",
       "score": 14,
@@ -732,23 +746,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2VRb0d3Q0FQeWlfV0tkblA4Z005QkE3VTVNS3o5clpXRDhVU2c4dXFzTXRnZDhBUDRlSjNsTzZndy1BWm1oc3hRckZSWGY5OUM0WWtwU0VfVlV1ejFPX3ZrV2x5SExqdXBCUkhPWThBSWhoTDBjQmVqaHRQVERWQ0F6ellMelRX?oc=5"
     },
     {
-      "n": 12,
-      "title_en": "KOSPI Struggles Despite Nvidia's 12% Surge as Samsung, SK hynix Slip",
-      "source": "Seoul Economic Daily",
-      "score": 14,
-      "published_kst": "12/18 09:38",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDZmYzU4eDBRSlVMNzVYRGRWZGtqNzA5OWRLWUx6WTlzbGxzTkFySGxfdXJXaGZKRHdJSUJkMmFwWWhrQU5KNjdyNHBLeldhZFhvbmhjQ3VPUUZCZnFBTlJUTzRfMU5FTkhEZmdnblIzRXljZXFCVTJmNDdWTDNhM2dRN3pkNVliaVV1Mm50c3BhYkZsUnNXbFNxUWxPTGo5V2c?oc=5"
-    },
-    {
       "n": 13,
-      "title_en": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
-      "source": "Yahoo Finance",
-      "score": 13,
-      "published_kst": "12/19 00:20",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkxjMjJmUS1CdXhZeUlJR3haTUItS20wcmEwTTd2MnhDVm9kTUdCMkctSkxiUk1lejU0SzA0Zlg3WGRvTGpIMl9OajFoSU5CbzYtR1JUMFJEOWp4WmtxaWNlY3VUTS1xUGZwVnlQWEQ2emY1WUtwYlMyRWlsYzhVazFlMmhjRXJ3dHFzX01ka25YWTh1blZjVUxzdEpMaUk?oc=5"
-    },
-    {
-      "n": 14,
       "title_en": "Stock Market Today, Dec. 18: Micron Stock (MU) Slides Despite Q1 Earnings Beat, Weighing on Futures After Tech Rally",
       "source": "TipRanks",
       "score": 13,
@@ -756,12 +754,20 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTGNZQm1faW5yWEEtTjYtNV9Od293LXRRZl9mYl9lLWJla0F1RnczSHladE9iRXltQXlLZXpLNVU2T3FzV25rR012SDhlVDBZWHFNTnFjTWhtNFVlaUR5S3R2VlNSSDNiVzlzQ040alJyZ2V6VVBxSktpOGp4ZzdIWmUzcFBUZ3VtTkZjLTJ3NUpiazJSc2FTWjc2NnNkbExCRkVwemd0cWNpU0RnUEpvYXNCNkVob2RLd2xwbDc0R0Y1MHVJMHBNdkJrZDY5Q2s?oc=5"
     },
     {
-      "n": 15,
+      "n": 14,
       "title_en": "Wall Street Santa Rally Falters After Micron's Earnings, BOJ Hike",
       "source": "Global Banking & Finance Review",
       "score": 13,
       "published_kst": "12/18 14:51",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTUwMGhBVW5mcWotS2lId19MVnBDZnd6MUF1SFFscExnTC1XU2haVV9qZWJvZ1Q1R21PREhBeTh4d2ZwWUpYTGdacXZ2cExZU29iN1NFRF9SX0VKZWktS0ZVV1BWTVA1eTVmM1cyUjZ3OEZ5UV9SQXlkZnR4UWgzMmVraXdxZ1Q2ZENDZlpUTHVnQQ?oc=5"
+    },
+    {
+      "n": 15,
+      "title_en": "‘Expectations Got Too High,’ Says Jim Cramer as Micron Stock Tumbles After Earnings",
+      "source": "TipRanks",
+      "score": 13,
+      "published_kst": "12/18 11:23",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTJBLU9ZdHJrcnZCVmpLWVZpSTdCeE5fOUFNRlM3NVM3U2k1QVJ6VUlwX3R0ZUZuUkFxUGJFcHdLWXU2Tk5TNm5tc0k3b19FV0xCcW5ha2FpQW1kNGxsUnRRckRJdUU0NmQ0OHgwTkxnQnJTek1Yc2dHUnpDYW5lRUZuY1JpYUNBb1lXRkNLMzhOVWQ4M29rZTZ6ZENzNTY0MFN3ZXMybWxZT1ZsdXU3UThMN3FYbkVoeGc?oc=5"
     },
     {
       "n": 16,
@@ -837,30 +843,6 @@
     },
     {
       "n": 25,
-      "title_en": "Nasdaq Jumps 1.9% Again as Nvidia, Tesla Lead Rebound",
-      "source": "shattered.io",
-      "score": 10,
-      "published_kst": "12/18 23:40",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEl1cTFmd1RqcS12ZW9Dc19EeDhxSTdQVkhKbDdZY05wZE1zUHgwS3pCbzBIM2k2TW9kOUh6RzQ5UUg2X01HRnhsTHlELW0wRTZEcEVVU3NDcVd4NWhIZzhIamU0Y1QtOHZQRTQ1ZzVtM2RYb0wtdm5aQkhWbnhGMlN5bTJLUzRVRkprNWlpSEJCVTRGWlNhN0w0RHV1dlJkZDBDUA?oc=5"
-    },
-    {
-      "n": 26,
-      "title_en": "BofA raises Micron price target to $1,100 on AI-driven HBM growth",
-      "source": "PrimeXBT",
-      "score": 10,
-      "published_kst": "12/18 20:02",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUZmZFJrYXhmQ2NZQ0ZSNzNBbHY2bFBBdjZIcDRQckl0YWlrRlJhdVNKTVJNVEVOblN5MW9kZ2ZINzNTV1ZBdE56QzRZQ2pjTjhOQVhPVGZiM3d3c3d1TXMxWGpRd0YzZDdpdVgwRnd6QlJyVTlCZE9Janp5VnVGVWZtcS14aHFwTTJ5WTBSelo1ZXdv?oc=5"
-    },
-    {
-      "n": 27,
-      "title_en": "KOSPI closes slightly lower as semiconductors take a breather…Non-Counterpoint Semiconductor Rotation",
-      "source": "뉴스웍스",
-      "score": 10,
-      "published_kst": "12/18 16:34",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNFpjTGVWLTItUTlIem52MEhCSWxTMG1kMVE3VXZmTXVPNUIxUjF0RTRQZ0ZJRmZHSmlyWEpPSWtPRTRYZWNKSDlveGxHbmFrQ1dkZWw5NXBvSk5JVkFKUkRwRmVKZjg2VGFLeA?oc=5"
-    },
-    {
-      "n": 28,
       "title_en": "Hackers access AMP customers’ loan applications, ID documents",
       "source": "Capital Brief",
       "score": 9,
@@ -868,7 +850,15 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNektwd3pyLWVNVkl0dVJ6R0QzVjlLVlpoOXJZWC1OVFZFbkpjVHRNRUN1QWpZeEt4Y1dfZ0U1V0ZtZUtlX2NHMlU5blpubEp0Tkg4eHFiNFo3WklJcWJCYnFaQVAzMmE0dE1NeExYelN1cUVfUk5IaFNTSmV4b2o3cVh5ZE1xamY2YXhtNUtZQ1duYm9kRW1YRkRqS1ZGRGhXSHpMMFlmR3k5TmZ5ZkVLbE9pdl9FanBBbVZvM3ZCZU1Da21UMWxmUlRVRzMxYUM1MkNr?oc=5"
     },
     {
-      "n": 29,
+      "n": 26,
+      "title_en": "Is the AI bubble repeating history? Bernstein reviews two centuries of history and raises five key questions about the history of infrastructure bubbles.",
+      "source": "富途牛牛",
+      "score": 9,
+      "published_kst": "12/19 04:04",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWc2NXk2ZHFRQVFqLS1zRmd2SkVFQ3UwQWdleDBoYWxqTzYyTHB4Y3JqTldtZnNGbE1OS2VqcXhDWVdCamtOLTBkdXBBMS1pbzBpWUlPTnJScC1wLXhKdUNueF9PWnVob1NMTTZVbGJQd29ISnZDaXZtZU1sMmNtb01SeUVRZzV1WkZfMmJiOE5fWExCVU1YNXJhNlF3cHQwNmRFa3g1ODdtcUdLc1E?oc=5"
+    },
+    {
+      "n": 27,
       "title_en": "Micron Says Memory Prices Have Blown Past the Ceilings in Its Contracts",
       "source": "Yahoo Finance",
       "score": 9,
@@ -876,12 +866,28 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbHRueGRreUUxRWZlOW16eDlmNVBWelNObXNzbDNvSTdxa2tuQ1FscHR0RllxdXRGdWhSdW13RDB2dDQ0UkVSYzVyeDVhMXNHRzBXdzVwMFVJc1h0VEJfSDhHYlVySzVqdjMyOTlzNmhDVkJQVnUzY0MtZjY0cWtwOFZPWGhDbUdYVnJZdVppeU9QMFlIbWRyWm5DWDE?oc=5"
     },
     {
-      "n": 30,
-      "title_en": "Dow, S&P 500, Nasdaq futures hint gap-down open on Dec 18; Micron, SanDisk, SK Hynix ADR others fall in pre-market trade",
-      "source": "Upstox",
+      "n": 28,
+      "title_en": "Biggest Movers in US Stocks: Nvidia Leads AI Rally, Progress Nosedives, and More",
+      "source": "TradingView",
       "score": 9,
-      "published_kst": "12/18 20:29",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaVo2OGo1WlV0NHlZZ2RmNmNPb0tPcGhJbVRuN3Zadk0xc04wdGx0bkdBTDBOckxWUnc0RXFBSzVtTG9Ka2VoZXlkSWwya0dvbVkwZzFsUjE4OGxNcjc3ZHR4aWlwVnF1Q1Z2T1c2WGVkeGZYdTMzWC0zZDROZlk0UGh6RTE1OVQzaWRpQ1AtWHg4S3N5endXeEJyQ3JLVG5yNWZESGFRcmxvNkxTOWtxQnV2WlRkbUtUdDNkVmVlSnVXbEFjTzB3Wmg3QjNuUG05QlgzcGpGblBQa0s2Wl9xSklocWxvbUZtX3FCSDVtOE5qS016TGljejJXT3AwZnhZcUEzRVFWb1Z0RXpRRFlv?oc=5"
+      "published_kst": "12/18 16:39",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOYUdoUHJlZDBYRTNZOWJoZVY4QVMzelItSkJQODFJXzA4aVdyRXRrX0dheWw2V2gtY2Roc1k1c3pPLWxGeW1EcGRyU2ZuSjRZbjdOeGR3Mzhfak5mMWltakdlVDlNZzMxdWxZeTRYeWN1RE1DWXVUdUpQenZ2S0Fwajc2R0lLOXpGQ3M2blRTc2kwbTEzUm9RWThTSmh0Sks1QjA4YnJpVkdVTVNvcTQxMXZyX2JhTnAzX3hfdUlJOU1hYXk3YVhJekNJaEdoUEh6VjZ3NmVQR3dBRlVfYzZOaUVNbkFITmYyNVAwdFJRYzQ5bm1MSUVjcC1pTHFZV1FfS0s4TW56S2ZaTGduTVZ1dVNTM1NYVUIzQW9lWFZFVElQNEJZbFZWQzhjUVZoVS00YzVPX3RFWER0eGs?oc=5"
+    },
+    {
+      "n": 29,
+      "title_en": "Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+      "source": "Yahoo Finance",
+      "score": 9,
+      "published_kst": "12/18 11:44",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVY4ajVianRNbF9ERlduX19Lb3VpaWFLektfbk1XajhhNzR1djJPS0xXY2FvU2NDRG9UWTFLSlVnM2k1TGx4SzNHWEs5MkVwS1VQOUtaaXNncXFYcF9WV3VSdmpyMDh5Q3RyazNkUDlXU3owTVVzVGszVGo5ZEc4RUhBM2NJY3FBakI1SmQtNjNYZHVTbkE5T290dnNpdw?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "Japan, South Korea Stocks Close Strongly Higher; KOSPI Surges Over 1.6%, Nikkei Reclaims 65,000 as SoftBank Soars 12%",
+      "source": "TradingKey",
+      "score": 9,
+      "published_kst": "12/18 11:08",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcFRpR3JfZWFLb2lkOHZodlQzT0IxdUNLVGg0VER1NmQ4dXgxam43aWJQZk9ZS3c2bUhmbzVXUU1sbjFsQ01hb2c2ajBOWUpZYU1VVVhXczV2eHhWbXA0R1NXTHNEa0ZTaVplNjNoRWtNSVNSMHdjem5xX1RtQ0QwcmpQZ0VfWTcweW9xa1RCYjNDLVg5R3lJREdQVzk3N19nR2VQVG9QZ0pFbUVZLXlGc0lsTlpfaXFjcDJNY2VsTnFfQTgwQzlleUUtZ1JLT2FxdkdpSVNaMVA1M3RXUmF6VlNKSVhnS2c?oc=5"
     }
   ],
   "earnings_calendar": [],
