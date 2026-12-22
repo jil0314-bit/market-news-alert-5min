@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-22 11:39",
+  "generated_kst": "2026-12-22 11:41",
   "us_session_date": "2026-12-21",
   "indices": [
     {
@@ -48,7 +48,7 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.24,
+      "price": 106.23,
       "chg_pct": 0.07,
       "as_of": "2026-12-21"
     },
@@ -62,8 +62,8 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1337.78,
-      "chg_pct": -0.34,
+      "price": 1337.68,
+      "chg_pct": -0.35,
       "as_of": "2026-12-21"
     }
   ],
@@ -689,14 +689,6 @@
     },
     {
       "n": 7,
-      "title_en": "OPEC+ Loses Oil Market Sway in Iran War as China Gains Influence",
-      "source": "EnergyNow",
-      "score": 14,
-      "published_kst": "12/22 07:14",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnlLc29sdmNxeUowb3hoaDlSdDI1QWRERFZCOU0tSkVCU3c3SVZRMkVpczR0ckI5Zi00LUNlZkJsanl6LUNCQUxGNzJRMHBtb0pZMFdPU0htODZILVoyNjhucEItUWtzQVBjVm1sMFRnMVRtbl9SM01TYV9qS1hXYjVlUGlYOVV2WUtuVk9kd2xicjJTbm5vYQ?oc=5"
-    },
-    {
-      "n": 8,
       "title_en": "Kospi Opens 0.54% Lower at 5,261.63 After Prior-Day Surge; Foreign, Institutional Investors Sell",
       "source": "bloomingbit",
       "score": 13,
@@ -704,15 +696,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10anM2NFB6SlBHRmN6S0VDMzF2Skl4V08zUWVQcXl4M0hRbkpoSkU3Z0pDSlZ5cDVkMWx4Mmt4VVRpb2FLd0wxR1Rwb1pYeVZRUTd3Nw?oc=5"
     },
     {
-      "n": 9,
-      "title_en": "Iran Offers Proposal Allowing Ships to Exit Oman Side of Hormuz Free of Attack, Source Says",
-      "source": "EnergyNow.com",
-      "score": 13,
-      "published_kst": "12/21 21:32",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkpiNms4aU92MG1WdER5UV9xVVNNUmRmN0dfVk1xQk5CeXlJTHIzZzQ1S2pfczBfZDRkT0kyOFVWWmk2MEtNb1B1ZzlGN3cyam80ejNpRURkU2hxSjhNTHg2bE15bktiNmsybkFWUzlQU0wzQU5pck9NdWlQVWMzMXpPWDI5akJWZHRmbkdHakt2V1p3aTFWcl9nSkpCRVlmRV9nZXFCaGdBZXRWb3dKQTFEQnU5YlhIWThwV1B3?oc=5"
-    },
-    {
-      "n": 10,
+      "n": 8,
       "title_en": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
       "source": "Yahoo Finance",
       "score": 12,
@@ -720,7 +704,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWp2S3pZWW9xVGlPZHhBT2N2andzRHJvUzh4YzV3N1BNX3dVMVpzYThoYktjWUhuYjRvT0VCRTk0NFUyS1dYRXJXS2JncnM0UVB0UUwweVFObjBTZmhZU0d5Z1ZvRGJYUDk3N2FHbjRDc0NxbmM4ZXFqaHFsUGN2MXBNdm1FYUY3S0c3QU9JRW9Nc2xDOWww?oc=5"
     },
     {
-      "n": 11,
+      "n": 9,
       "title_en": "Korean Chip Stocks Slide As US Tightens Export Controls",
       "source": "Finimize",
       "score": 10,
@@ -728,7 +712,7 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcURWMUtWbEpKbW1Ma1pBTVo1cGRRU1k5SkdidkJaOEJobTBFb2t2U2lMU3dMajlPcTcxcjRRbHlXRkVrc2std0Rna3BGT21NRldPWU1ZdUcyMWRhRG81TlVrN01nOEFDaU9GZktERkx0XzNYRkVuRVhLM210U1NIYk1RMENkT2FMQmllaw?oc=5"
     },
     {
-      "n": 12,
+      "n": 10,
       "title_en": "U.S. Senate Unanimously Passes Bill Tightening Chip Export Controls on China",
       "source": "Seoul Economic Daily",
       "score": 10,
@@ -736,7 +720,7 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRWQ1aUVJN0VNakdSaURNUUdLTkZpUDBEQTdHUnJSOVRockpqQ3R0emNUS25kZXFsTlI5LVFKMlEzRDBVcVZ3TUNzeC0wNk05cU5STGltdDlzblkwY2oyVXpJMWwxXzF5TnplWnpKX1VqQXc3alRCWVUxYkNfdFg5T0hBQlNwd0RPZ2YyeElWRXFSbmthdVhodGhxc1ZNRDQ?oc=5"
     },
     {
-      "n": 13,
+      "n": 11,
       "title_en": "Dolphin Daily | US Chip Export Bill Passes Unanimously; How Close Is China's Retaliation?",
       "source": "Longbridge",
       "score": 10,
@@ -744,7 +728,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZS0gxRVNnbW5iQW9teFg3NGRHYno0Tkt0SmppZTN1TllONEVQb1l0QWpWVXZKc3YtY0pCc0NTWVotODN5V3VxUVpieWJORTRFSHFKdEZLTXNJd2s?oc=5"
     },
     {
-      "n": 14,
+      "n": 12,
       "title_en": "Concerns Over U.S. Export Controls on China; Samsung Electronics, SK hynix Fall 2%",
       "source": "뉴스1",
       "score": 10,
@@ -752,7 +736,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pNWdSVjZXMDBFazhJcmN4Y0VGUjdRYmRHaTVoS3VQVThtaUJvaWtlSmkzekpRYlh4SE1hV1dBN3FlRTMwbndaYjNYOVYzUXhsMWtqNg?oc=5"
     },
     {
-      "n": 15,
+      "n": 13,
       "title_en": "Japan, South Korea Stocks Open Lower; Kospi Falls Nearly 1% as Samsung, SK Hynix Drop Over 1%",
       "source": "TradingKey",
       "score": 10,
@@ -760,7 +744,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU2dyXzlDRW8wbDlHbDA0aWIxV2d2YjAzbUZLQVFnVDZMdG9Db2VFN1p3UEFicHhfNDBUTXN5a3F5eTVJYXNsRTN6UjRyYjBqdU9sQlM1ZnhyLTVmbEVkM2traWM4NTBHT2I1d1ZUU2s4LW15VVdObUJfRVVhek9nNEtLZ2xzWkVMZGFRMXVVWG5oSFpjcXpUc1AyUXZ2cTV4ZXYySW10OTUwVUJuaThoTlB2a3hxTjJqTV9mNDJOSjEzNmhUTF96YjlFd05JajdFNUFLaWZn?oc=5"
     },
     {
-      "n": 16,
+      "n": 14,
       "title_en": "KOSPI Opens Lower as U.S. Chip Curbs Chill Wall Street Rally",
       "source": "Seoul Economic Daily",
       "score": 10,
@@ -768,7 +752,7 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTYzdXp4Y1ZidDh6ZW94Skoxd0hqRHVhVEd6TDJHSGFvNjZOdkt5dFpmTGdTREpxVFlsU2kycWJlTkNJMG5tR3hNc3BJa3JIZkF6cWtRY2c2cHpPdU9TVzdkdTRUbGRFMXNOZENYQkpwRjdySlBLMDhJcGFHNkpNRGJLOE1DZlJjbVcyMWg4Z29kREMxcmdURXRxc0ZGR3dG?oc=5"
     },
     {
-      "n": 17,
+      "n": 15,
       "title_en": "Cantor Fitzgerald Picks AMD, Broadcom, Micron as Top 2027 Chip Stocks, Calls Sell-Off Mid-Cycle",
       "source": "BigGo Finance",
       "score": 10,
@@ -776,15 +760,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iUWg1blc1Wnh1UEpVbGttbXZIeW5VTGtzSkV0WUpyckNWdU9CbmZ1aDEtVFZKVXY2alpiU3BzRjd4UmU1ck90NTBqNTlaOUh3bTAzWkdCSldJQmFMWkRENllTN2p4R1FoOHlEdWZoX3lINFNNUnc?oc=5"
     },
     {
-      "n": 18,
-      "title_en": "Oil Prices Jump 6% as Iran Sets UAE Oil Port Ablaze, Strikes Vessels in Strait of Hormuz",
-      "source": "EnergyNow",
-      "score": 10,
-      "published_kst": "12/21 18:17",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTIzNTY5cWgtd2NTRWoyN0p2R05LaVdYY25CMTRrZjU1M3c1VDIzbFM5bWg0Y0FSampGUHl5eVljczFWTjZKMjlDNHNMeFhzUWxzSmZtM250ai1kQ1FtbUtSelVXaHZzZE00akw2R0NEU2ZQMzFCYTVUY180b0ZwSDlzMDdGMWh2WDNiSHRwcWhLNEFhTXViNFlud2cwZmdCMnJQaHc3N3hYSk43eHA5bTJBaGxwWHNZWUVScw?oc=5"
-    },
-    {
-      "n": 19,
+      "n": 16,
       "title_en": "Betting on the “Santa Rally”: The S&P 500 posted its best four-day gain since April 2025",
       "source": "Oninvest",
       "score": 9,
@@ -792,7 +768,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT3dKWnJ5RzkzSmVlM2hCTjlCZEVLZVEyN1dZOVNWRVl3SVBpdFgzY1dQRTR0b2ZLZDB1bUlUZ0U0NXJrbWZScFJhS013TGlEZGR2cWRqNzdrWEhxT0had201ZG9yTkRiajJNbmI2NmxFUGJCX2hfUDZwWGxURHNMSjB1MmM1Y0EtNVVzQkQwdnl4SFI4NXZnYmhCTGJZekg0SUtyRmVBYjFjcUpnTU9Ra1ZUZUk1OFBsZHRSd3F1bzBDR1E?oc=5"
     },
     {
-      "n": 20,
+      "n": 17,
       "title_en": "AMD: Another Victim Of The AI Balance Sheet Crisis (NASDAQ:AMD)",
       "source": "Seeking Alpha",
       "score": 9,
@@ -800,7 +776,7 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc25DOHg4b2tObkthQmZGbnRpMTNnT1N4ZmhUNVViejNyUTdPRnhnVGd5ZENGZlJoNWdpaWNrLXVoTGhDaFZxZ2dRa19XSFFHR2JZbEVHRG5mOWpybXExLUxSSDRvTXJ6R0U0UDkzalRIUWdpdGhXc1dyR3NtMC1VbFhiZGxQdWFpcEpzU0oxRWFOT1dY?oc=5"
     },
     {
-      "n": 21,
+      "n": 18,
       "title_en": "Micron Has Already Locked In Over 80% of Its 2027 Chip Supply. Why That Matters for Your Money as Investors Fear the Memory Boom Is Peaking.",
       "source": "Yahoo Finance",
       "score": 9,
@@ -808,7 +784,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0FiUnhMX0RLdUdxZ3dXdF9IbmxfOFoxdjgyQ1JnUXZycDNSanRfOGVhR2JkNzlBX2RoUURxbEN5eXRvRTE2WFdGZ1lZZ3B3bkt4dHhtUW1CV0JXUlZWSDZPTUoxQ3Bzckt1azlpQnZBUHRrWUxSWWVWOFFHMExBTVRZQTl2bmJkRzB0eUV4Qnk3MGphT20xT1NB?oc=5"
     },
     {
-      "n": 22,
+      "n": 19,
       "title_en": "Memory Chip Stocks Plunge as CXMT's DRAM Advance and YMTC's IPO Shake AI Trade",
       "source": "BigGo Finance",
       "score": 9,
@@ -816,7 +792,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MRXNsZUcycG5OdkREaXdLc3FoOC1lVFFwMUptblVhMVB6dF9GMG5nSHo0UFkxV3ZpaGhPSUc4VWM3VVRidjdlbnh1dF81UXFwNjQ1MFV2bjdTS1Qwd052VlFCeGxOZ29BWmRLSFpQSmVWc0ZENEE?oc=5"
     },
     {
-      "n": 23,
+      "n": 20,
       "title_en": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
       "source": "Yahoo Finance",
       "score": 9,
@@ -824,7 +800,7 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVFyRmVzZ29xRG1TTG9JMzRzam0yY2pBR0xsNjRXNHJjWVRjM2VrZ2J3WjZCZ0k0aU1maVlNaUlYM2E4YWVoaTNidThVWUhfdU1EREh6eUthVktaSms3bWZqT2ZGMFJlTmZtdDJtMHVhMVl6eHRlTS1FNWpacUVGUVgzMndqUlFIdXdyRm44c1hpSnlkYTV4dGlnd2pQX0VCSnBDZkJDb2Ytcl9QbGc?oc=5"
     },
     {
-      "n": 24,
+      "n": 21,
       "title_en": "South Korean stocks surge over 2% as chipmakers rally on strong export growth",
       "source": "The Economic Times",
       "score": 9,
@@ -832,7 +808,7 @@
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWFF1QUROdGNxSE8zSGkxb29CV2U5cTBRcmZqWWY1ZFZxcFBUQzNpLUctaTBnNFVtQklVbk11bVNsT08tdDlEc0JrZmZhR2ZieXc2dUVVd2VFUDI2dy1RcGVXUW0zVzYyVkt0enRETWFGVk56ajNXMWtaYmpVQ01idG5ZTmNiaC05WUdZMVFtSUNaOXJXZXhkeGcwN05qVUxUWk56anVnT05nclVCQ084U1hVcmhjQzc4NGpYY3AwYVVsanBVWXdBdFF6NWROalhnZDRMSFJDcWV4TzJWV3QwZXEzYlo4dnFy0gHuAUFVX3lxTE85MWRhdmpxV0t0WDRLYTk1cGZpcTBzeWhXZnBaVEtwMWVibnFUa0kxNGxTRVN1aC1fWThhQkxUSWhSNlY4amlmdVlxd2ZwYllfMy1wa0xJakllNVZETEx4QktjOThzSFBiNnFJWE9CdUprNXNhMFVWS2dvTU83dGNUbTEzcjRTTG93SFQ5aWhnMC1MUmtFWEVPQXRpbVRtcnF1cE11SWp5TXpkOTV3alliMFpIZkJnQXJ4ZzZDS0dCVnBGS2ozWDhPSHRsMmxWUkhzcHNsVGFWVGlGRTB0WDIyN1VOUHhST0o4WjZHdmc?oc=5"
     },
     {
-      "n": 25,
+      "n": 22,
       "title_en": "After-Hours Market Movers: Whirlpool Leads Gainers, Low-Priced Stocks Decline",
       "source": "ChartMill",
       "score": 8,
@@ -840,7 +816,7 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaktkejk4YUJFb09TcC1kR21UR2FTUF9tTWE2VEtHemFiSFdxWEhoMlA2UmxQMHpXbXlpdWc2eG5Sci1IWlZVLS0yLUUycmlVaTBaSWg0NkVaVzdCNGhGOFRsWDBxdU9KT1BLb19XUVB5cHZfSlpZX2liMXdXUWlEUjZGX1MtaWJDWkF6YVFSMlJqa0JGLUlibkpKdU9vNHhEQVFvLXQ2ZzU2cTlQRVZiWlgyNE05YnRPM3FRVWZGNFNfMmx4c3c?oc=5"
     },
     {
-      "n": 26,
+      "n": 23,
       "title_en": "Lennar Stock Just Had Its Worst Week Since April 2020. Is Berkshire Early or Wrong?",
       "source": "Yahoo Finance",
       "score": 8,
@@ -848,15 +824,15 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdXdiRnZ3TUNHSHBOb0FITDRoREpnaGN2TE4zSDdFZUstdTRpOTB1aldvRUU5R2ZlRko1WjFuZnFMS05LY0lSanM1YUNQOHBTeFBZY3RDTWdUNTdqVXI1RndZeW14QzItQkhiQUpRMVFZSGxCWjgtaEkzYlBCQmVELXZNelpYeTlyaTRZTUk0aUhtTUlGU0ow?oc=5"
     },
     {
-      "n": 27,
-      "title_en": "Apple Inc. (AAPL) Stock Price, News, Quote & History",
-      "source": "Yahoo Finance",
+      "n": 24,
+      "title_en": "Cantor Fitzgerald's Brett Knoblauch Just Downgraded Nebius, Warning Its 2027 Revenue Target Could Be Hard to Hit. The Stock Is Down 5% Today",
+      "source": "24/7 Wall St.",
       "score": 8,
-      "published_kst": "12/22 06:00",
-      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNWGxSZEwtWV9oUDQyS3lkeUhTaTBYbTZ4NGlTc25pSzZxdDFSdlRtRng4QzU2aTRrcXNsQXlHU3pRZHRITlFMbWloX0hKNG5HTXc0RmpFYVI5ZGhaSjFBWkVta3A2TVBoaGo5NXROTnNfbF9VZnd2RmtOQjlDQmNZZ1hHZ1R3aENKUmtmX2NVZ3ZjY29CY0F6bmI4RUJYWGlpNTdzalNpdUhkR2M0OVZOX2Q1azZzN1RJZ2kzbktQRmNkY2ZnQXNienN3R0tuQmstUm03OERlWklsTGIxbkt3WHJIbWhoYm1ocHl5dE9LN1ltQWZrS1p5bWhYNlN2RHpYM2FVNjlNZk1DX1FkU0ZCZ0c5QUNwUXpPUHYzUmVZbmxpNGJvenRrc0VoVTZlRGotLXd5cGN4ZnN3WFB0MnZLbTRzcE9HNXNKZjJGLTROV3A3UkVNa3ozUWM2bVpUTkJxaXkwbFRRVGdFMDg1R003TkN3bVVFNnZjdFZyVTViMERnVFhZZEVTeXhZUTFEam9KUGt2NHdTNXdid2V3MnBEbWQ4R3FpS2EwZVdwTGNueXJwUQ?oc=5"
+      "published_kst": "12/22 03:50",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNXzhRbVh0bmRFUWxseGZWMk11c2dXTTNZZEFFVmpfZXVzY0NkTk15djJpZkZvdmo2cEhyLUY5a2JqR2JKXzd6T0pNbGZGalRjSGxTY0hXV250cFBRWXkteldHQXphUTh2c25IRjlILWJKZWdoalRhaVlEdDZuSFdhNmR2dl9jSnRKZ3Y0NlBHc1p5Q0ZPc3VrRHdUcVN6OUsyTlkzSzRMZUVLSXIwd19lZ2ttSU9XUHNoSGI2cU9xXzFoT05iWlY1NHNXNGcwazFVTENtQTZZMTdVRElVODdIX3d4elA5N2dtU1h0ZzZmMWJyOHVJT1NqVEpKa0R1UmVOclNBOFU2ODlPVVlM?oc=5"
     },
     {
-      "n": 28,
+      "n": 25,
       "title_en": "Nasdaq Sell-Off: You'll Regret Not Buying These 3 Stocks Trading Below 20 Times Forward Earnings Heading Into 2027",
       "source": "Yahoo Finance",
       "score": 8,
@@ -864,7 +840,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTlh6NFEyMzk5VjdSOUZ5YUhUaWZXR2hvWXQxQzk5VVlEbmdkbC1ULWh3RVV3TDRQRjBQbGRvcmNBSGlyTS1tS3p1ZmRNd1R3NTJUc3RmQlA5ZjhxWmRhX2kwR0czMTFQdUl4bGRabUpUWXFIUVJWNnVZVzNBbjhfdG9wbGsxemJ1Q3NtSnpubVE5cE8telRNbQ?oc=5"
     },
     {
-      "n": 29,
+      "n": 26,
       "title_en": "Dell Stock Is Up 181% and Still Trades at 10 Times Forward Earnings. Buy or Take Profits?",
       "source": "Yahoo Finance",
       "score": 8,
@@ -872,12 +848,36 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQanVMVUVVTkJXWlZEdjkzX3I3ZThDVG0xMl9TbkJTeUxLdFJYV2Q3RjJRekRHdFE0WEhXTGwta1pFc3kwWGhxNFI3VVNuTVFFeTgwQnZJRXp4SmVZeEpncHJ3eGpFVEpYWDVGcnBTU01MMXo4MDc4QlpnX0dJN1JCSlY5WDNSbUhtM0F1RkIySWFpTUxYZ09n?oc=5"
     },
     {
-      "n": 30,
+      "n": 27,
       "title_en": "Cathie Wood's ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
       "source": "24/7 Wall St.",
       "score": 7,
       "published_kst": "12/22 02:58",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPb1BtdWtIUjVkV19ONVlIeGhDeWdNUzFPT2h4aTQ3bUgwU1dqX1k2cWxvRGg0cWZCNGJISGVuRmdrLS1GYUtjTkl5YXNsbGFFdkdfMXA4akpjeTNET3pqMmw3aUFDSEt5SjVCWWlOemRiSXVLWkN5OUQyY1VocUFhUkNKT2ZSWkNlZndCRFc0SEFuYkxnXy1kUlh4VjZEbnlueXFtSllIc3FMUTR2ODY2NW4yOUFKa3FvWENjMWtCUnIyVWFMeDF0cWd4eks0RHFSYmVmNXBqSWRkV05fMDNlaHpoQWdUaW9mTVlhZ1ZTTUc?oc=5"
+    },
+    {
+      "n": 28,
+      "title_en": "Michael Burry Says He's Getting Close to Shorting Anthropic After a 27% Weekly Surge. Here's What It Means for a 65-Year-Old With $150,000 in ANT Stock",
+      "source": "24/7 Wall St.",
+      "score": 7,
+      "published_kst": "12/21 23:21",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxORzVmbGQxZExGbVBLaHpLckxTT0I2R2plTG43dFlLWS1WRC1KYTRMYjdFTktrb1B4UnpBM2dKMUNDYmppenNPS1hVYTl3SWZxV2ZiM1B2ZzNHVWFhLXN3X05heUdIY0x4eHpXRms5MFQ0c3VmV0JjNG1hMnRSdjdJbDF3REJRdkVUejBUbTNHREJnQ0NjN2Y4RldfZjJvTzBoTHlzSDBwREtwNnlvZ2xUb0h0WVMxc2h0MWVTVW92eWUySXRHOVR5ZVZKc1JTYl9XZHYydkJNdlRvdExKcklzTndCWnB1MS1jTWMtYTR6blN0WkN6OTJjcUh0YzBuNERpRjB1LVpaa3plZWxEZTltSVdCdUd0bjhK?oc=5"
+    },
+    {
+      "n": 29,
+      "title_en": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
+      "source": "Yahoo Finance",
+      "score": 7,
+      "published_kst": "12/21 23:15",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaHFWaHROVlhlTF9QUEl0c2xGVlExMDQwaC12WF9BRExINElZZGlvbEE4YUZOVXpPeFhuX2gteVdVeHhyRHlGWmZVTktZVERpY3JKZUdVcDBDVXRPbHhBN0xaTlZyMk03M01GNzFvcXdLcjZLcW1vUWxVSEQyQ2NEZXZha3JRX29xY3FGRGRfRm5TdmRDSnRnbG80ejRtdw?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "Huang Scandal Spurs Senate to Pass China Chip Curbs Despite Trump Pledge",
+      "source": "매일경제",
+      "score": 6,
+      "published_kst": "12/21 21:36",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45cFJPZFdpbWxONk5aTlpNRTdsa1RONmVSa2ljaGRQMkFxSTVKUXVWMG1xcEh6b0VyQlVTUEFRMFR5a2tVbkJJOUtqZl9fSEE?oc=5"
     }
   ],
   "earnings_calendar": [],
