@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-23 10:16",
+  "generated_kst": "2026-12-23 10:26",
   "us_session_date": "2026-12-22",
   "indices": [
     {
@@ -48,22 +48,22 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.15,
-      "chg_pct": -0.01,
+      "price": 106.16,
+      "chg_pct": 0.0,
       "as_of": "2026-12-22"
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 84.27,
-      "chg_pct": -0.08,
+      "price": 84.12,
+      "chg_pct": -0.26,
       "as_of": "2026-12-22"
     },
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1335.97,
-      "chg_pct": 0.33,
+      "price": 1336.58,
+      "chg_pct": 0.38,
       "as_of": "2026-12-22"
     }
   ],
@@ -741,14 +741,22 @@
     },
     {
       "n": 11,
-      "title_en": "PM returns from Oman visit marked by 15 cooperation agreements",
-      "source": "Aaj English TV",
-      "score": 11,
-      "published_kst": "12/23 02:17",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXFqLTRwSDRYOWlQYTV3M2planotcVF1cFUzU2FuTTJ0YkpzUnBjRXk1NVRLNHYwOF91OWt5X3FjMXdYeG1GMWhUSFZ6TWdDcG9oV1hya00tVGlIcmh1eFNBRFRfbVJPWFVhYUlUSWJidEhnWkFuaWd2cng2OF9SdEw2SmNHRXlELW0zZVNNM1VDblRTMVFvTzJ5Q3pueWlkc2fSAVNBVV95cUxOaXczVHFnWl9tVmRINFFZTVJLNlV6eHJEamRGS1NSYS1mNG84d2NNLS1QeU9NRnVSTngzd1FUV3l6MWhpUDV2ZV9WYkhLUFo3d21XZw?oc=5"
+      "title_en": "fn Morning Market Update: South Korea's KOSPI Jumps 2.44% as Foreigners Return",
+      "source": "파이낸셜뉴스",
+      "score": 10,
+      "published_kst": "12/23 09:47",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NjZZYWFrUm4xNzNjaFVCQ2QwWWNiNXk4eFBNZng0aWM1LWN2V0gyalhhMGxQb3RPX1JVd0pLcFNPbGpSazg1Y3gtZENna0lGZmtDQmY2ZTE?oc=5"
     },
     {
       "n": 12,
+      "title_en": "Foreign Investors Return After 14 Days as KOSPI Rises More Than 2% Despite U.S. Chip Rout",
+      "source": "뉴스1",
+      "score": 10,
+      "published_kst": "12/23 09:41",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90NFZQb0JrYUlocEtPUGxaaVF3YWp6QlNJd1FSVnZ5UkN5WmRiTDV0NmxNbXk0QVdaUE5OSnZMaE5RZEdKd0dyQWdCVGNoYVlpVFBRag?oc=5"
+    },
+    {
+      "n": 13,
       "title_en": "Korean Investors Flee to U.S. Markets and Parking ETFs Amid Volatility",
       "source": "조선일보",
       "score": 10,
@@ -756,7 +764,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnBpVlBWcWR4ekRjdWZINGw1bFhGQnJzUllsekdhSERKelg0czN3bUswWkxPLXI4d2gxVXRSZEkxUHVxdzNHbmg2Y0N3UThQVEF0S3h0aFV1bXh3M3R3RHpQbGJXVUdjbktzM0M4eXlSU2w5bGY1RnVCLW05YWIwWGJzMS1kVXhoNFFhdmF3?oc=5"
     },
     {
-      "n": 13,
+      "n": 14,
       "title_en": "South Korea's Samsung Electronics, SK Hynix Correlation Hits 0.979, Highest in 30 Years, Sending KOSPI Swinging",
       "source": "BigGo Finance",
       "score": 10,
@@ -764,7 +772,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQmM5SExHbkUya09HLTYxUHY0NUxLeGMycnB4V2tZemFrbW1uZWpXZzN1MWd5ekdzT0VMQW1Pa2M1RHBIRTBaczdkVFJZdk9aRGdkdHdWMkhEOUNCalU4enk5anVaLVlrZERrX1oxT3NWSVJqTUE?oc=5"
     },
     {
-      "n": 14,
+      "n": 15,
       "title_en": "Nvidia, AMD under pressure: US chip curbs spark fresh fears of a tech sell-off",
       "source": "The Financial Express",
       "score": 10,
@@ -772,7 +780,7 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb3l5V2hHSWYyTnpyYWJDam5RYml0VnN4bTlEQWZzSkM2bzNFdUJvUWdraXJ5LUJCdmhsUXVyTWxaN1lBS3VYYzBRSGVScGtNTThCX3FWSm50UEVaLXdLOXpKdVRIc3A1SEJSOHl0WTAtVmxSbkpHTTNkYzFxcGFzTXEwd3JUMW5kRjZDUGdkWWR5M3BTN0s5RnBpYXk2bnAyOEU2OG8zQXlIbGprUjYtQ01mZ3FVZDhKMWxBUHlTUGo0UC1mb0x1NkRiZFUwRDZoUXhhd3FIZ9IB3gFBVV95cUxQSjdMYm9tbDhUZGlIUnFiQ1NtU0ZyclFkcjhheVNXSHgxdUV4NVlYU29SQjQxcXpFUlkyemtQbVhYRFExZ0RJZ0NlakZxdG9QdFBZNHFyTzJJenA4VjRyQ0h0Z1loaUJfTnV1LU5rYld0ZEsweGFUSFpVbEE1QWhVS3pySkgxd0dMZUgzSTNhNkZ1R204VUlSWHQ0UGxnZUhfQ0wxRlJ0SDVQVWd6VHRPRWREOElqVTUwR214SzFHdHp4OEVnYVYxYWtFVG5PNzcwTXpXU3dGbVNkaGZFV0E?oc=5"
     },
     {
-      "n": 15,
+      "n": 16,
       "title_en": "Oil Falls After Lebanon and Israel Agree to Ceasefire",
       "source": "EnergyNow.com",
       "score": 10,
@@ -780,7 +788,7 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWdNNFhOakNzanM4OEJDMDJ0SnFnYTNzb2hjV3VjVzdua0VXWS1maXZqNnBOX0h3WEdwb2I4NGRDSllZMlBjalQ2OE95NDFKUGdDWGZjbWNNX0tPaVN1OVRMWVlWNlB1OURmRS1Nc2tEc0JDV1Z3b25aRm5WeGlsYmlhR19DaGxGUC0wSA?oc=5"
     },
     {
-      "n": 16,
+      "n": 17,
       "title_en": "3 Artificial Intelligence (AI) Stocks That Could Be Worth More Than Nvidia 10 Years From Now",
       "source": "AOL.co.uk",
       "score": 10,
@@ -788,7 +796,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTdwcmh3R25MMVlwajY5SUVqcDdwWThoaWlLSXlXMkdYeUNCc1pZX2VYODROYmpvc2F5QzlZRHppZlZRblE4b3hWS1pITU5JdUUzOXIzcG1sOFE0X0d3MHk1clIyaFpqOUlDQkd0dUNjOW52SHYwX3EzeXhfM0NOS0ZqTGxnWU5u?oc=5"
     },
     {
-      "n": 17,
+      "n": 18,
       "title_en": "Oil Prices Rise on Doubts US-Iran Peace Talks Will Ease Hormuz Disruption",
       "source": "EnergyNow.com",
       "score": 10,
@@ -796,7 +804,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2h4eFJVTlNTNmxjY3AwaVktZjBKcHgyNEVSUmJTVEVsREdONEtDN1U1V1VqRG0tQXlQdWhBX2ZudG01NnhjQkQxNTBOOUlUYVlvZEN3aTdwX25MVnctV2tvVHZWeFJDMXNIUG5WdUVJWG9kS2JrZk1nQVdILWYyLS1DTjJ0Y2xuZlpHTWpCb3JzUk83amx0YUItemNpT3NZM3EyTEFsRQ?oc=5"
     },
     {
-      "n": 18,
+      "n": 19,
       "title_en": "Samsung Electronics and SK Hynix tumble as US semiconductor export controls bill passes; KOSPI falls below 5,200",
       "source": "www.theconnectmoney.com",
       "score": 10,
@@ -804,20 +812,12 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V2JXZzBzeXJieUROdGpORlJ4QUl6YUc4N0tvRUpiMjl6Qi1PcjZNeS1yQmpvSEFHc2czVE51N0FJZjBQUkVZbVpjbkpVal9QQXR0aDZZV3Ayc3dRMEZtVw?oc=5"
     },
     {
-      "n": 19,
+      "n": 20,
       "title_en": "House Passes Chip Control Bill; Nvidia and AMD Fall 5%, TSMC and Broadcom Drop Over 3%",
       "source": "TradingKey",
       "score": 10,
       "published_kst": "12/22 17:41",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFFjeWZ4UGJZM1BQd1JKTEc0T1BSREJSNUJmek5wNW4yckFJa093Z1EzamxvNlBLcmZHVTJSVVk4dHltVnE0Tnlvb1RJQXZpbGZxeWlYN3FrczFGSElqd01hQVFuYko2TDViMExqcXgzUVFDN3ZkOGgzUzdWMWVKZ0JCYklTVjZtbTZGZmRwdUdnVkNVNENnUjZGUW9NLXdrWlBiRUxMenBVZWVobXc4YWdHTjlRdzBK?oc=5"
-    },
-    {
-      "n": 20,
-      "title_en": "KOSPI falls 2% as US chip export control concerns hit semiconductor stocks",
-      "source": "Chosunbiz",
-      "score": 10,
-      "published_kst": "12/22 15:45",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1czT2Etc1VnTnNEeFFyTXJPYXJtTUxqN240RGkzQUFtWEswMEN4cGVwUEg4ZW1xUEJkX0pjQUt6UXhGVThLWXlKLWQ0aF9nZU92NzJmZUtrQkNNLWphc25EOTVFRFJ6WjFjdjNCODFoT05OR1NRajh3aE9xcjBRetIBlAFBVV95cUxOTzZBVDBxcG42VTd5NDBvU2dvcGI4dGNLMTNSQ0lyLUFTdTRURWRuUEdsYWMycXI5OFg2Y1Q2cG5xcXcweXptZUlQdG1DbUFiM2ZIWHoxSW9yMFBHVVpyTVUyN1RSNDZFcjMwX2l0Y3RUejJKMUxLRVRiZFltcGtkY1dsWHBlNVlqWW1KUndRYU50MWJk?oc=5"
     },
     {
       "n": 21,
