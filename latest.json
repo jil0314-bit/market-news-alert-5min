@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-24 10:30",
+  "generated_kst": "2026-12-24 10:47",
   "us_session_date": "2026-12-23",
   "indices": [
     {
@@ -55,15 +55,15 @@
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 81.3,
-      "chg_pct": 0.01,
+      "price": 81.38,
+      "chg_pct": 0.11,
       "as_of": "2026-12-23"
     },
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1335.28,
-      "chg_pct": -0.08,
+      "price": 1335.56,
+      "chg_pct": -0.06,
       "as_of": "2026-12-23"
     }
   ],
@@ -643,7 +643,248 @@
     "디웨이브 -4.4%(양자)",
     "퀀텀컴퓨팅 -3.8%(양자)"
   ],
-  "news_candidates": [],
+  "news_candidates": [
+    {
+      "n": 1,
+      "title_en": "Three Semis Drive “About 40% of Earnings Growth Next Year,” per Bryn Talkington. Micron, Nvidia and Broadcom Can’t Slip",
+      "source": "TIKR.com",
+      "score": 19,
+      "published_kst": "12/23 21:11",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUzhJOWhaWjh3VGh2azhrMjVSUkNodkk4Z1AxYklkeHBFYjVlX1N1NFR6cXBjcktGaGxpSzhXX3VWSTRmSzc5djcwcUpOZWNLZlJmTHlmaDNudTVKVHdaLTN0azRWY3lGcl9LOTFnUy1oOXk2bUZkVV9QVkpzRnpaXzRxb0JhV25jS3kxaGxtZGdqVDY3Y0QyN3kxSlE5VjZ1aGFXaXNUU2RQYmJpZEdPdFNvbkRBOEQxNUlrQWNWanlmR0lfR2ZtNlk2S0lDYW5lVk1WNA?oc=5"
+    },
+    {
+      "n": 2,
+      "title_en": "[2026 Stock Market Record] August: South Korea | Markets Rise Despite 3% Base Rate… The Power of Semiconductors and Shareholder Returns",
+      "source": "www.theconnectmoney.com",
+      "score": 17,
+      "published_kst": "12/24 08:16",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIOW9zc3BQVzhGcEVzRXVMelNxVHJpOXBFVzdqdEJPdmZNRHdHRHhOLXg2SHlNbEM0cVRSdXJ1dTJRMmhsNEZ4aC1sVHVPNmF1VWpaX3NWMVZYUy1GbDNNTw?oc=5"
+    },
+    {
+      "n": 3,
+      "title_en": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+      "source": "Reuters",
+      "score": 17,
+      "published_kst": "12/24 05:20",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
+    },
+    {
+      "n": 4,
+      "title_en": "[2026 Stock Market Yearbook] August, South Korea | Stocks Rose Even as Rates Hit 3%—Fueled by Semiconductors and Shareholder Returns",
+      "source": "www.theconnectmoney.com",
+      "score": 14,
+      "published_kst": "12/24 08:16",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZjZNQ1hfVVBiU0F0bFhhSzVycGRsNHBZUXFXSHNjdEtWSlRnMF9Mekg1ZEF2aUExZE90LWkzY2F5ZnZtT2FGRG02aXVobEJOMWNvQjVHWElCUHB6VkpfQg?oc=5"
+    },
+    {
+      "n": 5,
+      "title_en": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
+      "source": "Yahoo Finance",
+      "score": 14,
+      "published_kst": "12/24 07:19",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNLWlVCaEdwNG02VWFaeEpxUlRyaGdTVWphS0RGeDNpMkJlUkt6NWZpSEUzTGZUSUJWVEV2cGdlYkRRWUtnejhKNHB1eEJnNHVnc2MtUy1VTkstYmZnRzdEay12MHRycWlQelB5UzdmOHhaS2lna0VZaG9KZW95RzAyX0sxSlFEY3FvUWQyUVUzZjR6?oc=5"
+    },
+    {
+      "n": 6,
+      "title_en": "Oil Falls After Lebanon and Israel Agree to Ceasefire",
+      "source": "EnergyNow.com",
+      "score": 14,
+      "published_kst": "12/24 07:18",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWdNNFhOakNzanM4OEJDMDJ0SnFnYTNzb2hjV3VjVzdua0VXWS1maXZqNnBOX0h3WEdwb2I4NGRDSllZMlBjalQ2OE95NDFKUGdDWGZjbWNNX0tPaVN1OVRMWVlWNlB1OURmRS1Nc2tEc0JDV1Z3b25aRm5WeGlsYmlhR19DaGxGUC0wSA?oc=5"
+    },
+    {
+      "n": 7,
+      "title_en": "Samsung Stock Trades Near 5.7 Times Earnings After a 107 Trillion Won Quarter",
+      "source": "TradingView",
+      "score": 14,
+      "published_kst": "12/24 05:00",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTXN3WjZmSmpVczlDVi1RYW5aWmlUM1E5WGtLYjk5T2NBZllMTzRTNWNYZjNUU1pyN0NMYnRubFBhWHFBTFhFYUJfb2FkQXRNUk1SczJhc18yWTl5YzJIMHFxZnJaQXk3OXZyMmRoeHJsMXI1bk05MVN5ak8yb0FBbXFvOVBGa21sOU0xYnRqZmhSWlh2eDZoVVRtNDJ5QWJWMDlzOS1rTTZ6Nzk1dFJWZFJCdi1NVHRrQm13RFBXSDNxRFc2OWVFc18wMHBrWk9ISUJF?oc=5"
+    },
+    {
+      "n": 8,
+      "title_en": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+      "source": "24/7 Wall St.",
+      "score": 14,
+      "published_kst": "12/24 01:03",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX1hKM204SGhmejhxcG1kemRtWDQ1U0psMGJiR1hTeW1Wejl2cjNweG1NUTVQanQxZV9lUy1YaWRTRmRGS05tMzltak5ZVWlIUWw3MkcydTJvejYzdkhCZldCVndXTzFqUVVWWThRcThkVEI2MElOd2ptd0REUDlmR19SSFdDMEprMG41SG5IUjQ0d0QwaHl5WExMMG5peTZnNDhLRDRHRUppUkhYX3IxZFRWVUtmVERJS1hEcF9WWnBCQVpNVXFWeGd4dnlyeUxCb2VtcHB6U1h6aVcyRHg1a1E4OWpONFNMbXptT3VKNGhUaTluQ2NaZlZUTWZXTmlZck9TM25Taw?oc=5"
+    },
+    {
+      "n": 9,
+      "title_en": "Global Semiconductor Sales Seen Growing 41% by 2027; BofA Bullish on Five Chip Stocks Including Broadcom and Micron",
+      "source": "TradingKey",
+      "score": 14,
+      "published_kst": "12/23 18:40",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWI0RUMtby1EZTI0M0JVYnlWRTJNTkNlYUg2SkZ5MXR6bDNYOEsxelQ2SXg1b2lVRlo5eXN1YVNfVXdseXhlQjV6eVBWREdONjFmeERjMktBdlk0M1Y0WE9qWGdjamN5SUxITlhpMlpxeGJ6SWNKN0FKZTNkclhpcEstMUhsc05TeUh2Nng1S2RFdU91aDZjYmRaMWFvVTJicVNJTEZ1RWZYQUhWWTZfSWM2NjY2VTVObXlV?oc=5"
+    },
+    {
+      "n": 10,
+      "title_en": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+      "source": "Yahoo Finance",
+      "score": 13,
+      "published_kst": "12/24 08:55",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR3FGUmo0WHRSNGhoRDFNTUVkN2hnUnlDaEVZV0lyU2ZvdmJHWDVfY0VLUS03Rkp2VmxNeVVYWldMeVBEUkFoSmxfbE9BQkpMTHEtZ1RFZGpjRllkSElEcmVkNU1SU2JnVHdIaXhJVmVQX19ucUcteG5PNWlwdGlIUi1aQVRTLUstQUV6bnQyMjRGTHNwRkVUMQ?oc=5"
+    },
+    {
+      "n": 11,
+      "title_en": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+      "source": "Yahoo Finance",
+      "score": 13,
+      "published_kst": "12/24 08:10",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHJWQW5ha0FETjBwQ0NpRktUd0Y4OV92bjR0Nk8zRnpjRWdUd01qLXlQa250bEJMNmRvOW9PN3BCcDFHY1BTbkhnQ1VPSXJwbzlpbjc4Mi1GVm44dGYtTE9JRS1RV1NEbEZRMUROTlJMbE1kX2pHcVNVX0s4aUtqSmVlQ3lXdzEtQ01VZnRPYU4yMmRE?oc=5"
+    },
+    {
+      "n": 12,
+      "title_en": "Micron, SanDisk and SK Hynix stocks: why the memory-chip trade is back in focus",
+      "source": "TradingView",
+      "score": 11,
+      "published_kst": "12/23 21:54",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHJNRE00NWhkWDdkSktFdlczc0tBcUpMTHlESkRSVXNIN2tjeU52djI5Q001ME94WnltQVZYR3oyRUg5X2JXOEFaWGp4ZXpjbmpxVGRoLWNLeWNkalJQZlh1SDRSVmd0cFlkTjRNNG9ZYmJmNUtQZ0Jsejdwem9sdHZtRnZXYXVHNmNBdTJydi1HNmxCUkFCU1F6U09kLUxkdWtabVpPQmhZeWJ6NHJ0SHFfNV9ieU5vRnp4X3Q3NnlJMDlodFVSNWc0bFJiYlU?oc=5"
+    },
+    {
+      "n": 13,
+      "title_en": "Samsung, SK hynix Extend Memory Supply Deals to Seven Years",
+      "source": "Seoul Economic Daily",
+      "score": 10,
+      "published_kst": "12/24 10:22",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkwzcEh1TkV6amFEYkctWEFEeDdBRmRsZ2IyUndpOFp3STFCNG1xektQQ0M5STNkWHFBTWY1V05NRmVXTnZOdDZnd2IyeEpBRi10QldwN1QxX1JKU2ppSUJzZnlwenVaWVo5dU83Nk5ESXQ2bjZicElORlJBS3ZvTWZyc19CWmdlcU01b0lzeTRkTmpHSG5fTktvS1NxVWdEUEdfbg?oc=5"
+    },
+    {
+      "n": 14,
+      "title_en": "Kospi and Nikkei 225 Both Open Higher as SK Hynix and Samsung Electronics Both Rise Over 1%; Kioxia and SoftBank Buck Trend to Fall",
+      "source": "NewsBreak: Local News & Alerts",
+      "score": 10,
+      "published_kst": "12/24 09:34",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQNEhWcnVMTnhCdWlGNDRaT2M3ZFVUcTVOdTlmY3hhN1ZvYWJwM09Nc2VDbHRlSEtqTU1WWkV3VzNfWUdtbGdwZktsNWRMMWNvM01UR2I0YUFfT2dJQ3lyTjV5QnNWV1Y0dnQtcGNzTWtMci1QaVJTMnJOSWRINV9BNmQwWFpJbFMzdE1RVGFQZ1J0UVI3cWFlb3g4WDl0bFB3TlliVnBTeW5QM2VBX2dfLXZmYjVHd1JFZm5DNi00V0RoRkdGSHJjM0RPQ2NDOFdjZkhtOGlZTEVock0tX3VNNDJLTmZWbXBMMWc1alZVakw1dzBXUVhVTjZYZHZoTTFndmJVOGYxRzhOTWtyMGtyM3B6YTNoT2Zyd0E?oc=5"
+    },
+    {
+      "n": 15,
+      "title_en": "Samsung Electronics and SK Hynix Could Be Re-evaluated as Share Cancellation Counts for Dividend Tax",
+      "source": "조선일보",
+      "score": 10,
+      "published_kst": "12/24 09:25",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDFHNzMzOFlUaTJ1Y1Y2a01iMnhUdDY5LTAwWXFXYmxuVENkUmhka2F1ZnlDcTFKQ05Ia0U0REdhcU5NUHNpejB2SDFLalZ5U0I2d0xWT2JadnNqMndyQTh1RGxDaTEzQzBzREtSRC1tLW40WG9XcXgyeGRZbTlMcTJIRXNyUHY3a2szakJn?oc=5"
+    },
+    {
+      "n": 16,
+      "title_en": "Foreign Selling Subsides After 13 Sessions; Samsung Electronics, SK Hynix Climb Over 2% on U.S. Chip Rebound",
+      "source": "BigGo Finance",
+      "score": 10,
+      "published_kst": "12/24 08:55",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Db2IxT2NhU2VMY2doVjhNbzFFaW5xZ25OcmdRbEtNSXo0dDljOWFQNW9zXy1EN1R0RzliTElxdUpPMmtlVWIxamxRTkQ2SkZiM0ExVjk2SmVYRW5rRFdzOWQzbkRoQ1JTYVFLMTFMWFdrQlphcXc?oc=5"
+    },
+    {
+      "n": 17,
+      "title_en": "SK Hynix Says Its AI Memory Is Sold Out for 3 Years. Here's How U.S. Investors Can Actually Buy the Stock.",
+      "source": "Nasdaq",
+      "score": 10,
+      "published_kst": "12/24 08:34",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnRxSG82ajRzVTlYX0FhNXg1SUJDRGYtZFZkQnB1cWJIeTUzZjN0Z2ctdlNnWjJ6UktaSHliRFI5QUxTU0ZaUTltdWZXZFgtTlA4Z2gyVTdER0d0dlZBZ2syeXlocnVycEFtODlKRjdKRjJrdjJfNmVyaUNHR3NVMVU2amlXRjVnWVgzQXBCYUxsWnlzT19nbG9YVWRRcXRfVXR3QzFBTElIX0owODB6enFzNGNnNWtoTTVZSDB6RQ?oc=5"
+    },
+    {
+      "n": 18,
+      "title_en": "Samsung Asset Expects Samsung Electronics, SK Hynix to Return $247.9 Billion to Shareholders in 2027, Supporting Kospi Floor",
+      "source": "bloomingbit",
+      "score": 10,
+      "published_kst": "12/24 06:36",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsM040MzJuWnNMWEtOekl6eFBDMmN6UlJEOVFmejE4ZWlqTTdhU2szMjR4TDlPNVBtdE1GMUhWYXdqU1dnUkNPeUI3RU9lRnRBdThncg?oc=5"
+    },
+    {
+      "n": 19,
+      "title_en": "2027: The year of unfinished wars?",
+      "source": "Reuters",
+      "score": 10,
+      "published_kst": "12/23 23:47",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5"
+    },
+    {
+      "n": 20,
+      "title_en": "Oil Prices Ease As Trump Rules Out Further Military Action Against Iran",
+      "source": "BusinessToday Malaysia",
+      "score": 10,
+      "published_kst": "12/23 11:31",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1cyZk82U0dVYk14bnNUU0Y2d3RERnFIYlRZZWx3bFZMbkotQWZpRDRmUjROV3Q5VzB1U1QwZ3RlYzlzTjR5STl5eEFkSFRKYlhsZ2dqZThZVHZ6YzhmekxoaHdsd2dMZ3hzVmhGZDJNcm41dlo1N2g2dUFkeWlBb2ZiTUxWWDVSSmpNelIydGQtUEptb25JY3hvdXdoanJVTGxZYWkyUWJlRTRxRGJqeDl3Y0RWT0k?oc=5"
+    },
+    {
+      "n": 21,
+      "title_en": "[2026 Stock Market Record] July: Overseas Edition | Money poured into AI: who won and who lost? Big Tech’s report card",
+      "source": "www.theconnectmoney.com",
+      "score": 9,
+      "published_kst": "12/23 14:16",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcXRFa2xIbHZJTmJYcS05YlNfZnE1bmJkd25kdWpuQ3o0NkxrSTJ0S3JzWTE3eS1DZG5XczNUczJvVDdidmVZM1E4SXBkZHFwY0hOdzRnUFItWUhRWS04NA?oc=5"
+    },
+    {
+      "n": 22,
+      "title_en": "Energy Vault Holdings (NRGV) Stock Sees Fair Value Cut As Analysts Weigh Margin Risks",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/24 09:34",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQktrcGhHVmFlUzE0aTlpTjBDdzEzNllBV2JoVHZ0WVQwcFBMNUltaHRRQjRZeXpSeFA0eXpveGpqRnE0ZG5jWGpUNmc5bWFQZmtLbWtqTlFPSXctSF9JLUFISzlJVExLM3VralBwNWc2bWhrTEZaUjBhOVJNaW9sUjFPVm9MZXBqeEFWSkpoeWxla2Utd3JlSnRTNVozZw?oc=5"
+    },
+    {
+      "n": 23,
+      "title_en": "Resources Connection Stock Jumps After Hours on $74 Million Countsy Sale",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/24 08:29",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGpkSWlxMDJXRlN6V2RhVnJYakt1SjFnXzFVRHJqOGpiVG81TzZmeWhGcElFbFJzSmFudFh3akQyUXpCS1NjekFIcHhrM2NEaHRjc1dqWmRpSjZ0SFBzNWN5bkVKUDZ3UDF1dlBrVnpZMjllNF92cFJGRWdFUm54VmRkWE90Si1JSFZmNThabFU3eE05STRDOC13cnR0TnFmWjg5cFNR?oc=5"
+    },
+    {
+      "n": 24,
+      "title_en": "After-Hours Stock Movers: Postmarket Gainers and Losers After Today's U.S. Session",
+      "source": "ChartMill",
+      "score": 8,
+      "published_kst": "12/24 07:00",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVpLS1NDSXpSdUV3SHlqWXR4THVnU00tM2MtUGx6MV9zRTE2RmllMmlpb2lQX0pTcjBXNlp6eW1mN2JHQ0ZVelFZbG83T1d1and1aTBWU2FfdC1fYmZrek05SWZXM1EtRDJ2dG1vSUVwUkdYdjNTQk9kVE1vWUhjTHc4RnBVaDdzUVhid0pfdVRfVnUxVHo0Z2FOSEtJTVpwTkVKZ3FMYlkxRXFCLXpYbjAwZ2JmVTMtVGRnMUlQZ2hHUjY4RlVyLUNB?oc=5"
+    },
+    {
+      "n": 25,
+      "title_en": "CoreWeave Has Jumped 35% in a Week and Is Climbing 7% Today. What Will It Take to Get CRWV Stock Back to $70?",
+      "source": "24/7 Wall St.",
+      "score": 8,
+      "published_kst": "12/24 04:57",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmtWNDZRcDRTcThSc3RLdnlmRnIyejVCaFloZmRoNm92R0tKWHh2Y0NkVHNzYnF5SHQtLXJpbV9jcFpMYW1ld2paV05ncG1Lb0pLaUZBand2X29DN1VqbF9yYXFQYURqSDA3SVM2NzFoSzM3bmVDUERScVBMbUZiNnN0cXdDeEVULTg1M2I1T3ZOenF2QW9zTWlhZmdUZFl1dkNSbXNKOXdhYVVBN0hEZmFJWDJ6bUh1X2lZWW8wMXk3T3FHRXpoclVlTHV0UmpBUVU2TmFNOVpBWDB0ck1sM2VR?oc=5"
+    },
+    {
+      "n": 26,
+      "title_en": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/24 03:33",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVThnYy1yYVlpUWxiNzBHWmVHVzFqWXhrUUFLeTAtU3hlZmxYa0ZkTmtNWnJzb2dtd2QtcjRTa3BnVUhwMmdEM2ZaRkpCdzVuZGtzSnhOaGpUUnZVLVk0NUNOUzZhUmJXOU9BS0p0MWxFWi0xRXlWdF9ONUlLSlVGM2Q3Y2IxbGRIYXJwQ0lVa0FkaTY2bkxUR3B2MnlqejA?oc=5"
+    },
+    {
+      "n": 27,
+      "title_en": "Lucid Has Lost 73% This Year and Is Falling 6% Today as NIO Also Slides. What Will It Take to Get LCID Stock Back to $5?",
+      "source": "24/7 Wall St.",
+      "score": 8,
+      "published_kst": "12/24 02:51",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTEplNWMtYk94aUZuYkxDX3R5RXVnX1dKazVDUDhIUFpBREQ5VVFCY0EwRzd1b2RBbnluNlJoTlEyTmxLMHlucXJ2ZzZUTkVMa2pjXy1hXy1EUlF1aFRkZVByemtvMFVqeUhXQkJHMlFINFFOYW1GLTh4dm13OVhIUGl4MkI1Xy1kUEp6VlJkaVJkZGNKWXRwLVlqZTFsM29lMjNVSl9ueDFtUEZvdWtza0k2emVvZ1Y4QzVWaThNSHVMVF9TQU12TGtySWprU0J1ZzFyVUExblZ0M3JSb1VWRk8xa2g3WEpacFJKM1d5WHI?oc=5"
+    },
+    {
+      "n": 28,
+      "title_en": "Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/24 02:47",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHNHa2U1TkpFM1IwZE45SnA1b1FDbElfbGxTRzBRTWs5MV9ZZ25ONFhmYjFVcElJSk1Cc3lneklsdkJjbGVMWkNDU2lqSDlVRG5VNVJvYmZySkJOcnJfQTRKc29xR0VyWjQyVlRXTzFqV0hrN0gzeWhxNk84c01EbmNJa2dCM1FJcDk2VEwyR2oxYmpGTFE?oc=5"
+    },
+    {
+      "n": 29,
+      "title_en": "Russia pounds Ukraine ahead of scheduled Christmas ceasefire",
+      "source": "Aaj English TV",
+      "score": 7,
+      "published_kst": "12/23 23:50",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0VHlBMW93ZHNxaWFsb3Z3V1Z4UVB1YnVwQ1FaeUs5U3AxTEJURWdweDdVZHVxU3lYNEZDdHFQSGx6eTA5clplTExqLVUzd9IBU0FVX3lxTE5zWWs4MHdUZDVYeENaa2o0WVlHWVFBb3VXd1pzdHVOSEhnUmtnVnMxTjJ2OV9CbC1pY0VoeWhvYkMxSHYtWURnU0h1WE5sWkVsR1Rv?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "US and Iran agree to two-week ceasefire brokered by Pakistan",
+      "source": "DD News",
+      "score": 7,
+      "published_kst": "12/23 21:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVZYa0JxdTNuWlRLZS1sU3lSNVJ3YkxWbjZEWnloVFN0ZGFYenRmdHBBMXM4TWU1TVdWOWhINkJLVVZ1bHlwejV1bDl5eWlmZGpwbFhHSUhQRDZuQ1VLX1o2UV9CYXRyYi15Y1VycGU5VTVqZ3EzNHZEb01ST2NRelB0OEp5eUNXRk9RQWRJMA?oc=5"
+    }
+  ],
   "earnings_calendar": [],
   "korea_points_rule_based": [
     "필라델피아 반도체 강세: 삼성전자·SK하이닉스·반도체 장비주 수급 확인",
