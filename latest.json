@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-25 10:42",
+  "generated_kst": "2026-12-26 06:32",
   "us_session_date": "2026-12-24",
   "indices": [
     {
@@ -62,8 +62,8 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1333.06,
-      "chg_pct": -0.24,
+      "price": 1332.75,
+      "chg_pct": -0.26,
       "as_of": "2026-12-24"
     }
   ],
@@ -557,7 +557,7 @@
       "name": "아마존",
       "symbol": "AMZN",
       "price": 274.21,
-      "chg_pct": 0.36,
+      "chg_pct": 0.35,
       "as_of": "2026-12-24"
     },
     {
@@ -642,247 +642,247 @@
   "news_candidates": [
     {
       "n": 1,
-      "title_en": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+      "title_en": "US military says no major long-range attacks reported during Ukraine ceasefire",
       "source": "Aaj English TV",
-      "score": 20,
-      "published_kst": "12/24 12:59",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92UU1ubk9Ub2I4TlVyRWdvS1NPYjdHcldEZ0ZLX1c4aUMxcHZ3NC1QY1ZYVlpQeU9uU1JsT2s1aVlxLTJqTFVLSXd1V2tnd9IBU0FVX3lxTE9senpfQ0xFRDBCZ1F6enJyY2lfc2VQVnRSN09oam9oYV9BWnBOZ1FKVFZfRTRuUGQ3bkx1ekExMnI2Z1Rnb0g3Wk1MMFp0RHAwVGIw?oc=5"
+      "score": 17,
+      "published_kst": "12/26 03:19",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zamVObXp4S0dkQjJqa0R3ZE5QcmNKR0VBbkQ1eVd5UkNOVTZlT3VpSExWNVpyVTJEbU1ZMmdlakR1YS1hMmFieWZIUVUzZ9IBU0FVX3lxTE1uRGgyRk8wcmppR21XM2lTM3EyZ0Y5V0FNNlp5TmJWZEExUnVyTEZDUFFYckJiS042anVMU3Ftak9lWGFRSVVpLUlLY1lZRmJqQlEw?oc=5"
     },
     {
       "n": 2,
-      "title_en": "US Economic Calendar 2027: Every CPI and Jobs Date That Can Move Markets",
-      "source": "Admirals",
-      "score": 16,
-      "published_kst": "12/24 20:07",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnVzaTJlTmhYdngwYjBIbm9wRjVqNFk4OURJZ2NhbkFYRURoT3ZKY3I4SG1vOW9tRVlIWFNSZUpXM2I5cnZTaVl6azhwenpoMkxFU0Z3V2t4elRPYU8wSFd4YVpwbEJ2TDlOWmJpSGpIRjJnelM0TTJpSTJheF9DbA?oc=5"
+      "title_en": "Airo Group’s drone backlog tops $200 million as revenue guidance narrows",
+      "source": "PrimeXBT",
+      "score": 14,
+      "published_kst": "12/26 01:02",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWxVNWpDaFRPUno3bmh2QUF3cDZySDlSa1NpZDhXT2JaM2h0QWFNZ1dUTy1oZVlXb2dJZkZFSk5xSnEyVmpibkROX1VBRjdpX1ZuODlUVFBOdGdYS0dKOUF1WjcxRVVNRnFGLU55N3lVWWVpQm90S3dFRkVSSGVGX2oxTTNwbW11NWRNdW1HbkhFM0hrWlNNMDEyRURnQQ?oc=5"
     },
     {
       "n": 3,
-      "title_en": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+      "title_en": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
       "source": "Yahoo Finance",
-      "score": 15,
-      "published_kst": "12/25 06:02",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHlKWmhhcUlZRVpYN3VpZ1RZSHpfeFl6blNyT3NsNzhPOTQwY3QxUTcyblQxMDkyTGVVN0pHWWRJWnJQcWZlYzkzUm5PNVVpNU56RTFmdTl2cGpQcXJibXU1YzRUTlFHZG40bTBwaWlwOUpZcy1jVEpab2tVaE4zcGZLM2tSZmgyYXdBbWF2clMyTzhaRFdIaGVR?oc=5"
+      "score": 13,
+      "published_kst": "12/26 05:09",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5"
     },
     {
       "n": 4,
-      "title_en": "Oil Slips as Trump Eases Iran Fears, but Set for Big Annual Gain",
-      "source": "GV Wire",
-      "score": 14,
-      "published_kst": "12/25 02:54",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkNibVpvRzVwNnpmVkdnRkxldzdYdXRsLW1ZeUxtSlh2ZFVFakVrdzQ3RTFtdTBTOHh2QW5CVDRDcnN4ZlNwNkxtUndFTWExejJCYjBVWTdXUnlxc3NxcjdfZzBoTklzaF9PcnczWUY2VWlYcVVZZnpNdHNBSkxCVG9oS3c4TDlFU3NpQ2JiWDh5eDFnVl90b0xR?oc=5"
+      "title_en": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia",
+      "source": "24/7 Wall St.",
+      "score": 13,
+      "published_kst": "12/26 03:17",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUXBEM24tVmhqRHVjTnRhVU1falBieEFBMmR5ek0tNTlWNHJ1eEgtc3UzWFBOWnJJd2Y1elVUdnRNWHM5R0ZwbWl0RklwTkxBckxHT1ZDUVlTU3lxVE9FTmVYRm1vREN0aUVuQXhyTUxURDhPcEtkUldQZ1lmX2lkaV9hQlAxcmo2SzFhNWVnOHYySXFBR0hVbkNueGxNUU1rSU9ZOTltVGNHblZZU2FKRFAzT0ZOOXJFNmhMdkxzdEhUaENtSDRYVDRDOElvWW9LamE5OFpXWWgxQWRtM0VlTE1rcG5LVmFqTGRVVkNVNA?oc=5"
     },
     {
       "n": 5,
-      "title_en": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-      "source": "Al Jazeera",
-      "score": 11,
-      "published_kst": "12/25 07:50",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY296VEZXMjNlN0xlN0wwcjhjMWZiR0M0MFBuWGlnQUVOZW40OHd5T0R3ZWphMTZhUnhfLWhDVWFuMXNtaDNLY0hXYkFjLW1fZDVFLXo5QXFIOUlMaTR4aGJrVlpvckhpVThReEFIYzVHb3hKbDNXTDNXdHZERFVGQ3NaYl9GSXBEdWtaODFNa1FPQ0dyR0FtTWpuTDBaNHhfdXZ1VjloLWVvclRvaFZVTmxRRFXSAboBQVVfeXFMUDFzbVpKUHFtTnY3MWI4cTE4SXVBdWNJa0hLODNGbzdqMGdJY3E2dEh1emdQM1BEYUw2MkRlUVZrbFZwcTc1RUlUWFpwOEZUUjQ4WXRkUnJ2blViandnUEFuUkU2YVd3NEdNRzVUUXVzSDk5eldEcE5MTThiV2JTRHhJbVplazk1R1pUZUJYVzV5d3FWV2xncW1haVBzWTQ5TmVNclBqcXc2S2QyRjltcTRZNGtfVGlpbnFn?oc=5"
+      "title_en": "Iran suspected of using tanker attacks to stop Iraq's push against militias",
+      "source": "Iran International",
+      "score": 13,
+      "published_kst": "12/25 16:35",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MdFl1WnVCekloYzJsZjd2djc5N1JmSjRjaDFsM0g0MldtV0FmOWFQVFR1LV9GamZ1eGM0c0s4UlVldjMxLWt3MjNLOHZxSnFMYmc?oc=5"
     },
     {
       "n": 6,
-      "title_en": "Iraq’s crackdown on Iran-backed militias tests ties with Tehran",
-      "source": "Iran International",
-      "score": 11,
-      "published_kst": "12/25 04:12",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56S3pfVFRBRFJZZ20yNnJvUGEtYThuelRoNEFxa19VOXJWSWFaSHE5VkMxbEJpY01oRmxLUll2QkNtVWlfMTd6cDNIRFh2WWN2NHc?oc=5"
+      "title_en": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
+      "source": "Yahoo Finance",
+      "score": 12,
+      "published_kst": "12/26 04:02",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzhzVWlRMzd4TGthLXRLdV8zTHFyOEZSTlluUDFVS2dpUWpTdDBzUV93TzZRV1l3NGJoN2MxTzNKd2EzYkl4eWh6d3QxN0VmLUtoSkMyYTgxNWl3bDZUYjEzWERaZmFRc0pvUTBDY2NobzcyS2pWSmxlSTM5QjhYWnBSREJwREN5WjQ1S3Y2N3pBbEllZjJkQmVqZw?oc=5"
     },
     {
       "n": 7,
-      "title_en": "'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High",
-      "source": "24/7 Wall St.",
-      "score": 11,
-      "published_kst": "12/25 02:54",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5"
+      "title_en": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
+      "source": "Yahoo Finance",
+      "score": 12,
+      "published_kst": "12/25 22:36",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW4ydHQ1UnpyMEppMFBSVVdHWnlNWjJESm9yLUZNdzJtSFlNS041SDNLZXprbEhETEprNHczSDVCSjVoVHIxd3pHem9VS04wYjJDaTVKQTItbllsenMwQWVtT243ck9qRzluaU1VV0gwMzhHRXZJeFdkRjlhdVhfTUphejlpb0hBUHJUakZHT0lJdw?oc=5"
     },
     {
       "n": 8,
-      "title_en": "[2026 Stock Market Chronicle] September edition: Domestic market | OpenAI tailwinds lift index to 7,000… rate shock after Chuseok",
-      "source": "www.theconnectmoney.com",
-      "score": 10,
-      "published_kst": "12/25 08:16",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sek5waVY5dmxSX0UxdUQ1TXZnY3ZodTBjTDBGS1lfQUg4Z0hTSlRDMGg0ZzEzTjBaOGxEbXE1RFZmck5iWWFYOHM4bEhlOXl4cHR0ZC1nOXRjZTdpWWd2YQ?oc=5"
+      "title_en": "Institutions Buy KOSPI for Nine Straight Sessions, Snapping Up 6 Trillion Won",
+      "source": "Seoul Economic Daily",
+      "score": 12,
+      "published_kst": "12/25 16:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWlBWkhhUnluWkZCOUdhT0toUkJFc3RKb29HUlFlRFhCUDhQNzdQZ3hmT1dTeEI3dkxaU0dENlJBMXBFYWtoREFFN19wU3VjcERhUzBrTm5TMmdGTHdUZXl1WVdNVE5obkZOQWVUQlF1UlI4WVpFSkh0Wk5nSFNBSUlRdjZOR3gtTW16b1NhNWxJZGFqMjB6LXVzTkItTXN5?oc=5"
     },
     {
       "n": 9,
-      "title_en": "Oil Falls After Lebanon and Israel Agree to Ceasefire",
-      "source": "EnergyNow.com",
-      "score": 10,
-      "published_kst": "12/25 01:25",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWdNNFhOakNzanM4OEJDMDJ0SnFnYTNzb2hjV3VjVzdua0VXWS1maXZqNnBOX0h3WEdwb2I4NGRDSllZMlBjalQ2OE95NDFKUGdDWGZjbWNNX0tPaVN1OVRMWVlWNlB1OURmRS1Nc2tEc0JDV1Z3b25aRm5WeGlsYmlhR19DaGxGUC0wSA?oc=5"
+      "title_en": "[2026 Stock Market Yearbook] September, International Edition | Fed Raises Rates for the First Time in 3 Years… Nasdaq Hits Record High",
+      "source": "www.theconnectmoney.com",
+      "score": 12,
+      "published_kst": "12/25 14:16",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONzk3WEU3eFVWakdudnNGZERWdEhlMUQ2MVZnX0pSX2dtYjExWWw2aHV5a2J5dU5Pc2lkYUpjWF9qLV80UWptU2xyOWM3NTg5SUhfNnFuTXNsMmNjNU9EQw?oc=5"
     },
     {
       "n": 10,
-      "title_en": "Oil Prices Today: Brent Slides to $90 After Trump Rules Out Iran Strike",
-      "source": "The Eastern Herald",
-      "score": 10,
-      "published_kst": "12/24 18:29",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR21vTVVPRWR4QnFMa0JaeVpNelBaU2VVTVBScHBxWjJXb2M1bjNzVUtVb3VUT0JzTGpTazdMdnVfSWZTMXlCbjk1WUFiaHM4cGgzdW0yZWp1aUVBb3RoTDIxakZvWVFhVzQ3SGVNVW1hcUdCakhkV3MyVmhWZHlTUU5xYnZfVnNTLXhaUDNsdHE?oc=5"
+      "title_en": "Iran and Ukraine conflicts face uncertain prospects for peace in 2027",
+      "source": "Chosunbiz",
+      "score": 11,
+      "published_kst": "12/26 06:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3JSZExWanZfVy1MMWF2OUo0RHJTNXdXOUhZWS1QVm1KeWJOY0pxWnZQYUF0NFU1T3REamdkTDk3QzRyVkpidnN2TU5RZ2haUVNyVS1UZ3ptYnZxN01RdThzVTdIMHNMdE44TFhneVd3LU51NW55dVRQUDFoNnkwZUtqZlpjMEFB0gGcAUFVX3lxTE4tX2tlbVoxLVV4SFZTejhyeHVtZzVSZVJGUXB5ZjBwekd3eVlGN2N6ajA1RkFXdkFKc0FXVXFMRXo4d2xLWmF4azJmSXp6ZFY2aDB0N3Z1SlFvS19Ld3RSWFJLOXhYX0Zqa3hKREtBbVN2Z3IxNGJiSWZPZG15SXdaZ1dsZGpDUEs0bjJfXzFWM2U3MVBMV3cxajFoVQ?oc=5"
     },
     {
       "n": 11,
-      "title_en": "Big Investors Return as Nvidia Plummets 50%; Altimeter Capital Says \"Too Cheap to Ignore\"",
-      "source": "BigGo Finance",
-      "score": 10,
-      "published_kst": "12/24 17:58",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uOGVCV3JzZmpPREtBTzZOdnE2T1dHcUZORTVYWmZxWGdmU29XRTR0QWlCbGRtN1Q5OHF0YktwS2cyNVpmTmNqaHBzYkx3VTB2cTROUEROMnlmdnB4bGh2RFNnc1ZOeEU1V1EyeG16NEh3a1JhcFE?oc=5"
+      "title_en": "Latest war news. Israel sets 15 April as deadline for Hamas to disarm. Houthis strike the port of Ras Isa",
+      "source": "Il Sole 24 ORE",
+      "score": 11,
+      "published_kst": "12/26 05:30",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFJlaWdNcWw3bWZoQzM5MV9TOENHSXc4S3dKY1BlSG1VRVVpNDMyS2RZRGlEVm9QU2JMT08tOTEtakliY1dSWkwxZGFKNXVsNzllUVJxbnhDSm9lZXJXczdTZnhMNk43U1Y3c2oyNlZXTHRZVUtFY3VSM2VnTF9NdGFvbkNiYndPd2k3OTFTMXVvNzZneUppNXBlbFdIWjhBVmpDdjZFUDlzdWt6dGN6RmRHUUxZeXNpdFE?oc=5"
     },
     {
       "n": 12,
-      "title_en": "Deepwater's Munster Picks Nvidia as Top 2027 Bet, Sees Revenue Growth Above 75%",
-      "source": "BigGo Finance",
-      "score": 10,
-      "published_kst": "12/24 16:25",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MdDBORUxPSHVQRUcwYkdwZXZFalhPRDBLYm5GLUhlVHM5ZU9TRllVVWJ5anAzeDI5a0I1VXotT0RST29aTDAxOHJTcTRVQVVOZGFfUDhVZzlFdlNmb2RoMzhQeTc0TU92MmMybUR1UTBtdmFwYXc?oc=5"
+      "title_en": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "source": "Al Jazeera",
+      "score": 11,
+      "published_kst": "12/26 05:26",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR19MSzBPNHoxQ3ROZ0NuWUdyQ0h5RVF3dlY2d3lna2xITGFuU1A0WlFZSVlrdDUzdHFhSTlzYUs4VlRZUVY0eDVkTW9HT0JmcUd5YkJlMmMyMVFWRmU2bjFYd25yb04wSUQyV1FhVUVjQ0M5SDhpeWVBOFFLZWNfYkRNWXgySi1iQmpLaHhGX2tQczdpUmQ1SE4wdVJlTVNKWktFOGZqR2pxeGvSAbABQVVfeXFMT2d4QXhHY1NQRl8zMWZYUjQ3MGZndkNzTVFVYTVvMkt6MHhjd2l4R1lTX0RYMHVoNjBERkd3Zm51MXlsd2V2bGFJUmtRYktFNDVHM2hlaFR5QWRQMTR3Z3hqNnlJcE4xblRHeHlNN3FsOHJvYkQyRGFWdEFWdnZodmkwc3UwOEpacERuV19SckpaWGtjMWRrWEViNmdpelBiUWV2UExhWVZLcExtNEVkWmU?oc=5"
     },
     {
       "n": 13,
-      "title_en": "Oil falls on Trump comments ruling out immediate Iran action",
-      "source": "Aaj English TV",
-      "score": 10,
-      "published_kst": "12/24 15:21",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zSFNjWWFneDQ3RWNwS1A1ME9xVmxtaHpZXzBQYW56dTVQN2QxNWpua0xkWjlLb29jSXpXZTMzdnFFUlk3TFE4Z2lLYXEwd9IBU0FVX3lxTE5CQkQ2TWF3V1QxdjktenJKTlVhaUpxT2czd0FDeUtIclkyVFJscnVTOFN3ek53Q1JvanA4MG5xZ3NJZmxNSVhVSlpqUU9HOTgyZEhv?oc=5"
+      "title_en": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
+      "source": "Yahoo Finance",
+      "score": 11,
+      "published_kst": "12/26 00:03",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnVDMnFCbnFsWm95dXhBWWI2SV93azlhZ01NT3l3R1l5MjdpNmNFRkx1eEFOMFhhTEE5ZjVZNnpKSVJMbjRTblRTX1ZlSjR5VElvcmlfaXdxWmczaW5QYXplMXdkam1LLW5NUWxreFhNODlBUXQ4WkZDVE14YXF4T2FwU0x5cVo4X0NCTS0xYkxiSTZleUxVWjN2QXNZZGlMYU8tZFR3?oc=5"
     },
     {
       "n": 14,
-      "title_en": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
-      "source": "TradingView",
+      "title_en": "[This Week in the Stock Market?] South Korea Stocks Retreat From 5,300 as Santa Rally Fades",
+      "source": "파이낸셜뉴스",
       "score": 10,
-      "published_kst": "12/24 13:14",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWUhPN28yZ0lxdk03SUE2UHR6NkpMRUNXaHNiME9LNFExelcwYXhJWWZIcmhJemM3SzctMXl4T2dLY3dOVXVFMkJ5ODRXc2tFa01VZkNrc0ZzU2tyRXVybldBLTdzRHpRY2FtVUFNeHV0b29lSnpzZXJNeTM2VzdTU3NHeU5XWk93RWR2alJuY00tdy1GSm9GdFNmZmFxaFJfdEU1X0I0SnQta3FXTVFkTW9YdmhwakpCUGFUaU9PQm8xYko2X1J3akhEanYyYk1jQWVDT09weWFUZmNPMUtIcmVaYkZjWHdOTTdFUUJfRVduY0NHWHcyUg?oc=5"
+      "published_kst": "12/26 06:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uYzl1S0JxX2N4LW1XN2FuUEdvNzktcUhRLTE5cFU4MnNvTS0xejBpU1daTjEyVzgzQjRmN01RUFg0NEJIR2g4T2cyTDBXb3pETkZKNUl4SlE?oc=5"
     },
     {
       "n": 15,
-      "title_en": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise",
+      "title_en": "Half of Market Capitalization Gains Concentrated in Samsung Electronics and SK Square",
       "source": "재경일보",
       "score": 10,
-      "published_kst": "12/24 11:50",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidFBYamF6cllCRThqbnFLa1NQQzZiUWZwTVNyRFF2V05LODA5UmNhMjJaRXZwUEd5cjFsTjF2clEtZ19BaE1hcTBYbWI0ckdvZTd6MWtWVUVRQkpiQVJ0X3N3?oc=5"
+      "published_kst": "12/26 03:35",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Hd28wR2VERmpBWWlZTE9XR25mMVB6VndDcnZCYjhvQkVzZmtqSVl0Ql85bk1SRmV1Unl5NUFuZ0FQbHFyLUdDMFlsaFl1cXpYdVc0d2ZEMU1RV24yd1MtV3dB?oc=5"
     },
     {
       "n": 16,
-      "title_en": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
-      "source": "24/7 Wall St.",
-      "score": 9,
-      "published_kst": "12/25 00:56",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMDJTRE5sdGowcE1nSzRfTFpMcUNzNVJkWTF1LURVY211WVZPamQ3dnZpNnJzZjFvbG0zY2pTb244ckZOVVVyRUVzbFo5akpsRHFZQlpETThpVlY2VjlyMHhSUjZQUUFpeVZURVZucnlwT2lVanlxRXVGcDR2VG5xZi04UFVzcXhkWVNrMWdCSzhTX2VUTkdhLVBlbzVrVzhpY1lQSVFydHlsS2V4TGhRcU5veVl2dnBKTTZJRUlfTWVMcGRnekJ4VWtqVjQyeE1YV29WcmF6M0dvaWlyaGc?oc=5"
+      "title_en": "US Chip Curbs Weigh on Asian Semiconductor Stocks",
+      "source": "cwibc.co.id",
+      "score": 10,
+      "published_kst": "12/25 21:22",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50ZnBUa1kwY3RSS0Ywc1NnalFrN0FOMmptNmZySUVHWU9fUWE4c2laM1kyUkJoSzNtYXVGRGYwbGhHb084NmgxRTltVFJrbnBYQ29aSWVwWUNHaUpySUE?oc=5"
     },
     {
       "n": 17,
-      "title_en": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
-      "source": "24/7 Wall St.",
-      "score": 9,
-      "published_kst": "12/25 00:53",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmlKUFc3NklmcFJaVlF4cXBXVnBjX0c2ZlR1REMtSEE2bVl2VjRkOENUOExDUm9jZGExdWcybnpsNjhZbE5aS0hlUDlBT3JVV0xPSk5qUlFJSjZISEs0d2hrbG01YXBDME5uUHVGdzJkQW5aUVRXTU5KWGw3MkNIQTFJdkZHUy1aMkFXMzVNSDN4SDhUUkFnODBvZzV1R09NWGppZQ?oc=5"
+      "title_en": "Two oil tankers explode after hitting mines near Strait of Hormuz: Iran",
+      "source": "Aaj English TV",
+      "score": 10,
+      "published_kst": "12/25 21:09",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DM0xId2ZpNE83T1UwcW5ZMTRnLW56UXhzVFZUdmhGS3BIY1hSVTVHbmwzVXh2Zml4TlA5YkxJSHFNVXZoUXVDLThTOFNkd9IBU0FVX3lxTE9wM1pQMHd0cDRFcmZCTmZSYXV4b3IxSXA0R2d6SEE5Y3dNbm9wb3dJUmJRaUxNSEx1OGF2SnFvSWpuWW4wUk8zZXRtemlUcVJEbi1Z?oc=5"
     },
     {
       "n": 18,
-      "title_en": "'Broadcom Is a Natural Winner as NVIDIA's Reign Fades,' Says Michael Burry. The Stock Is Up 28% in a Month. Here's What It Means for a 65-Year-Old With $150,000 in AVGO",
+      "title_en": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
       "source": "24/7 Wall St.",
       "score": 9,
-      "published_kst": "12/24 23:08",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNcE5uUXg0a1hWTWl4N1pFMEd0U3prMUg4cVZac0g3XzVmVlRlYzNFYks3UWRmV244b0Y5R0hMZFBJaThpbXl5V1NPSTFtVXdwREJMekVxMlplT252RUdGYndSLXF4c2Npc3IzWXNYN2JUNVVNb3lzcWgxSElEMWtqam5RbjFkYWtXc1c2QUNibWhCb2ZkY1B3RksydGh3c1RMaDhOYkw4ZmEtWkdORXpnSnJUbVFCdFIzWFJ0VVFkVXVpeV9PYWY4N0J6MXN6THFvcWltVHE2UGZXOWxzTGx1c2w0WDRwQ1ppY21NUExZNUhHVExrVkEwTWJ4R0dYaWRLNmw5NWQ1bUU4ZVZTX1ZtcEZKekRVOXpMYkd1SDVlNVpqQ0ZvN1gyS3V3?oc=5"
+      "published_kst": "12/25 22:18",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNemVrcUJGQi10Y1NuWVBJYzdBR2lISWd0Z1BkaUF0dWpKYV9MZ2huWWpTcXVFOHRCRXI1X3Jlbi1IOE9HNlA1STVBZE55Q1FaUDNENk1pOWljTjF1YWJCWnAxdGYydnV3TWlfZ0pibHlwT3dBWU9ydTJnU3h6UktSWVVuQk5LVkppYWtFOVEyS2hoaDBVUHVYNXhRZUpzTFlQTTZ6T3J2MXlhTUQzMlR5QlFVVVhDd3RybDNucVlPcWdmdnJYMldRUVc2OA?oc=5"
     },
     {
       "n": 19,
-      "title_en": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
+      "title_en": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
       "source": "Yahoo Finance",
       "score": 9,
-      "published_kst": "12/24 23:07",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUFwTXEwaGo0SU4wRmgwaTRQZ1pTdFdjX0VIOTQ3c1U5WGltOHZRMHgyYWdOVWVrcFNDRWlVaEJ4ckVlcXNzXzZXRkt3QlJNWVkxaEZXMGlJQ0ZVZVBhZEJwa2NDdGlVMDVuSUo5Q2EzSXc0dUhWRi1MQTRpR2k5VXRuOHJHcXZWSFV4OHpjU0swUDhmeDc5WHo4UGFMaXNC?oc=5"
+      "published_kst": "12/25 15:18",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHJSMUR4czZSNGl0bVlMSzIyS0RzWm5HdGRIYW51eVRiTVp3akJxM3FoX0JZcEQwMDRPV3R6Skt3N203c1dHUWdESnFUZVZHcWVBU2hpM3IySG1VYUh5NVRDQW5SU0pZNUhyNWJuTWxnN1Jra1ZqcDBWeHZheWtnVHBYc0p1WjlYRE8zczd3TzdnRWs1LTUyZQ?oc=5"
     },
     {
       "n": 20,
-      "title_en": "USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”",
-      "source": "Yahoo Finance",
+      "title_en": "Oracle Is Down 38% This Year While Michael Burry Issues a 'Could Fail' Warning. What Would It Take to Get ORCL Stock Back to $150?",
+      "source": "24/7 Wall St.",
       "score": 8,
-      "published_kst": "12/25 08:14",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFlYalNIbVFXdjJ2N2NiX2NBM0Vkb3pPc0hlNFZ0LWtFeXZwaTN0dGZrUGExLWNlSnktTjZvN2dLUHY3Z21fOUMwcEhVa1NYTHA1dGFZaFZDNGx2bVctbDdHRHNud0RLcmcwLVgxUnZENFFCdjNWNUdxVUVsdW1PdUpQa05sS1EwWDhUakZSSXY?oc=5"
+      "published_kst": "12/26 02:09",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWmoxcVp2Z0lMZmVCMzVyOTdsN2xjQUtpcUcycEstaGViQjRGTnVkZEhreFdXd2tVTmp2MDh3b1VUTzducGY4bFlBR2FseFRNa25ienl3WTNBLW5kSzVpbUl6cmpaZHBnOVZ2YW15Ym9uMGJNZnhZdlJudHlxZUJQOVlFOXlaYzRlOXV6NkNSdTlmX29mQnpyX0FtYl9nc2EzTGxlQzZMYm9CNzdwTi1ydjJuYnVuR1dzX2RIcnpiLUpLQkMyaXVaUnVNM09BeTR2OGNzR0Jsd1VJTGRUcUxiU28yVUtrWjQ3SkVJVjZzWHk0THZzQzJJdVhEVTI?oc=5"
     },
     {
       "n": 21,
-      "title_en": "After-hours movers: EHGO and FLD lead postmarket gainers; CSTE and RETO lead losers",
-      "source": "ChartMill",
+      "title_en": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+      "source": "24/7 Wall St.",
       "score": 8,
-      "published_kst": "12/25 07:00",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVENBSU4tVXN4alJEek9xdzBodU92TURhaVVPVUJGWmYxc0RvbWZyM2U1TjFjWWpNNHNMb0JkQnNueEZQTUkxN2Y0N2poNXZyc3NxeEtNWm1EZk81blpDelFxcS1aaTM1cnE5RWNmdHU1UkxhTmRzU1ktc00wVmMwaWQtdnlpOFdkLURZUmlTSG5VZHR4OGhSMGV1Q1VRX1RYcU45WHR5SDVxVXNwQXdHVXJmS0phY216bUxreXlXQmFEcXF1Q3VNZ1lWMFBWdw?oc=5"
+      "published_kst": "12/26 00:09",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNak1MMXd6SmJIaVBjMUFGaktHcVFoQmRaS2JvN0dqblBHakVGR2EwRktEQW5ETTcwY0hFYjR0T19SZWxJcEs5N2lZczZHVWlTbVc4M0VXcWhjQkljdWZrTW41dFBrSzJXdEUzMW5FMUZpWFZZMW8tTkp4UmlkeERDdFBETTRrSFVuMC1HdVBTaFJZX0ZUdUNBNk5sWDhMNDNkUnpQYUc4akl0VFVPNHBxV3BwYWVfajFyUG9EZm9NaWtDWDZrcEo4RW9KSW13ZUk4QXpMdkkzMDg0dC1BTU41aVBYdkRCRjQ2TU15UVZ2STZNTFVsQkxVZQ?oc=5"
     },
     {
       "n": 22,
-      "title_en": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185",
+      "title_en": "What Corteva's Q3 Call Revealed About Brazil",
       "source": "Yahoo Finance",
       "score": 8,
-      "published_kst": "12/25 02:46",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1RMnFyRXVCbGVHSjhsTHdKb3dtWTkyNGRuaVJPZG5NQXpQd2VqNFEwVWtzT01qSVFIaFQzN0hZZjhyMVpZSTNwRm1SczFDUDk1YjNSWnhWNGh0eWdwUG5ZalpLOW9CSTZFbjliZzNLbVRHN3gyYmhjUmMzenM2ajBJbnItcEVFVXVjNGRzX1NHRHJ3aWx3UlpVM0NvUQ?oc=5"
+      "published_kst": "12/26 00:03",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGphN1dzaFBjdHQ4UzVqWW41VFNUOXlKT2paNThmeE1fOGUtbFM4NmkxSnFyMjZsOGtWNm9tdUQxdHcxVlpKeDNqTzFfcUo2ZGw0Rm5VRE80TnpiaTUzS0YxdW9TVTdIRkpIRmc3M2JaQWZMQXdhU2VmNXVFdURYVndUbDFRaFJHNjJQOTg5M1Zjazh5SnowZFF1dzJLQQ?oc=5"
     },
     {
       "n": 23,
-      "title_en": "Earnings Calendar and Analysis for This Week",
-      "source": "Yahoo Finance",
+      "title_en": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+      "source": "24/7 Wall St.",
       "score": 8,
-      "published_kst": "12/24 20:48",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5"
+      "published_kst": "12/25 23:22",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT3MwZU1UYmN3NFhObjdtc29sa2FHSDdndDBaVlBHYnF3OGlfVTRWVE5wTzFUaXlvOHdVcEtzcjJiZGlJSkMwLWJObnFfZnBUbVBWcENBSzFyYzUzME4wWXZEb2N0OGZhTklGQTJ6blBZTGs4cW9FOTJ6QjBLOXctUXhRLVZ6dXlBVlczUGhRX2dDSjQwRGN0Ym5QVmJQQ0pGVTYzLTBucWhpc1JuNTY1MDhSZ2h2WUdUOFRIdG84YTlXOHVUdmJTblBDeDFKbVVoUi1RYUlFSkh5eWt6MlZTWC1xODAwLVp3bGdn?oc=5"
     },
     {
       "n": 24,
-      "title_en": "Malaysia's king orders cabinet ministers who quit to remain in government",
-      "source": "Aaj English TV",
+      "title_en": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
+      "source": "24/7 Wall St.",
       "score": 7,
-      "published_kst": "12/24 15:30",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSG5zbUFPQlBNbXdDeXc5NlpNTnE2dU92NmhTbFBsQk9QaXU5SnpONm9QbUQ0R0ViUmRrWHBoMVViOGVmd3RFeVdWWHJIVTBVTnlfVkxYeFZNTmtBWXRpV0ZCSDZTMHZtMFFZRFNVaE4yVzdFeXNnYnAwYnlrQ2JaYV9CYVBSNHFDSVlqYllpeUU5bEUtN1lVRVNWLXhUVmt4YmYyUWtJQkRxbDRpdm440gFTQVVfeXFMUENKcW1lREtLUVV0WUxEYjdEQVRhYmdvZXRtcjRXU2xNYlBJRnhmMUJKRjJ4U1lHanVtR0F4ZzBJV1pxSHVqLWgyNG1wWUdFaldGT0k?oc=5"
+      "published_kst": "12/25 21:47",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWQxR0Zuc0ZlYXVhSURMRlNieGhVTWRFNVQyOVMyanM1Z1RzY25halhZdmFHLWRtTW5icjgxZGxkRElEYWNITV9MaHZyYWtzdF9uenlVb0JDUHE1ZGtoa1Q2RS10SHR5UTRZb1Y5RWNJLXR2MmUwT1prZzdxUlM2eGoyNXJaTnQxNy0xSkxGTGtkbXFURzlVY1NaelhsR0xEdTVLZkdUcTl6Mk5pWTRrY3ROYlZmZDJqTGh3MDlkaFVwUQ?oc=5"
     },
     {
       "n": 25,
-      "title_en": "Israeli strikes kill five people in Gaza, health ministry says",
-      "source": "Aaj English TV",
+      "title_en": "Why disarming Iraq’s militias just got more complicated",
+      "source": "Iran International",
       "score": 7,
-      "published_kst": "12/24 14:30",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXpLX2xKNUcwWFJ2UnpyQzdHR0VfR05ENk92cS1xS3piYmxnZUVkaXkzLVVPaVBrblpOdWRJMjhWM3lVUGpRLXNkTDk4cHBXdmlMRS1KdVhsc29uTjlYWkJ6NUhNM3k2YzVRTDlraUNFM0wyanFNUEtoZ3pseEQ5bXRDS1ZndDdBWWRpSzJuby1EaVRGMWdRendRUDBxZGo50gFTQVVfeXFMTVdad1U3VEZjWFAzUmpHYkVHS3k0SEVyLVNVQmNyVFJlZk9tNFZrZ2xvZTI2VUY1eGx3Ujd4VTFkSGhjaWhkaF9wT2ZFUHdqLVhBM3c?oc=5"
+      "published_kst": "12/25 11:57",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXUnhmYzhmVWwwN3NNQ3l3OWJNUGUycFdkRVBEaFlMbi1hazEyREpydG10UmxDTURHbF94enE5Z0pES19ydVB2R2U3VktHWFBZUWc?oc=5"
     },
     {
       "n": 26,
-      "title_en": "SK Hynix (KOSE:A000660) Is Exposed To New US Chip Export Curbs",
-      "source": "Yahoo Finance",
+      "title_en": "Japan Warns US Chip Curbs Threaten Global Sovereignty",
+      "source": "bsinews.id",
       "score": 6,
-      "published_kst": "12/25 02:08",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0VhZU1RazNzSzhjdFkzNGxIb3FKeF9LdnpJc09uWktrblhhNGhwMjJySlh4UzBQck8tMUlHQk5yT3JoRXd6N0hraVRiS0tobEI0MVRwZVJSbzVjX0VsRkVtaVpqalcwclNWUFdWWTNDYWJLcUZBM3Q5VjdBNGR6Z3BGT0FTSnJXVXNUcVM2U1NIZ3l4UTA2SA?oc=5"
+      "published_kst": "12/25 21:24",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jcEtpcTRwRUpubGpNZ1FFTlpQc2VjM3hQT0llaUxxVXBXLUpETXNvNXFFY21PQzQtb196cmxfMmpIQl9qYjR4em9STUxlRllSN3p1WlJ6VVpfSkxj?oc=5"
     },
     {
       "n": 27,
-      "title_en": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush (AVGO)",
-      "source": "Seeking Alpha",
+      "title_en": "Asian Stocks Fall as Chipmakers Face US Export Curbs",
+      "source": "Limapagi",
       "score": 6,
-      "published_kst": "12/25 01:37",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0ZBYndvX0IwNmFWZWFmaE5XaWVJUk5UZldYYnEwbWNJUERyNnI0WnhkZ2FRQm5hTjBuY295YzkxQ0NLQkdvVlVkbGtRM1dQRUlETVIzdGhXaWhzSmFTcGtlRWNXRDJiS0RYdlhleXpyVjlPTkhScVlrZFhoWVRNbFAwNmdOd1lVM1kwcFhWeEdmM3Rvc1Q3R0IzMUp4cFdPTU9oZGZsWVJNdm1UT1lJNlFhbkVGUQ?oc=5"
+      "published_kst": "12/25 21:21",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BaFU0dWpvWnNPbGhBSThkN1llYnd2Ym9NM3M4TldDbHp5N1NpQkctYjkxYkVkcW9qUFBOTUF4V3dMQkhZYldhQ09OOFlmNnR4d0Z2RUtCaGJJTU40b1NtTDlZSllGX0ZCZUVKYkxjYTM?oc=5"
     },
     {
       "n": 28,
-      "title_en": "South Korea's KOSPI Closes at 5,223 on Institutional Buying; SK Hynix Gives Back Gains",
-      "source": "BigGo Finance",
+      "title_en": "KOSPI Loses 3,100 Trillion Won as Individual Investors Suffer",
+      "source": "조선일보",
       "score": 6,
-      "published_kst": "12/25 00:02",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wNFJwRkY1UG8ta0JQUEhOVW5LU2g2SjZ4c2dUcW1wTG5mX0g2VVF3M3dtRnY3WjdvMHIxNVE0OTNHYXhRQU1JYXZIeXpWdmFVRFN3RFZYUzlVLTRPMkV1eDFBVFd4TzRLT2RQczhYQXZDN3J2SEE?oc=5"
+      "published_kst": "12/25 12:31",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOW1wV3NGWkl1VGxPMEpOQlM3QmdFTzhYeFpMSXpUYzJONTVuUnFxWXJXdkV4MEl6Z1NrRWEzYkFzaHV1ZmVyQmNyMTgtdlBiVjBucEJNUmF4djg2aWtoUk5tRFQ0Uk1kMXNNRUZWdVR5OHhFTUJRSzZCZ05MYWdBMFFMYXI1MDlqcnhJcWVR?oc=5"
     },
     {
       "n": 29,
-      "title_en": "SK Hynix AI Fund: Who Will Spend $10 Billion in 2027, and Are Seven-Year Chip Deals Real?",
-      "source": "Admirals",
+      "title_en": "Nikkei 225 Dips 0.3%, Kioxia Drops 1.7% With South Korea Closed for Christmas",
+      "source": "HK MoneyClub",
       "score": 6,
-      "published_kst": "12/24 23:03",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SZW02dWZIdUszYVJuRkJZT3lta1VyQ01WZ1BBcjd4akRzTjR2V1BaaHhLTkhzaWFhaTVfUWFFZ0VrcFFWbFhSQnBHbWN4bXlyaTZFSTRSZ1ZWdnUtTHRVQk5GTUZkN21YM3lMNjZYa1FWNDFn?oc=5"
+      "published_kst": "12/25 11:42",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0FjbTJIQVRRdkhzdWlKb1RfTWxLWGlIc1IzVVRqVC1uTDJQckUzaXdFZzVxb0tOdU4tYzlpdzNDN1NEM2VkMEZSV191dHFWMHRUNnhIODV2cmdKZjJfb21sVjZJTElMSEJpOC1KenE3bmRzaGxpYkdNaVdTRFJNSTQyMk90M2xmMmhqdlRybGl1UnFuemFsdUtFRW1VbW9fUzZybVdRV2RJc1VQblo0blNKZ1NZYXJB?oc=5"
     },
     {
       "n": 30,
-      "title_en": "National Pension Service to Narrow Domestic Stock Investment Band Again to ±4 Percentage Points Next Year",
-      "source": "뉴스1",
+      "title_en": "Foreign Investment Banks Cut Next Year’s Kospi Targets to 7,000-7,500",
+      "source": "bloomingbit",
       "score": 6,
-      "published_kst": "12/24 20:26",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JODc3VjY0Yi1KN3dkZ0JaV3hQbnRGNkdMSWtIMWwzaEs3dkxRcXYtVkp6OEZfclhaWmJCZU04OUpQcWlueWE0VHgtQURWdXpmY05BNA?oc=5"
+      "published_kst": "12/25 11:33",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRXzB0OXFnWVNueDNPVXh6ZVlXNGFReDN1Q01yZGIwTEJ6Z21hczJfQUUxYk9VYnlHM1NvVWRrZGNfaGJNVG9TUDRqUmx0MmhZei1PNQ?oc=5"
     }
   ],
   "earnings_calendar": [],
   "korea_points_rule_based": [
-    "관세·제재·수출규제 뉴스: 반도체·자동차·2차전지 공급망 영향을 원문 확인"
+    "지수·금리·유가에 뚜렷한 단일 방향이 없어 국내장은 외국인 선물과 시가봉 확인 우선"
   ]
 }
