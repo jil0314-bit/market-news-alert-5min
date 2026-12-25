@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-25 10:22",
+  "generated_kst": "2026-12-25 10:42",
   "us_session_date": "2026-12-24",
   "indices": [
     {
@@ -62,7 +62,7 @@
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1333.09,
+      "price": 1333.06,
       "chg_pct": -0.24,
       "as_of": "2026-12-24"
     }
@@ -674,6 +674,14 @@
     },
     {
       "n": 5,
+      "title_en": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+      "source": "Al Jazeera",
+      "score": 11,
+      "published_kst": "12/25 07:50",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY296VEZXMjNlN0xlN0wwcjhjMWZiR0M0MFBuWGlnQUVOZW40OHd5T0R3ZWphMTZhUnhfLWhDVWFuMXNtaDNLY0hXYkFjLW1fZDVFLXo5QXFIOUlMaTR4aGJrVlpvckhpVThReEFIYzVHb3hKbDNXTDNXdHZERFVGQ3NaYl9GSXBEdWtaODFNa1FPQ0dyR0FtTWpuTDBaNHhfdXZ1VjloLWVvclRvaFZVTmxRRFXSAboBQVVfeXFMUDFzbVpKUHFtTnY3MWI4cTE4SXVBdWNJa0hLODNGbzdqMGdJY3E2dEh1emdQM1BEYUw2MkRlUVZrbFZwcTc1RUlUWFpwOEZUUjQ4WXRkUnJ2blViandnUEFuUkU2YVd3NEdNRzVUUXVzSDk5eldEcE5MTThiV2JTRHhJbVplazk1R1pUZUJYVzV5d3FWV2xncW1haVBzWTQ5TmVNclBqcXc2S2QyRjltcTRZNGtfVGlpbnFn?oc=5"
+    },
+    {
+      "n": 6,
       "title_en": "Iraq’s crackdown on Iran-backed militias tests ties with Tehran",
       "source": "Iran International",
       "score": 11,
@@ -681,7 +689,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56S3pfVFRBRFJZZ20yNnJvUGEtYThuelRoNEFxa19VOXJWSWFaSHE5VkMxbEJpY01oRmxLUll2QkNtVWlfMTd6cDNIRFh2WWN2NHc?oc=5"
     },
     {
-      "n": 6,
+      "n": 7,
       "title_en": "'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High",
       "source": "24/7 Wall St.",
       "score": 11,
@@ -689,7 +697,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5"
     },
     {
-      "n": 7,
+      "n": 8,
       "title_en": "[2026 Stock Market Chronicle] September edition: Domestic market | OpenAI tailwinds lift index to 7,000… rate shock after Chuseok",
       "source": "www.theconnectmoney.com",
       "score": 10,
@@ -697,7 +705,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sek5waVY5dmxSX0UxdUQ1TXZnY3ZodTBjTDBGS1lfQUg4Z0hTSlRDMGg0ZzEzTjBaOGxEbXE1RFZmck5iWWFYOHM4bEhlOXl4cHR0ZC1nOXRjZTdpWWd2YQ?oc=5"
     },
     {
-      "n": 8,
+      "n": 9,
       "title_en": "Oil Falls After Lebanon and Israel Agree to Ceasefire",
       "source": "EnergyNow.com",
       "score": 10,
@@ -705,7 +713,7 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWdNNFhOakNzanM4OEJDMDJ0SnFnYTNzb2hjV3VjVzdua0VXWS1maXZqNnBOX0h3WEdwb2I4NGRDSllZMlBjalQ2OE95NDFKUGdDWGZjbWNNX0tPaVN1OVRMWVlWNlB1OURmRS1Nc2tEc0JDV1Z3b25aRm5WeGlsYmlhR19DaGxGUC0wSA?oc=5"
     },
     {
-      "n": 9,
+      "n": 10,
       "title_en": "Oil Prices Today: Brent Slides to $90 After Trump Rules Out Iran Strike",
       "source": "The Eastern Herald",
       "score": 10,
@@ -713,7 +721,7 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR21vTVVPRWR4QnFMa0JaeVpNelBaU2VVTVBScHBxWjJXb2M1bjNzVUtVb3VUT0JzTGpTazdMdnVfSWZTMXlCbjk1WUFiaHM4cGgzdW0yZWp1aUVBb3RoTDIxakZvWVFhVzQ3SGVNVW1hcUdCakhkV3MyVmhWZHlTUU5xYnZfVnNTLXhaUDNsdHE?oc=5"
     },
     {
-      "n": 10,
+      "n": 11,
       "title_en": "Big Investors Return as Nvidia Plummets 50%; Altimeter Capital Says \"Too Cheap to Ignore\"",
       "source": "BigGo Finance",
       "score": 10,
@@ -721,7 +729,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uOGVCV3JzZmpPREtBTzZOdnE2T1dHcUZORTVYWmZxWGdmU29XRTR0QWlCbGRtN1Q5OHF0YktwS2cyNVpmTmNqaHBzYkx3VTB2cTROUEROMnlmdnB4bGh2RFNnc1ZOeEU1V1EyeG16NEh3a1JhcFE?oc=5"
     },
     {
-      "n": 11,
+      "n": 12,
       "title_en": "Deepwater's Munster Picks Nvidia as Top 2027 Bet, Sees Revenue Growth Above 75%",
       "source": "BigGo Finance",
       "score": 10,
@@ -729,7 +737,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MdDBORUxPSHVQRUcwYkdwZXZFalhPRDBLYm5GLUhlVHM5ZU9TRllVVWJ5anAzeDI5a0I1VXotT0RST29aTDAxOHJTcTRVQVVOZGFfUDhVZzlFdlNmb2RoMzhQeTc0TU92MmMybUR1UTBtdmFwYXc?oc=5"
     },
     {
-      "n": 12,
+      "n": 13,
       "title_en": "Oil falls on Trump comments ruling out immediate Iran action",
       "source": "Aaj English TV",
       "score": 10,
@@ -737,7 +745,7 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zSFNjWWFneDQ3RWNwS1A1ME9xVmxtaHpZXzBQYW56dTVQN2QxNWpua0xkWjlLb29jSXpXZTMzdnFFUlk3TFE4Z2lLYXEwd9IBU0FVX3lxTE5CQkQ2TWF3V1QxdjktenJKTlVhaUpxT2czd0FDeUtIclkyVFJscnVTOFN3ek53Q1JvanA4MG5xZ3NJZmxNSVhVSlpqUU9HOTgyZEhv?oc=5"
     },
     {
-      "n": 13,
+      "n": 14,
       "title_en": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
       "source": "TradingView",
       "score": 10,
@@ -745,7 +753,7 @@
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWUhPN28yZ0lxdk03SUE2UHR6NkpMRUNXaHNiME9LNFExelcwYXhJWWZIcmhJemM3SzctMXl4T2dLY3dOVXVFMkJ5ODRXc2tFa01VZkNrc0ZzU2tyRXVybldBLTdzRHpRY2FtVUFNeHV0b29lSnpzZXJNeTM2VzdTU3NHeU5XWk93RWR2alJuY00tdy1GSm9GdFNmZmFxaFJfdEU1X0I0SnQta3FXTVFkTW9YdmhwakpCUGFUaU9PQm8xYko2X1J3akhEanYyYk1jQWVDT09weWFUZmNPMUtIcmVaYkZjWHdOTTdFUUJfRVduY0NHWHcyUg?oc=5"
     },
     {
-      "n": 14,
+      "n": 15,
       "title_en": "Semiconductor stocks rally as Trump halts export control bill; Samsung Electronics and SK Hynix rise",
       "source": "재경일보",
       "score": 10,
@@ -753,7 +761,7 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidFBYamF6cllCRThqbnFLa1NQQzZiUWZwTVNyRFF2V05LODA5UmNhMjJaRXZwUEd5cjFsTjF2clEtZ19BaE1hcTBYbWI0ckdvZTd6MWtWVUVRQkpiQVJ0X3N3?oc=5"
     },
     {
-      "n": 15,
+      "n": 16,
       "title_en": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
       "source": "24/7 Wall St.",
       "score": 9,
@@ -761,7 +769,7 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMDJTRE5sdGowcE1nSzRfTFpMcUNzNVJkWTF1LURVY211WVZPamQ3dnZpNnJzZjFvbG0zY2pTb244ckZOVVVyRUVzbFo5akpsRHFZQlpETThpVlY2VjlyMHhSUjZQUUFpeVZURVZucnlwT2lVanlxRXVGcDR2VG5xZi04UFVzcXhkWVNrMWdCSzhTX2VUTkdhLVBlbzVrVzhpY1lQSVFydHlsS2V4TGhRcU5veVl2dnBKTTZJRUlfTWVMcGRnekJ4VWtqVjQyeE1YV29WcmF6M0dvaWlyaGc?oc=5"
     },
     {
-      "n": 16,
+      "n": 17,
       "title_en": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
       "source": "24/7 Wall St.",
       "score": 9,
@@ -769,7 +777,7 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmlKUFc3NklmcFJaVlF4cXBXVnBjX0c2ZlR1REMtSEE2bVl2VjRkOENUOExDUm9jZGExdWcybnpsNjhZbE5aS0hlUDlBT3JVV0xPSk5qUlFJSjZISEs0d2hrbG01YXBDME5uUHVGdzJkQW5aUVRXTU5KWGw3MkNIQTFJdkZHUy1aMkFXMzVNSDN4SDhUUkFnODBvZzV1R09NWGppZQ?oc=5"
     },
     {
-      "n": 17,
+      "n": 18,
       "title_en": "'Broadcom Is a Natural Winner as NVIDIA's Reign Fades,' Says Michael Burry. The Stock Is Up 28% in a Month. Here's What It Means for a 65-Year-Old With $150,000 in AVGO",
       "source": "24/7 Wall St.",
       "score": 9,
@@ -777,7 +785,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNcE5uUXg0a1hWTWl4N1pFMEd0U3prMUg4cVZac0g3XzVmVlRlYzNFYks3UWRmV244b0Y5R0hMZFBJaThpbXl5V1NPSTFtVXdwREJMekVxMlplT252RUdGYndSLXF4c2Npc3IzWXNYN2JUNVVNb3lzcWgxSElEMWtqam5RbjFkYWtXc1c2QUNibWhCb2ZkY1B3RksydGh3c1RMaDhOYkw4ZmEtWkdORXpnSnJUbVFCdFIzWFJ0VVFkVXVpeV9PYWY4N0J6MXN6THFvcWltVHE2UGZXOWxzTGx1c2w0WDRwQ1ppY21NUExZNUhHVExrVkEwTWJ4R0dYaWRLNmw5NWQ1bUU4ZVZTX1ZtcEZKekRVOXpMYkd1SDVlNVpqQ0ZvN1gyS3V3?oc=5"
     },
     {
-      "n": 18,
+      "n": 19,
       "title_en": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
       "source": "Yahoo Finance",
       "score": 9,
@@ -785,7 +793,7 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUFwTXEwaGo0SU4wRmgwaTRQZ1pTdFdjX0VIOTQ3c1U5WGltOHZRMHgyYWdOVWVrcFNDRWlVaEJ4ckVlcXNzXzZXRkt3QlJNWVkxaEZXMGlJQ0ZVZVBhZEJwa2NDdGlVMDVuSUo5Q2EzSXc0dUhWRi1MQTRpR2k5VXRuOHJHcXZWSFV4OHpjU0swUDhmeDc5WHo4UGFMaXNC?oc=5"
     },
     {
-      "n": 19,
+      "n": 20,
       "title_en": "USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”",
       "source": "Yahoo Finance",
       "score": 8,
@@ -793,7 +801,7 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFlYalNIbVFXdjJ2N2NiX2NBM0Vkb3pPc0hlNFZ0LWtFeXZwaTN0dGZrUGExLWNlSnktTjZvN2dLUHY3Z21fOUMwcEhVa1NYTHA1dGFZaFZDNGx2bVctbDdHRHNud0RLcmcwLVgxUnZENFFCdjNWNUdxVUVsdW1PdUpQa05sS1EwWDhUakZSSXY?oc=5"
     },
     {
-      "n": 20,
+      "n": 21,
       "title_en": "After-hours movers: EHGO and FLD lead postmarket gainers; CSTE and RETO lead losers",
       "source": "ChartMill",
       "score": 8,
@@ -801,7 +809,7 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVENBSU4tVXN4alJEek9xdzBodU92TURhaVVPVUJGWmYxc0RvbWZyM2U1TjFjWWpNNHNMb0JkQnNueEZQTUkxN2Y0N2poNXZyc3NxeEtNWm1EZk81blpDelFxcS1aaTM1cnE5RWNmdHU1UkxhTmRzU1ktc00wVmMwaWQtdnlpOFdkLURZUmlTSG5VZHR4OGhSMGV1Q1VRX1RYcU45WHR5SDVxVXNwQXdHVXJmS0phY216bUxreXlXQmFEcXF1Q3VNZ1lWMFBWdw?oc=5"
     },
     {
-      "n": 21,
+      "n": 22,
       "title_en": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185",
       "source": "Yahoo Finance",
       "score": 8,
@@ -809,7 +817,7 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1RMnFyRXVCbGVHSjhsTHdKb3dtWTkyNGRuaVJPZG5NQXpQd2VqNFEwVWtzT01qSVFIaFQzN0hZZjhyMVpZSTNwRm1SczFDUDk1YjNSWnhWNGh0eWdwUG5ZalpLOW9CSTZFbjliZzNLbVRHN3gyYmhjUmMzenM2ajBJbnItcEVFVXVjNGRzX1NHRHJ3aWx3UlpVM0NvUQ?oc=5"
     },
     {
-      "n": 22,
+      "n": 23,
       "title_en": "Earnings Calendar and Analysis for This Week",
       "source": "Yahoo Finance",
       "score": 8,
@@ -817,7 +825,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5"
     },
     {
-      "n": 23,
+      "n": 24,
       "title_en": "Malaysia's king orders cabinet ministers who quit to remain in government",
       "source": "Aaj English TV",
       "score": 7,
@@ -825,15 +833,15 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSG5zbUFPQlBNbXdDeXc5NlpNTnE2dU92NmhTbFBsQk9QaXU5SnpONm9QbUQ0R0ViUmRrWHBoMVViOGVmd3RFeVdWWHJIVTBVTnlfVkxYeFZNTmtBWXRpV0ZCSDZTMHZtMFFZRFNVaE4yVzdFeXNnYnAwYnlrQ2JaYV9CYVBSNHFDSVlqYllpeUU5bEUtN1lVRVNWLXhUVmt4YmYyUWtJQkRxbDRpdm440gFTQVVfeXFMUENKcW1lREtLUVV0WUxEYjdEQVRhYmdvZXRtcjRXU2xNYlBJRnhmMUJKRjJ4U1lHanVtR0F4ZzBJV1pxSHVqLWgyNG1wWUdFaldGT0k?oc=5"
     },
     {
-      "n": 24,
+      "n": 25,
       "title_en": "Israeli strikes kill five people in Gaza, health ministry says",
       "source": "Aaj English TV",
       "score": 7,
       "published_kst": "12/24 14:30",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hVUd6ZXhrb3JoS2NKR0NLRFpuZnRhaWRVTzU3ejhHQ1M1NV9vN3VIemh1UkhmVWpqUUswV2s3Z0xieXVHV0tRc2JObWxpQdIBU0FVX3lxTE1XWndVN1RGY1hQM1JqR2JFR0t5NEhFci1TVUJjclRSZWZPbTRWa2dsb2UyNlVGNXhsd1I3eFUxZEhoY2loZGhfcE9mRVB3ai1YQTN3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXpLX2xKNUcwWFJ2UnpyQzdHR0VfR05ENk92cS1xS3piYmxnZUVkaXkzLVVPaVBrblpOdWRJMjhWM3lVUGpRLXNkTDk4cHBXdmlMRS1KdVhsc29uTjlYWkJ6NUhNM3k2YzVRTDlraUNFM0wyanFNUEtoZ3pseEQ5bXRDS1ZndDdBWWRpSzJuby1EaVRGMWdRendRUDBxZGo50gFTQVVfeXFMTVdad1U3VEZjWFAzUmpHYkVHS3k0SEVyLVNVQmNyVFJlZk9tNFZrZ2xvZTI2VUY1eGx3Ujd4VTFkSGhjaWhkaF9wT2ZFUHdqLVhBM3c?oc=5"
     },
     {
-      "n": 25,
+      "n": 26,
       "title_en": "SK Hynix (KOSE:A000660) Is Exposed To New US Chip Export Curbs",
       "source": "Yahoo Finance",
       "score": 6,
@@ -841,7 +849,7 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0VhZU1RazNzSzhjdFkzNGxIb3FKeF9LdnpJc09uWktrblhhNGhwMjJySlh4UzBQck8tMUlHQk5yT3JoRXd6N0hraVRiS0tobEI0MVRwZVJSbzVjX0VsRkVtaVpqalcwclNWUFdWWTNDYWJLcUZBM3Q5VjdBNGR6Z3BGT0FTSnJXVXNUcVM2U1NIZ3l4UTA2SA?oc=5"
     },
     {
-      "n": 26,
+      "n": 27,
       "title_en": "Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush (AVGO)",
       "source": "Seeking Alpha",
       "score": 6,
@@ -849,7 +857,7 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0ZBYndvX0IwNmFWZWFmaE5XaWVJUk5UZldYYnEwbWNJUERyNnI0WnhkZ2FRQm5hTjBuY295YzkxQ0NLQkdvVlVkbGtRM1dQRUlETVIzdGhXaWhzSmFTcGtlRWNXRDJiS0RYdlhleXpyVjlPTkhScVlrZFhoWVRNbFAwNmdOd1lVM1kwcFhWeEdmM3Rvc1Q3R0IzMUp4cFdPTU9oZGZsWVJNdm1UT1lJNlFhbkVGUQ?oc=5"
     },
     {
-      "n": 27,
+      "n": 28,
       "title_en": "South Korea's KOSPI Closes at 5,223 on Institutional Buying; SK Hynix Gives Back Gains",
       "source": "BigGo Finance",
       "score": 6,
@@ -857,7 +865,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wNFJwRkY1UG8ta0JQUEhOVW5LU2g2SjZ4c2dUcW1wTG5mX0g2VVF3M3dtRnY3WjdvMHIxNVE0OTNHYXhRQU1JYXZIeXpWdmFVRFN3RFZYUzlVLTRPMkV1eDFBVFd4TzRLT2RQczhYQXZDN3J2SEE?oc=5"
     },
     {
-      "n": 28,
+      "n": 29,
       "title_en": "SK Hynix AI Fund: Who Will Spend $10 Billion in 2027, and Are Seven-Year Chip Deals Real?",
       "source": "Admirals",
       "score": 6,
@@ -865,20 +873,12 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SZW02dWZIdUszYVJuRkJZT3lta1VyQ01WZ1BBcjd4akRzTjR2V1BaaHhLTkhzaWFhaTVfUWFFZ0VrcFFWbFhSQnBHbWN4bXlyaTZFSTRSZ1ZWdnUtTHRVQk5GTUZkN21YM3lMNjZYa1FWNDFn?oc=5"
     },
     {
-      "n": 29,
+      "n": 30,
       "title_en": "National Pension Service to Narrow Domestic Stock Investment Band Again to ±4 Percentage Points Next Year",
       "source": "뉴스1",
       "score": 6,
       "published_kst": "12/24 20:26",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JODc3VjY0Yi1KN3dkZ0JaV3hQbnRGNkdMSWtIMWwzaEs3dkxRcXYtVkp6OEZfclhaWmJCZU04OUpQcWlueWE0VHgtQURWdXpmY05BNA?oc=5"
-    },
-    {
-      "n": 30,
-      "title_en": "Future-Response Fund Effect? Institutions Snap Up $1.14 Billion of Samsung Electronics, SK Hynix, Samsung Elec Preferred Shares",
-      "source": "bloomingbit",
-      "score": 6,
-      "published_kst": "12/24 18:02",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XTEx3NUFsN2RLdDlHMFlTOG5CbWJ6ek5GcTBYSHNYOHFadDVBU3A5NWhlMzJNRmh6bEdWMnhhM2VmMGd5czdHTUtTY3B6VTBLNHROLQ?oc=5"
     }
   ],
   "earnings_calendar": [],
