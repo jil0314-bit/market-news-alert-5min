@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-26 10:13",
+  "generated_kst": "2026-12-26 10:36",
   "us_session_date": "2026-12-24",
   "indices": [
     {
@@ -796,22 +796,6 @@
     },
     {
       "n": 21,
-      "title_en": "\"The Bulk Power Overhang Is Over\": Why Generac Stock Keeps Surging",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "12/26 03:02",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVkwUVY2SW1jQmFIOXM3eEx4ZnlHSVREV1kxSXpDOS1qTVVDWG1MMkJVNzYyWkd0b1UybnlNVFkyVkJLQnpNekx6VWw1UjY4NWdMUXRHOXNfQUIxenlOZEk3aEcwVlhDNVU4aDloaVNIQ2pla29LcVlTdHJXMjRJbVppSWVsTWdLYkFhdkdabWJsbkFIcXlLbkp1bzc1SjkzMFpCUEM3eUxEVUU?oc=5"
-    },
-    {
-      "n": 22,
-      "title_en": "Navient Stock Faces Its First Test Monday After an Extortion Group’s 48-Hour Ultimatum",
-      "source": "Yahoo Finance",
-      "score": 8,
-      "published_kst": "12/26 02:27",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUpEcHRZWEVncG54WDcySHU0Sk1oYm43a01XN3QzOWE3MS1XYWlYcjRJeF80dVBEakMxUVlKZkJOM1NEWll3anprOTlpY21KblY3MVVveHRQUHpfLWFlZ0NqYkxRUG9vTWEyOU1ULTVtN0ZaQW5EZHgxS2F0Q2NZZUtzcy1aczBVOEJEQ1E5ZjlPVWJkM2JwMTEtUQ?oc=5"
-    },
-    {
-      "n": 23,
       "title_en": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
       "source": "Yahoo Finance",
       "score": 8,
@@ -819,7 +803,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQW4ydHQ1UnpyMEppMFBSVVdHWnlNWjJESm9yLUZNdzJtSFlNS041SDNLZXprbEhETEprNHczSDVCSjVoVHIxd3pHem9VS04wYjJDaTVKQTItbllsenMwQWVtT243ck9qRzluaU1VV0gwMzhHRXZJeFdkRjlhdVhfTUphejlpb0hBUHJUakZHT0lJdw?oc=5"
     },
     {
-      "n": 24,
+      "n": 22,
       "title_en": "Broadstone Net Lease (BNL) Stock May Look Reasonable For Its Earnings Profile",
       "source": "Yahoo Finance",
       "score": 8,
@@ -827,7 +811,7 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM2NMSi1FdzBZTVJuVm04a3pCZzQwckJ4LVFnWVJKb3lNd3IzN3AzNDVrVVJBYnR6anpDbVZmRFRlcktYeU5wRHhZQXgydFI0S0FfOFEwWUtiTlJxTzZIZEF5bXdsZGpMZmRsVGx4aUhJSzdJdzZtcTdjLUUzVkxIS25hSUpTeUpFQWhwRGV0eVBOTmN2ckE2ajB5UQ?oc=5"
     },
     {
-      "n": 25,
+      "n": 23,
       "title_en": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
       "source": "Yahoo Finance",
       "score": 7,
@@ -835,7 +819,15 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnVDMnFCbnFsWm95dXhBWWI2SV93azlhZ01NT3l3R1l5MjdpNmNFRkx1eEFOMFhhTEE5ZjVZNnpKSVJMbjRTblRTX1ZlSjR5VElvcmlfaXdxWmczaW5QYXplMXdkam1LLW5NUWxreFhNODlBUXQ4WkZDVE14YXF4T2FwU0x5cVo4X0NCTS0xYkxiSTZleUxVWjN2QXNZZGlMYU8tZFR3?oc=5"
     },
     {
-      "n": 26,
+      "n": 24,
+      "title_en": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
+      "source": "24/7 Wall St.",
+      "score": 7,
+      "published_kst": "12/25 21:47",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWQxR0Zuc0ZlYXVhSURMRlNieGhVTWRFNVQyOVMyanM1Z1RzY25halhZdmFHLWRtTW5icjgxZGxkRElEYWNITV9MaHZyYWtzdF9uenlVb0JDUHE1ZGtoa1Q2RS10SHR5UTRZb1Y5RWNJLXR2MmUwT1prZzdxUlM2eGoyNXJaTnQxNy0xSkxGTGtkbXFURzlVY1NaelhsR0xEdTVLZkdUcTl6Mk5pWTRrY3ROYlZmZDJqTGh3MDlkaFVwUQ?oc=5"
+    },
+    {
+      "n": 25,
       "title_en": "Why disarming Iraq’s militias just got more complicated",
       "source": "Iran International",
       "score": 7,
@@ -843,7 +835,7 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXUnhmYzhmVWwwN3NNQ3l3OWJNUGUycFdkRVBEaFlMbi1hazEyREpydG10UmxDTURHbF94enE5Z0pES19ydVB2R2U3VktHWFBZUWc?oc=5"
     },
     {
-      "n": 27,
+      "n": 26,
       "title_en": "Asian Stocks Fall as Chipmakers Face US Export Curbs",
       "source": "Limapagi",
       "score": 6,
@@ -851,7 +843,7 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BaFU0dWpvWnNPbGhBSThkN1llYnd2Ym9NM3M4TldDbHp5N1NpQkctYjkxYkVkcW9qUFBOTUF4V3dMQkhZYldhQ09OOFlmNnR4d0Z2RUtCaGJJTU40b1NtTDlZSllGX0ZCZUVKYkxjYTM?oc=5"
     },
     {
-      "n": 28,
+      "n": 27,
       "title_en": "KOSPI Loses 3,100 Trillion Won as Individual Investors Suffer",
       "source": "조선일보",
       "score": 6,
@@ -859,7 +851,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOW1wV3NGWkl1VGxPMEpOQlM3QmdFTzhYeFpMSXpUYzJONTVuUnFxWXJXdkV4MEl6Z1NrRWEzYkFzaHV1ZmVyQmNyMTgtdlBiVjBucEJNUmF4djg2aWtoUk5tRFQ0Uk1kMXNNRUZWdVR5OHhFTUJRSzZCZ05MYWdBMFFMYXI1MDlqcnhJcWVR?oc=5"
     },
     {
-      "n": 29,
+      "n": 28,
       "title_en": "Nikkei 225 Dips 0.3%, Kioxia Drops 1.7% With South Korea Closed for Christmas",
       "source": "HK MoneyClub",
       "score": 6,
@@ -867,12 +859,20 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0FjbTJIQVRRdkhzdWlKb1RfTWxLWGlIc1IzVVRqVC1uTDJQckUzaXdFZzVxb0tOdU4tYzlpdzNDN1NEM2VkMEZSV191dHFWMHRUNnhIODV2cmdKZjJfb21sVjZJTElMSEJpOC1KenE3bmRzaGxpYkdNaVdTRFJNSTQyMk90M2xmMmhqdlRybGl1UnFuemFsdUtFRW1VbW9fUzZybVdRV2RJc1VQblo0blNKZ1NZYXJB?oc=5"
     },
     {
-      "n": 30,
+      "n": 29,
       "title_en": "Foreign Investment Banks Cut Next Year’s Kospi Targets to 7,000-7,500",
       "source": "bloomingbit",
       "score": 6,
       "published_kst": "12/25 11:33",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRXzB0OXFnWVNueDNPVXh6ZVlXNGFReDN1Q01yZGIwTEJ6Z21hczJfQUUxYk9VYnlHM1NvVWRrZGNfaGJNVG9TUDRqUmx0MmhZei1PNQ?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "Rainbow Robotics Clears U.S. Security Review, Opening Humanoid Export Path",
+      "source": "Seoul Economic Daily",
+      "score": 6,
+      "published_kst": "12/25 11:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2d1UE5Gc2RwQjhTaVpIZ1RmSG55bUhHVmphRVEzUlI2clpjQzJ5dGtreFFqZjZHc0R1Ml8yVUJiYjlyLWZjZHFvV1J4aE5kUzE3X3pBdE5YbS1lNE1QTmxNU0VvVEpMN0FiclM3eVROZjlEOEs5VXZQVDVIc0pvLVNUV2tKM0llZDRsTzFMeHpaM0VmbGdINDJVcmRFZ29WN3A4?oc=5"
     }
   ],
   "earnings_calendar": [],
