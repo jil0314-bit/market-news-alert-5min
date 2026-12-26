@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-26 10:04",
+  "generated_kst": "2026-12-26 10:13",
   "us_session_date": "2026-12-24",
   "indices": [
     {
@@ -772,6 +772,14 @@
     },
     {
       "n": 18,
+      "title_en": "Commerce.com (CMRC) Stock Sees Fair Value Cut As Analysts Align With Take Private Deal",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "12/26 09:11",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXZoTHJ1TWFOb1N1SUZRR3ZyaVBhZXhOdGRzSEFNYnFYSHBsM0hqem9kTlQ4WEZIWGR5c3kyTy1Wbm5mcnhsMDF1OEk5SEh6Rzk5YUprTWFZekZpS0FtUG1Gd2dvdzl0bGVpZjczZHR4Y0F0UjNFMFJzOU4ySWMwYnlXVUFvYU5uemdFcmlIVWhuc2ZHTlFiQQ?oc=5"
+    },
+    {
+      "n": 19,
       "title_en": "After-Hours Decliners Lead Today's US Postmarket Movers",
       "source": "ChartMill",
       "score": 8,
@@ -779,7 +787,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzJOM1VkNzl6eFc1OXBNMFV4NjZ6MHBEUXNzQTFjT0x3RGVvVEx4TXJFOEpBeG52TWF3TWY0bDBtd3NJOVVKYk5ibTctVVRtRXhwWjFtZ3IzSlR3eU12WDNLbmFSMTdEODlwZ0E0Slp1RVJTeXN0a3NiMmJVekc3V2xhMmI4N2JzVTNtZmRhaktZVzJ0Q2JlS1M3ZVBBWnQ2X1J6cFF6Nm4zdw?oc=5"
     },
     {
-      "n": 19,
+      "n": 20,
       "title_en": "META_TITLE_QUOTE",
       "source": "Yahoo Finance",
       "score": 8,
@@ -787,7 +795,7 @@
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
     },
     {
-      "n": 20,
+      "n": 21,
       "title_en": "\"The Bulk Power Overhang Is Over\": Why Generac Stock Keeps Surging",
       "source": "24/7 Wall St.",
       "score": 8,
@@ -795,20 +803,12 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVkwUVY2SW1jQmFIOXM3eEx4ZnlHSVREV1kxSXpDOS1qTVVDWG1MMkJVNzYyWkd0b1UybnlNVFkyVkJLQnpNekx6VWw1UjY4NWdMUXRHOXNfQUIxenlOZEk3aEcwVlhDNVU4aDloaVNIQ2pla29LcVlTdHJXMjRJbVppSWVsTWdLYkFhdkdabWJsbkFIcXlLbkp1bzc1SjkzMFpCUEM3eUxEVUU?oc=5"
     },
     {
-      "n": 21,
+      "n": 22,
       "title_en": "Navient Stock Faces Its First Test Monday After an Extortion Group’s 48-Hour Ultimatum",
       "source": "Yahoo Finance",
       "score": 8,
       "published_kst": "12/26 02:27",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUpEcHRZWEVncG54WDcySHU0Sk1oYm43a01XN3QzOWE3MS1XYWlYcjRJeF80dVBEakMxUVlKZkJOM1NEWll3anprOTlpY21KblY3MVVveHRQUHpfLWFlZ0NqYkxRUG9vTWEyOU1ULTVtN0ZaQW5EZHgxS2F0Q2NZZUtzcy1aczBVOEJEQ1E5ZjlPVWJkM2JwMTEtUQ?oc=5"
-    },
-    {
-      "n": 22,
-      "title_en": "Oracle Is Down 38% This Year While Michael Burry Issues a 'Could Fail' Warning. What Would It Take to Get ORCL Stock Back to $150?",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "12/26 02:09",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWmoxcVp2Z0lMZmVCMzVyOTdsN2xjQUtpcUcycEstaGViQjRGTnVkZEhreFdXd2tVTmp2MDh3b1VUTzducGY4bFlBR2FseFRNa25ienl3WTNBLW5kSzVpbUl6cmpaZHBnOVZ2YW15Ym9uMGJNZnhZdlJudHlxZUJQOVlFOXlaYzRlOXV6NkNSdTlmX29mQnpyX0FtYl9nc2EzTGxlQzZMYm9CNzdwTi1ydjJuYnVuR1dzX2RIcnpiLUpLQkMyaXVaUnVNM09BeTR2OGNzR0Jsd1VJTGRUcUxiU28yVUtrWjQ3SkVJVjZzWHk0THZzQzJJdVhEVTI?oc=5"
     },
     {
       "n": 23,
@@ -836,11 +836,11 @@
     },
     {
       "n": 26,
-      "title_en": "US and Iran agree to two-week ceasefire brokered by Pakistan",
-      "source": "DD News",
+      "title_en": "Why disarming Iraq’s militias just got more complicated",
+      "source": "Iran International",
       "score": 7,
-      "published_kst": "12/25 13:58",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVZYa0JxdTNuWlRLZS1sU3lSNVJ3YkxWbjZEWnloVFN0ZGFYenRmdHBBMXM4TWU1TVdWOWhINkJLVVZ1bHlwejV1bDl5eWlmZGpwbFhHSUhQRDZuQ1VLX1o2UV9CYXRyYi15Y1VycGU5VTVqZ3EzNHZEb01ST2NRelB0OEp5eUNXRk9RQWRJMA?oc=5"
+      "published_kst": "12/25 11:57",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXUnhmYzhmVWwwN3NNQ3l3OWJNUGUycFdkRVBEaFlMbi1hazEyREpydG10UmxDTURHbF94enE5Z0pES19ydVB2R2U3VktHWFBZUWc?oc=5"
     },
     {
       "n": 27,
