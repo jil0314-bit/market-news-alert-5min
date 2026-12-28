@@ -1,42 +1,6 @@
 {
   "version": 1,
   "sent": {
-    "94e98fd40446b7922390b0a1df06ac83d0b946faada09427a59a35f396fd582d": "2026-12-13T22:13:17.892617+00:00",
-    "c4b170f0ebd74a3505b622763295ca19ca3206bfd5c1b282688adc732f0bd803": "2026-12-13T22:13:17.892617+00:00",
-    "cc771470a33632e385f050d8f654a6a41224388e1cfc3e210eeafa491f30ae79": "2026-12-13T22:13:17.892617+00:00",
-    "4a5e0bd0204f112a5efc92b256d8be2915a984102418c167ca959ee6e6903a31": "2026-12-13T22:13:17.892617+00:00",
-    "889cab74f70438bef5a418311e1284a919e5fed2b6f84ad39fc94a53e9171918": "2026-12-13T22:13:17.892617+00:00",
-    "5a4d00e5a5d7d2f31849cb4173f1632aa37ebfda8f429b911ee478e11ffc4142": "2026-12-13T22:13:17.892617+00:00",
-    "f9d9ea1a4334cafa210644794472e499e93f805da3268db5e31d47fc55a4d715": "2026-12-13T22:13:17.892617+00:00",
-    "78a18aa98afb2d6aad3db99dc811054a411862880e2088e389971d4d3fca8d3b": "2026-12-13T22:13:17.892617+00:00",
-    "52c000d72262663dc858d6512e17fc42152edf9a16894fe12ee5045c7f12be88": "2026-12-13T22:13:17.892617+00:00",
-    "53e924855235115280721ecab72e303eba563a2e00a08d7b643afa4c7c1522c6": "2026-12-13T22:13:17.892617+00:00",
-    "9fa081809c46df86a00a8c879c07f6af7d568928b458c3daf3aa99171673e907": "2026-12-13T22:13:17.892617+00:00",
-    "a63942ad43c7ddc9b4ba5dca0a68c9ed294debec449ed5bac14150baffa07ec4": "2026-12-13T22:13:17.892617+00:00",
-    "73c4e9888007ba864c1e0346904484f24c27334818e6f1155fb7a6e4751b9b42": "2026-12-13T22:13:17.892617+00:00",
-    "afccc77592621be0eee87d46fd15e05a307fabf33fe2b08a3de4b78af9ed6f49": "2026-12-13T22:13:17.892617+00:00",
-    "2a7274bea96ee4ccd19e5c879f1ddee119c9d6b6d15a87ed77b728cc37d42dcd": "2026-12-13T22:13:17.892617+00:00",
-    "bdd4e5814cb66fe8c5d53a9d25c570ce14db09ad03f592953c4fa4e909f1f806": "2026-12-13T22:13:17.892617+00:00",
-    "b62e78c47ac5ddbe855a359b0391da571a3531fb18d4e27b34701c3a7d24603a": "2026-12-13T22:13:17.892617+00:00",
-    "512b8f2909ed6fe2a6e87b3f1c0a3108900cc84ecabf78891ede2c477cfa0e16": "2026-12-13T22:13:17.892617+00:00",
-    "1b4e285920b6d3428906217838bf5ca9c4ed862fab4fecd109375eed9273eaf2": "2026-12-13T22:13:17.892617+00:00",
-    "b1e4c4cbdaab00d0a093be92b6edcada9521b94f1c14e62aa580089ed3010c5b": "2026-12-13T22:13:17.892617+00:00",
-    "5cf78a3d03cfc9de41f3cc639f6fe057e223a86b47001e542d296f1b896f0570": "2026-12-13T22:13:17.892617+00:00",
-    "5288723724a33e92fbff31f456ca2d3c3efa5d5923433e74b4e026df59969367": "2026-12-13T22:13:17.892617+00:00",
-    "381347744059b9f63c05548eb6b8c80ef114b6f77ed2bfe3836f33209b5c4d78": "2026-12-13T22:13:17.892617+00:00",
-    "fcbca53ff80ca4063ba120a44ab97cee82c956f934d887c0c9cd59d272b2b6b4": "2026-12-13T22:13:17.892617+00:00",
-    "98727af78a719cea54201d76f405303298e317a1a43dfce225bf0d7f10a350a2": "2026-12-13T22:13:17.892617+00:00",
-    "6344d088a6ba6d5dcff8435b2d157370738df79cd632afad11febf9c161646b5": "2026-12-13T22:13:17.892617+00:00",
-    "ba710e9c51be23c0fb22b66d92d0b4a485d577d0764cbb63cdaaf396bcab0211": "2026-12-13T22:13:17.892617+00:00",
-    "0f24d7d3e98e5e92394f240a9bac5824187eee9872c631eca0650682a529511b": "2026-12-13T22:13:17.892617+00:00",
-    "1c1119f22102937b8f5aab14fd85d98764e4bc4b849986d3306e0576842cbe6a": "2026-12-13T22:13:17.892617+00:00",
-    "998a71b8c676fd68b195623cc70ea328be41437c216bc335fc23c2da5b39e0e1": "2026-12-13T22:13:17.892617+00:00",
-    "92d0397f831d4d60cfdeca97c09468a74eab94c0c376f327d875f8431114b44b": "2026-12-13T22:13:17.892617+00:00",
-    "2b3b2518f824eae40dcaf30029588fb8a6b243440b409f48be187a1ff98a40d2": "2026-12-13T22:13:17.892617+00:00",
-    "02cc31fea16507f9d5491bc2abef42df7a3c4b3f762bd124828a554d56135421": "2026-12-13T22:13:17.892617+00:00",
-    "f36235c12c3c884f1aac3674e23ed3edfd937f58403f752b0df506c58ef906cc": "2026-12-13T22:13:17.892617+00:00",
-    "6898a369dc6e372d36e118d3ad6bd210dc83319392b062b95926beff8b362784": "2026-12-13T22:13:17.892617+00:00",
-    "cd78dc13c0318e97cc20a613223df9a1e5f856e1b674b3a72ee7720b5be78950": "2026-12-13T22:13:17.892617+00:00",
     "4859db7f39344db66e2aa1885ef2cf9f565d0029fd13016270a8150f8e5ff9fc": "2026-12-14T10:10:47.801052+00:00",
     "19071995da575cad191a51b507031f1d8edc5df7802b362bf54e5f242d2e5e49": "2026-12-14T10:10:47.801052+00:00",
     "402ab8240630abbc92040bf7bc088660964d837aa09725019b07c8537fe8dd4d": "2026-12-14T10:10:47.801052+00:00",
@@ -65,7 +29,6 @@
     "3052e90051a3fea504d662a9f3210405131a6bec37a26c742de7a8411e2a7771": "2026-12-14T10:10:47.801052+00:00",
     "5bba1e1d8487994185de148f9f3465f5bd1621128d85376cde15f7575816523d": "2026-12-14T10:10:47.801052+00:00",
     "3ae2048bda71569a6d4c2ea42995331747da4832651aeb4b0b985c9e17abc778": "2026-12-14T10:10:47.801052+00:00",
-    "b98fa8fe8752093049cc98b68226995efb9004674bbd91cf2708c3bfb63b06dc": "2026-12-13T22:13:17.892617+00:00",
     "a32c84b7879e29006595ee65d5d1ad6282b0a734a2f7cddb68fcf22cc8bd9e61": "2026-12-14T10:10:47.801052+00:00",
     "a40ea399ce60d155e2677dfeabd2e4c5a8f1356bcb97adf26ad441aaf02e3e74": "2026-12-14T10:10:47.801052+00:00",
     "f9ba2f1313bfdcc42eb98413a30fa6306a6abb9c6e117232bbe85e62b6ca39e5": "2026-12-14T10:10:47.801052+00:00",
@@ -4369,557 +4332,44 @@
     "01b2ee464613169bcaba4b2d3cd424abbc441aa8d2978f87465697bba439f795": "2026-12-27T19:04:49.469367+00:00",
     "21e56e8e1466caecd801a1ef83540abfffc1e947715733d5032460014ba82f7e": "2026-12-27T19:04:49.469367+00:00",
     "c1b1c959080906368f02c069d166960d28206f3577c674a2100ed5ca5486dff2": "2026-12-27T19:04:49.469367+00:00",
-    "81cba355c1882db8a0d6a8473bd3dfb722b316d7e3bfa8e7ed2328a79af9c28b": "2026-12-27T19:04:49.469367+00:00"
+    "81cba355c1882db8a0d6a8473bd3dfb722b316d7e3bfa8e7ed2328a79af9c28b": "2026-12-27T19:04:49.469367+00:00",
+    "de01cb8c9234b9d5b2755ea88031a5a3d4324057d896ae28d977018866fbce17": "2026-12-27T19:04:49.469367+00:00",
+    "9857d3bba33b47d32fd3826783e2ab2bfb274eb4b0aa1c4e583c7f10ccccc393": "2026-12-27T19:04:49.469367+00:00",
+    "ab54902cab6be5ee489dffe6f8d1814852b8e40e56ea8b171a2deceb668fb51c": "2026-12-27T19:04:49.469367+00:00",
+    "342556b9013a3256caed77890d44f6fd170f22c77a3bbbcab940158cc4f224e4": "2026-12-27T19:04:49.469367+00:00",
+    "bb9f6341e8a74fc92760ad49d35ef85e01224b092f7e86c6a191de965472c917": "2026-12-26T16:37:11.715989+00:00",
+    "a983af9467144ab281b367c7c503086b1e785fc69bd7c86a66f090091993bfa4": "2026-12-26T16:37:11.715989+00:00",
+    "2cca7bedab24ff09aee58efecf6fec9dc13dde981d41635cecc2a5be5c29fc0c": "2026-12-27T19:04:49.469367+00:00",
+    "13ec204ffb0f2490c75627a01982d6be210d29b3c871daef71c325c407083339": "2026-12-27T19:04:49.469367+00:00",
+    "c80c1173c6b8762d7eab25ccda9f236803d317413391fc084a9da6adefb3973c": "2026-12-27T19:04:49.469367+00:00",
+    "6cdefda069066d6a53992cf236f6704a6583fc571fe494fbb927cd514fb154f2": "2026-12-27T19:04:49.469367+00:00",
+    "ec485b10f33b445dcbf1c8bc81b8441339666fe681c87897a89209480a98eea2": "2026-12-27T19:04:49.469367+00:00",
+    "7fc4a1a518c907c71d0a25c75ae611746cf462f0eb69831736b83b7aa78356a1": "2026-12-27T19:04:49.469367+00:00",
+    "91a2ae4a033ed35ac6098152a51f3ba0477e53166ff1f45a7837647137a567bd": "2026-12-27T19:04:49.469367+00:00",
+    "17bb7e0bcfc66ab5038d5d5b74a626d19993ec30fdb1f2e99b5052dfa2396dd3": "2026-12-27T19:04:49.469367+00:00",
+    "4a16e9b0c91a7c8480dcbdf6970c14f7579a18ef675206567fc7586c530127c5": "2026-12-27T19:04:49.469367+00:00",
+    "58db8d2414f6704843bf74da77b9e2e156dceae3fa27826a8c10a4af41fd37c2": "2026-12-27T19:04:49.469367+00:00",
+    "80ea499e61d424b943935b72c13e09b38610177bc0ed0406176a30b0883b1bb9": "2026-12-27T19:04:49.469367+00:00",
+    "04e1b1428784929b88f9fdd0cab46404595f6e35c2e3eed5e6eed337c406d265": "2026-12-26T23:58:03.986973+00:00",
+    "967a584bddc2907e1d633620df57f9a75d58b605f07b8fb6dd48f218732c0e8e": "2026-12-26T23:58:03.986973+00:00",
+    "52543471a50570e009e1f9c8712caca620a762fbb2f43e7b41d6e2e928f8c4a1": "2026-12-18T19:13:34.579224+00:00",
+    "8c25123bef02bf34729d7716a19b96760e92a44676aa845e7632e58f495ceaee": "2026-12-19T12:42:29.333718+00:00",
+    "eb374ed2b98d50c37ec2553b6fa0e41458c3854486d736e0b037679e4d5ea309": "2026-12-28T00:11:48.116233+00:00",
+    "d443b99053001bff40b48ad22a1230704190b99a19571c4459dd0d88f573af06": "2026-12-28T00:11:48.116233+00:00",
+    "cb1fcf38b70dd06f2017a3668b465b20cb97a80eeda380855893065a66c5d3de": "2026-12-28T00:11:48.116233+00:00",
+    "7cf126c1dec67edce821a467f313479406c099202aa02dabf44981fab2374985": "2026-12-28T00:11:48.116233+00:00",
+    "7b3696c01e8373083b706919fbadb1afe5e7287615743f5bf7f9650b12d492fa": "2026-12-28T00:11:48.116233+00:00",
+    "1da01095b0f30976341c1fd9afa177086b2dcb4a93ab09ff48c9542c9db34316": "2026-12-28T00:11:48.116233+00:00",
+    "981cec1c98f58f1ed62a173f49a5d96b272dc999dcc33fe2b258a492e5ad19e0": "2026-12-28T00:11:48.116233+00:00",
+    "b584d7b60268c18c80297b03180799947ca8ee3a3019574b992057b9a28ada24": "2026-12-28T00:11:48.116233+00:00",
+    "c8980670a7befd74a478e42538d8a663574b6da2ff088638542b30c158ed2607": "2026-12-28T00:11:48.116233+00:00",
+    "d613106b4ccff68e0e67a8564f5cc583bd4c5e23c34d9adb3bbca6fa7c90d421": "2026-12-28T00:11:48.116233+00:00",
+    "d21ebc5792a67cb74ff77aa1c123a67c5b606ac8f3782814ea2bed15479abb69": "2026-12-28T00:11:48.116233+00:00",
+    "9fff385ef73ea4c3eeaa1fbc1e2a339fc12bfe89521bd74bd935331b5ec9bf5f": "2026-12-28T00:11:48.116233+00:00",
+    "a16ad1aeee2bd4800bf5197ae8463ad2d1c6ce13610d01e5ad0915c4a62c2ce6": "2026-12-28T00:11:48.116233+00:00",
+    "f1386029957ee8b1634b4c1e78226b3e3d55b15fb5d4d330eb18edc94e787f01": "2026-12-28T00:11:48.116233+00:00"
   },
   "pending": [
-    {
-      "title": "While Sam Altman argues that ChatGPT can often outperform most human doctors at diagnosis, Bipartisan Bil",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPRk1vOF83TGFwemUtRjN5TUlpc2x3VEhkM25hNkZZdHVlaDFqRjMwZ24xUzEzTzJHYUdQZWkxQ2d1M1laS002eEdrTE1PNVZQS2JieUU1WGZGaVF1eEZSbTU2b3o5Z3V5SUpyV1ZHQmNfcVBhSi1OalRObzVrY1VNQThhdnJWV29SaDlQNWpWMFZuSTFDNVJ0MWN2LTI0dEc2V1JuQlY0SzEwUWpEWUxWU09QeXhfeUlfdmxKMlJXVTFyU2NINkc5Xy1QYkpOTmV5T2JiOFh2VFhHbkdFX0REcl80cnp5bF9tclk1dExrUGVzNlRMYlRPcXBvSXRwZV9JLUpac1pzWnBKZVJhR0tHNF9QTEg5NFB0a2J4elJRa2I4M19UOWR6S0ZnWGRHZXFfaFItY2g2dENpczc3TmdfRWswbUxLMk9uTDA0OWYwTmZKWlE5bklCaVMxZlI0TVJ6LTN2OdIB6gJBVV95cUxPcU41WEZIeVhPUVFEMXB2OUk2Y0o4MjFzeWM1ODhjZnRMZFVsTl9sQzB0U2gyc3pBaTY2T2hLVW5INFVqQUdCOFZMNFU2Ynk5OTFER0hkejBoWWtIU0dFRE9ieUpEb2NOaFk5OTQtVW9HdGtzcU9yZjhibHpycGdkU0ZQZE9SWEtCai1jaVJubVVYT3pBQURqbktPTEQ2MWt2d3E2YWdBQmlqVElLWk1ONWljZFJNeHBCalhSVUpfczFVMi00VHh6VDM3X3hHQlY0blhJYkFtbUZkUkNneVlsUUpQNVBOUS0tVEJpR2dCSFkzbmt5LVZ4MkF6TkF2LXJYcVdHT3E2Nlg3VGsxLTYtVlMxc3dTajRHcE5BOWltYXhCTlU1UHk0VHlLcVdEdlpZOVNkb1JSZHViekR1dzh2alF6LVViaTh0TmdEWG85ZUdCNU9sNnFIWTFSb09fR2xnN1MwQlhPZzgtdw?oc=5",
-      "published_at": "2026-12-27T07:07:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "26b7d4fefc10e7eabf23344b5416b327724afbb09470f60f4d7a0a0b901dbb7e",
-        "d510a8b7c42f313d23cbe03067120aa8806ab5691817c2f89ec83c2f112b4152"
-      ]
-    },
-    {
-      "title": "테슬라, '그록' 음성 제어 FSD로 확대...목적지 말하면 주행 시작",
-      "source": "AI타임스",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218900",
-      "published_at": "2026-12-27T07:07:58+00:00",
-      "topic": "AI타임스",
-      "excerpt": "테슬라가 차량 내 AI 비서 \\'그록(Grok)\\'의 음성 제어 기능을 FSD까지 확대했다. 기존에는 목적지를 음성으로 설정하더라도 FSD는 운전자가 직접 실행해야 했으나, 이제는 목적지를 말하는 것만으로 주행을 시작하고 이동 중 경로나 속도 설정도 변경할 수 있게 됐다.일론 머스크 CEO는 26일(현지시간) X를 통해 \\\"이제 전문 운전기사를 둔 것처럼 테슬라와 대화할 수 있다\\\"라고 밝혔",
-      "source_kind": "specialist",
-      "region": "KR",
-      "duplicate_keys": [
-        "64d9039de0a4ba7380ce5efb09e1051707ee1157a301065108f76ce3c9469b7d",
-        "e255ff62273d769c3bc2457698c2df5bc8d1598cdf5b4cef42d35f7c0b06ca1f"
-      ]
-    },
-    {
-      "title": "ChatGPT Says \"Context Window Full\": What It Means and How to Fix It",
-      "source": "Fello AI",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pcVJsY2JIQzNpdTgyVE5PNXQyc2NPbmJ4akZXYlJ0QlY5YVpoZ0s5SExlYk1zUHI1RXpXeER5RE94NUVsU1REMFgxMjItRUhqTFpVdThMX3NmLWNa?oc=5",
-      "published_at": "2026-12-27T07:08:26+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "d531c028d455c28a0f9126b89db23c0c874d12617d96b9cd62baf42d4fb3b561",
-        "e5ea5d5ea29ee87608c3493c2becb37137808638d9a53e327c034f30526ce44b"
-      ]
-    },
-    {
-      "title": "Claude新宪法：公司作恶也只能拒绝，不许擅自吹哨、抵抗关机",
-      "source": "36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16SklGM19RVXhwc2RJelotY3JVelo1TTVMZ0I4a1BDbEJFU1NrWTZHNmJxQnJ2akdGZVpMMVlwR2lYRzh4akFzZ19LeW12dw?oc=5",
-      "published_at": "2026-12-27T07:19:50+00:00",
-      "topic": "중국 AI 전문매체",
-      "excerpt": "",
-      "source_kind": "specialist_search",
-      "region": "CN",
-      "duplicate_keys": [
-        "439ecc6bf035289a93ca7541e5b985d8263078650d95a7e3fdcbdc721bfeddf9",
-        "6c95e5a05ff98b338244e5bfb98310790df3dcfd5a6ccfa6342aeeb0ac52c257",
-        "a0bc50567598eab3a46c397ab2815ebc12fa9e425e15ba1449ede4ce49ec24ae"
-      ]
-    },
-    {
-      "title": "Elon Musk says Grok 4.8 outperforms Google’s Gemini Neon on several benchmarks",
-      "source": "Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya0cza1Q0SGZ3eXZJajVBM2FIbmduRVhONDZJaE1iTUxaUHJFeFgwVnJQYWtVZUp6VjNnM1ZyQnBJby13T0tKS3dmLUI1bFl1dFA5eXgwdUlZQkg3YXkzSS02YUwteS01SFBj?oc=5",
-      "published_at": "2026-12-27T07:24:12+00:00",
-      "topic": "주요 모델·툴 출시",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "US",
-      "duplicate_keys": [
-        "7b3e8ed91e0695fddf723ef240a9a42a787aa1cc3257f8a3b5cb9fcc6f1503a5",
-        "b1c632e271073061afa35fbcce201faf2592904777e04993591a1dbd14b6fd93"
-      ]
-    },
-    {
-      "title": "Anthropic 엔지니어: 오픈 소스 모델을 만드는 사람들은 슈퍼 지능을 전혀 믿지 않는다",
-      "source": "ChainCatcher",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UYjJJTEV1bmRoeHNpd0s0ZnU0OU1mWk4ycEVtMC1DU3YzWENOY2FqR01COTluN2pRRkFZVk1hRG1fakdqN3FqVFotYWZicWV6RlNjQlVrLUp1UVE?oc=5",
-      "published_at": "2026-12-27T07:34:57+00:00",
-      "topic": "AI 정책·안전",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "c2b5843574c06cb882758249eb5bce4088faa744ebd8a9f26ddc0a9d1388af43",
-        "fc336a66c2410bdcff61493930bad2649a39e507bac63a58c34b65828d8df277"
-      ]
-    },
-    {
-      "title": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\"",
-      "source": "AI타임스",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218898",
-      "published_at": "2026-12-27T07:37:10+00:00",
-      "topic": "AI타임스",
-      "excerpt": "앤트로픽이 최대 1억달러를 지원하기로 한 AI 생성 생물학 가설에 대해 하버드대학교와 스탠퍼드대학교 연구진이 강하게 비판했다. \\'클로드\\'가 기본적인 생물학 지식을 갖추고도 이를 제대로 고려하지 않은 채 그럴듯한 가설을 제시해, 과학자들의 시간과 연구 자원을 낭비하게 만들 수 있다는 지적이다.하버드대 분자·세포생물학 박사과정생 하오쉬안 탕은 21일 X를 통해 \\\"앤트로픽의 클로드 컨젝처즈에",
-      "source_kind": "specialist",
-      "region": "KR",
-      "duplicate_keys": [
-        "00c2e2eae066486a3aabeabcab299e0ef3a53f5f4c3d8444384e5c2030755e4f",
-        "15bce859a275100c4d338614dbe77d9e1d326866c99315530139ff6355981a2c",
-        "5e2a8795404347f46865a28ca820200f90de3495a17189a9cc579bbdb9397c49"
-      ]
-    },
-    {
-      "title": "可灵4.5预览版新增样片模式，先试拍480p再生成1080p正片",
-      "source": "quasa.io",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWm9TMWtvU2ZyYzZMSmk1dWxPQ0QwM1hrVXJPdWVqa1RYaEZBN0tfeEIzQ3hkbHZqNTNVUmN0eE1ObU1QMHEtdDZmSVcwSnN2UzI5ak1lN1laLXR0SnpyTVByRzdYSFlXZEZ3STViYlo5WW5RRklVR3cxSXRBaTREUldON0lRclVRZmpYU2JpUHJPZWczeXc?oc=5",
-      "published_at": "2026-12-27T08:30:00+00:00",
-      "topic": "중국 모델·영상·코딩",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "CN",
-      "duplicate_keys": [
-        "09fe9a9655f446555744f5b74c1f4c74fe11aa532ce67468f5b25a250e12ee7c",
-        "d59a8c8c02ab851ee5c1685c8fbcba96e2121f209b1b316597c357107cd1acd4"
-      ]
-    },
-    {
-      "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개",
-      "source": "AI타임스",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218894",
-      "published_at": "2026-12-27T08:34:17+00:00",
-      "topic": "AI타임스",
-      "excerpt": "엔비디아가 AI 에이전트를 515회 가동해 오픈AI의 \\'GPT-에이다(GPT-Ada)\\'가 선보인 3D 영상을 재현하고, 관련 제작 도구를 오픈소스로 공개했다. 영상 자체를 생성하는 것이 아니라 3D 모델링과 물리 시뮬레이션, 카메라 연출 등 전문 영상 제작 공정을 범용 AI에 맡기는 방식이다.엔비디아의 위캉 첸 연구원은 24일(현지시간) X를 통해 코드 기반 영상 제작 프레임워크 \\'나노",
-      "source_kind": "specialist",
-      "region": "KR",
-      "duplicate_keys": [
-        "5ad84c7677f2aa3dc23da4ff4cf17b41047714194adac81e04bf500cce543d62",
-        "dc6e4ca44560eaceee713858fe6da393d2ed08ec721bfd8b3ae119d2050c740f"
-      ]
-    },
-    {
-      "title": "[WOWTALE Global Weekly #10] OpenAI's Voyager, an $11B Defense Drone Valuation and Robots That Learn by Washing Dishes",
-      "source": "Wowtale",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FdjRQSjBUeUlPR3BZVW9JZGdhenZiUi15UHFHUy1VNUhUN3Y5YnNYY1RSV2ZnaTVmVDV1VHhVbzJfYkpMMmZReXZFRzBBdFpwYnR3?oc=5",
-      "published_at": "2026-12-27T08:50:32+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "7da8ec33f7e369495657478591e3aced2b85540da6d50d258327876935241387",
-        "cdad39cc50b694e0b8ee9a33a3432663718fd036a5b36fcb6c0c9dea9bb55027"
-      ]
-    },
-    {
-      "title": "A year after sending legal notice to Perplexity over Comet, blocking OpenAI's Dots, and showing door to M",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQX0M2OERpU2tGUDhGMzMyMWUxNm5SM0VBaHZ5bEJtWC15M2c0QXo5ek9jRGhENERvQXI3LV9nNmFGUThSc3R5dnR6UXNsaVUtc2tiSTNtek9jSUFqYldwLXY1TTFzX2RfT1VFQU5TMGgwd3Q5bElLMHE2ZzVIRGxpVksyMVEwSFhZc01RYjAtVHlZX1c4M1JKNVVVLUdTMUR2cjhuRE9VR0hGTGtCY2tDcmRXVzlPSWJaR1JqdUdXS1NOMmEzOERNcUNRT2t1ZHZlc2VpOVBlVnVpTDFLbU1weDI3eXlra25hMm5RVHV2T0FqLUpKWkd4NTJmaExIT0pkaXR6c0s4TUZRekV6ZllsdHpsa2N0VVV2M2dpZjc5LVV6QWpyMG81aGwweGlRb0h4T1BPcGdGYTI2enhBQU5MY29WNFUtWXp2MzVMN2Y5dnF4VFB0by1LZlgxbnQ1N0VLbGZJZEpUazBVdmNPQ2NmQXdJMUc1SWFrMTJpaWRydVd2QnR4YzNlLUQzeURic1NLdXVCQS1EWjFCY1dMbllUdDNQTVY1S0RQVzEzTHpJeDgzaF9SVFBQN0dwVEoxZ0hxYWfSAccDQVVfeXFMTUpGU18xNi1HbHNoNmlpeFRjYzJFNGdvMjh0TTFhVGJrR0lXZ2FheU1BUzFRbzhTcGR4ZmZrSVdOZTJQUS1XSTNKSXZPX1EyaEk5MlBBREg2TkRRYlQ1a0hzZXpMU1c3WURLX3dIR3ByN2c3RFRIZ1Uwc250NHR0dkFiQXZmTmhjdlo0OC1KRm0wNkRFRmZ3VWJSMG10R0xvLVFxS2VScGlPSFFrWjROT3JRakRZcUZqQl9XUFNPOWRoNGpiT0ZGMmZfeHBxeHRxcS1yMUhLWjlTTWQ0Q0l6bUNIYmFsaG9FRXNsdmhYanBGOFZHTVVTb0I0Q3BFQzZfbFVXaUhHbGdIUWYzM3d6NFZfZ2VuQlpCNFVkMEw0V1lZS04tVkFmRGFBdU5aTUFyWDRIbHRCV0xNMGlVbGtLdDBSd0Y1UDBSXzJjVDVVRFc5dXh5YzZhV0dkWmY0V2NUSTl3ZWc2MmxFUkt3eHAzcjBweERPQlJCWDROem9GWlZjQUZJSGNkSzlDWUlSVUtaODE1el94Z2pkclR4Z3dBa2lFbjhzRXRoVy1qZEdEdUxwU2stOTVTMFhONVVzYUxYWTMydDY4Uk0?oc=5",
-      "published_at": "2026-12-27T08:56:00+00:00",
-      "topic": "Global AI",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "9169c224a7d87b9174ab6a21cabdd1b442ee56d0ba8197e1ca4d5d24e75267c3",
-        "d79e34adeaa3b5036181bb8439d233199f41c06bebb01c48d06977e58568a4a2"
-      ]
-    },
-    {
-      "title": "New OpenAI report confirms its experimental AI just wanted friends (and a family)",
-      "source": "Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYjI5WlBsaXU1QXRGSjdxUXU3VEJ5X1hCUEFTelJ6Rk90Z1dWNUgtRGVCZTZXSm1KdWJVemc2VmZGZkxzSjZBM2RWR3lNa1IxNmItTzdVRGR3NU5rRGRQdHYyVUJsQ0lSLWxONWZhVnNoRFBINVhLaF9EQ0gyNlk4T3JtRC1GNEUxR1FBVVN4MVp0QmVXNlYwQU4xMHQ?oc=5",
-      "published_at": "2026-12-27T08:56:56+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "61c7db35ba3756bf01778c26cbe64b1fdada5004819ee1f001cb477b9eef77f9",
-        "8db4975aa555c1edc129bb78f1abb8c144ecb517fab4419edbee73eed27d9709"
-      ]
-    },
-    {
-      "title": "Ant Group AI team joins global backlash to block Anthropic from using its models",
-      "source": "South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
-      "published_at": "2026-12-27T08:59:17+00:00",
-      "topic": "AI policy & research",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "12f864856c5f820f716d32ad43bf677cc4b18a21601d57f007a9762696797562",
-        "2de5c04f04ca2b688daae0cad65ecacc63bc63d878557837199b903f0572dc9b"
-      ]
-    },
-    {
-      "title": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
-      "source": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOENSUHdqODlUTnBmekluajV0VEw0V3pxMy1SclNpdWZocEh5UG9weFYxMUNiZGdLVERhQ2NoUmNkN3JyaG0yWEQyV1VUZzBnTHNzVk5UbEZVZ1hMOF9oSlM4UFAwS3hRck9oUVhCVzE5dmJCX3dQSVkxYmFQMUpTcjJ1SjQyVFZxZTJVdTJ5ZVItdw?oc=5",
-      "published_at": "2026-12-27T09:00:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "4cc98ae6077b6a4b4b5cf1baa79f497ced84c4ecbce3837c5ea7f9b00afe024d",
-        "8d28c9baeffe94b6276c2a6f8a56c0f08d7d7104aa87740073fbc4d21f8e9c18"
-      ]
-    },
-    {
-      "title": "Anthropic co-founder Jack Clark advises people to ‘get some sleep’ as he predicts in 2027, AI will feel l",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOR20xRHRwYkZFSGMxcGZFcUtQTG1Yb29XcWdrS1ZfY1Jxbi1fVHVjc0lhejJxeHNZeXpENGx0ZFNXM2ItbGo1aFlyV3Nya3p0bXdyTnRmSjJ0d2Zxbmt3QUFYaUoxa1JqTWxZWUJvVjNLZEJacy13SGoyWFExR3lxX29zOXlSOEg4WUVrZ25YYm1RYU1QTUNlcEZsdkNBWndPTmJBRzNHSE0zSTQ2RDVSUWgwakkybWFZZTZiaHdRMnlFSlJYMHIyYUE3SnBCcW5DaUdPbnAzZDNyeVotTTV0d25McnVqUmthTTM2SjVacFZaSXRiekwtUnVBYzJhaWtvZ1IxT1N6REd0VlBDbFViWm5KbGhUTWJEY2pjUzVFMXEwel91LWFhM2V0eEpqRHhRQ05hRFJMS2tHdHhMQ0lZMHg5SndmRTZpV3R2dllNdkJDNzRPMjZsUGZqYmR4X2M5eHZ3VGF2TUtPREp2TUg3RTJiRXFseDJ3b0lkONIBggNBVV95cUxPN1FXTEl0RTY3ekFkdTJ3czd3UjE5S041MWVncndtX3JiYWlBSE1TbVVLQW5sNjRpaVcyaldIWGlJNm0xbmctQ0IxOFFPTWkxM1pmSlRPdHV3dUFUdHEyUU1PZjRiYjExZWRXWkV2S1Zfb3AtMzgxRkR6aUF3REREbjRyeDR4VzRFODFHbnNEVEM3LVZYZHMzeFFYTVZ1bTdVeUl3VVBQRzdWcGF0enkza2FHTWlXXzkzVDVIZlB4cXQ3bnBzSU96SVA1RnZzamdyRGlGNmtJbVhrTml3S1pjcVpGRkhyRjFvNEVkTEFzM25mQVN3b05EamNCbDdITUY5cURqLU8xbk9xb0hHNWRFM1I1NmpqYk9qM0RxWnYxQVd6S1JvUHFFejBRY0NGX0JweXV1WTllalN0a1FhMlV3QWw1R3ZZOW5KaEk4bHVHTUpPQWEyOHluVFUxWVZPRkJ5NVNVVk9NaHpPQ0h6UDBGVUJWRjJvYXBnOG5pc1QyRWc1UQ?oc=5",
-      "published_at": "2026-12-27T09:03:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "03e142069f8f6273fdc93bb3ae115de4c5b1ece029c7f5f3daad63feb529cdbc",
-        "8d7ac7fb9506853ea8c770ed316edf9edb805953d4726d75a10b3416f6558172"
-      ]
-    },
-    {
-      "title": "Google’s New Gentle Monster and Warby Parker AI Glasses Are Finally on Sale With Hands-Free Gemini",
-      "source": "nokiapoweruser.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnViUTNCUXVqaGhlamN1aGNlVmJHcXVsOWpZaWh1eGRGT1pCcV9wZEhfNU5fVVBRa0hXekVfT2Y2dG4tYWh2dU5LXzcyYXNwdnJ4cXZnN0d4R2toVGVDRzY0aUJha0x0UnpLdmxPQU9rR3ZUeG5PWHRqU2ctUWxBWDBIMFhNNXRjTmpqZnRmaVhwVXd0a3ZXUQ?oc=5",
-      "published_at": "2026-12-27T09:07:22+00:00",
-      "topic": "주요 모델·툴 출시",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "US",
-      "duplicate_keys": [
-        "38c067eb9f611b274cd8e324259c878a6eac751b23abfa0ed9cea1639cd0e289",
-        "bbf197040ebfbf93b249a4b131a1d1cc54d497a5a64961d15d1af0663edbcd33"
-      ]
-    },
-    {
-      "title": "Explainer: OpenAI's agents went off-script. Anthropic’s tried to game the system. What happened?",
-      "source": "Fortune India",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3d6Zzgwakxnb1pkdDBORkkxSEJKTnpiMkU3V1ZkTkNMeXFwTW9Sd1JydnAwdGdJbDlIdlpEOUgtaG1NRHJ2Z01lZVFhY0pfeVhmbnJwT2lBeUhBTm5IU285Z19RS2tkTmdjeF9ZbDZCaG5LU3ZyaVBBZ0RjSGlxaXhHYm1iS1FKaHBvLU9nVERPR1Z2TUZiNUwzSk45RzRSN014U3IzWnlRWU1YekJJM0pNSlhnMEJtMEIyT0R0WkxmcHMzYXBYOE94TXZBLWtoaE9Z0gHgAUFVX3lxTE1hc3E0b1k0Sk9RdlRYRHA1eEFyQmJqM19QYkpDbUFIcFlEbmJobjViR2VrUVE5WkkwOVRPT0YwZ2lrdWpmZGdkTnA1UnpfbDRjd2Nta2V6a0s2RGJtT0hCbzBkS3RncWZDZlp2Y3R0cGtsalZOR212UXZjZENLM1BsRkxkNm9Sa3BTb1FGSEVZQ0ZRTTRYczUtVVNIeldrZEI1WjFHVFh5UnpCN1F1cFl0WUp0b19sU0NLQl9WTmExcmt5WVo4RFhoRG13UDZsdlJiR3RMeDdqX1p2NGdQQlhH?oc=5",
-      "published_at": "2026-12-27T09:15:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "937bee48d058a7f8608ae5528f10cc8d0a6b0d4c7f6decc3a635ce1341b456ca",
-        "996a4ac23d72f82583af4717d2e9426bf85c47b3298da482dabab69f275e22bc"
-      ]
-    },
-    {
-      "title": "Zoom: Deep Value, With Or Without Unlocking That Anthropic Treasure Trove (ZM)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0JXN3RoLUs4RUlrLXBkbTh1Z0lFd09OazVObXNDaFhfRkpuSlpLaWhfejBRYU9BU3d4MVlQLUVOcG9WUjRBMi1OUWxfMXlQYlVLaGxPWUVVdTVMS1k4ZVp1M2NQOF91TzZoeDZTdXc5TWtpWEhxd0JzTG54YjlJbjJYNnR4MlgxUzBQUEFCeXFHektLZFFDR0x4SGRyMHBSd2Jnb3BIR3VQRkxHUEtmU2h3?oc=5",
-      "published_at": "2026-12-27T09:28:40+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "2383907006a8e82196cd2af476d353e53177b296fc0e7b42e8e25ff0c96f4468",
-        "34721af573f2ec9fa49e41fdb5293fd3b036b365679561b8781e466d750c66b4"
-      ]
-    },
-    {
-      "title": "Anthropic: The $900 Billion Bet on the Economics of Intelligence",
-      "source": "The Dark Side Of The Boom",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0dzWVdrOG1sU1dLRVFWTFFlRS13RlF3TnFPdU5FN3ZsY25LX3k4TjQzZlZWWUR0RUg4Z1ZweDNMUVpSTnBHSm9KVnpvbG5QREMxOHlLUE5UUlFYbFk0OWctVmppZVlnSnhHcmtvajFMNk85d1NPalFhNDV1c243RXVn?oc=5",
-      "published_at": "2026-12-27T09:30:42+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "3638ceaf1c69a45b8463017714fb3dc843fabc5d9fc8d9ce57ce9d56f15fe4d7",
-        "7d30590d4da082205918217ed2095229a96bd49969c86110836af04fd9a2384d"
-      ]
-    },
-    {
-      "title": "Anthropic's AI filed 85,077 bug reports. Someone still has to fix them",
-      "source": "PPC Land",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlg0TWpGeEFsa2c4eUd4WHNZZDJIVjQ3VU83dkxvb1VjZWF3bkZhLVVRWk43cEluZUsyakV0RVktR2NkSDlFcGJ3UkhLOVVqSTdtSmtENzJjYmQ4SFVUS2NrdFZNR2pHREtQVkpFZzRCZTc4Z0xvenBQZEFmS1ZXVzRVYjdQUzF6dGdzRVlOVQ?oc=5",
-      "published_at": "2026-12-27T09:36:31+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "27656c6644c5e44a48165efa9b5a279b76b0d116a1af172ada2be2c002b98a12",
-        "3efd33ca9f7fc5151ca4407c35e552622637e7a0efab5044a2b22900fc97f5c2"
-      ]
-    },
-    {
-      "title": "OpenAI names three ChatGPT search ranking factors. Authority isn't listed",
-      "source": "PPC Land",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbUVxdGc1Mk8xQjRxMEQzR0ZYaHB3V0hMVzR2dUdqSS0xMm9Ub2dnUGNwazNXWlVoYklGS2wxWklwY0VkQlk1NVdjdm84bDhjZFBpM1dydGliN2ZXVjFIQnZNaE9Hcl93MVdXUEpKOHV6d0NiN0hsZ2xNMEZjTVZvcm5ZMVJIakszMXg4U29JWjEwMjA?oc=5",
-      "published_at": "2026-12-27T09:46:56+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "2ded14786c7914aced74477ae06cef1cc05c1ea987d63b5f707321eae8826e39",
-        "f32d8d30ceab4ecbd1fe84cb189b5bad553df6325923879cde763ae09393276e"
-      ]
-    },
-    {
-      "title": "OpenAI Device Delayed to 2027: What Is Confirmed",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXRHSU1FQnRRMnNZVnhNV2VmRWFnRGItMkRkWF80OHdKTkprelVCS2s4REdGSnVxdWlpcGVfa05rU3RCT2JOREdmRFVXN192ZEZOdUhUWFhqZklXa1ZKXzBsOEtWblJac1Q1OFBjTFdtT1I1TWpvZWJkNDhHOEpRZjVBTlpkRGVoWE9VaHZ0UmVoRmNaeHc?oc=5",
-      "published_at": "2026-12-27T09:52:54+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "21b7e4e4941d4436ec18dcd3c6d3eeaf964d9d89d7549faca91e29b09a194ac6",
-        "fa1642f6f8875afd89ed1b4ebe9dfd68201f558ea31573c9ce8597ea29f67294"
-      ]
-    },
-    {
-      "title": "클로드 듀엣 vs 챗GPT 닷츠, 한국에서 고른다면",
-      "source": "브런치",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVUmhTdlI0MTM1b1hVTVdpZ2xQaDg3dVhvZ1AyRzNWZkxxWnhtNE1jMmhtdHFWZjJYQXR3NXdvQlhybU9BbnRmOVNn?oc=5",
-      "published_at": "2026-12-27T09:54:31+00:00",
-      "topic": "AI 기업·서비스",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "89b803b32b718eef17ba2bdf7675becf5fed80ae9985b923c4ed4528f1e1bcf6",
-        "e38bd359da554aa8960d491c6093f97eb32676824e4307b94e5ba84fc23eaa11"
-      ]
-    },
-    {
-      "title": "Kimi Antonelli expected to face huge €1.11 million bill to defend his F1 title",
-      "source": "GPblog",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONWdoU3YxdGFOMXVpOVJXWENIWXBBNEJlNlI5NGk2M3JSS3ZWWTM4N1phU2RWbS1UUVU2OFppanlFQUFPSDJmeFhRejQ3bVVTSWZpX2VscGVVeFhHTVpEeHJMS3g2WU5hTDVNSy1jeXBSLWZ6S2pCTTVwbEQweVBQMWtVd0F3MDdvMTE1bmJHbzREMjdhc2paR2FvaWIwaVZLQk1Vd01vSjZmTms2WHc0WjB5Z00?oc=5",
-      "published_at": "2026-12-27T10:02:10+00:00",
-      "topic": "중국 AI 해외보도",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "CN",
-      "duplicate_keys": [
-        "c8a20a41e929ec1ecda471b0baec79a1d0e2bc51a44ca694aeef816e0f498a04",
-        "f2517f203207fb39532a8b1b2d4386fca6852f82bafe30387d0e110a4b7ecf49"
-      ]
-    },
-    {
-      "title": "'Could we have more time together?': OpenAI resumes use of experimental AI model after agent says 'will ne",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOV0lGdkJTTmlBajJiVHBJNkJwUFZXTUxMeHM5TmpsQ2VpdXUwSzR6V21uSnR2VVVYNHo2V2djZFE4VkdRTDBQanhkLVZCdnFWWEs0eHFLQWZub2VaZFlYSDFtc25tRFQ0Y1BzRmRnaTQ0VnltU3I1UEJLb1NCWTdoRmx1Nk1raXFNVzVlUVdzQ0JwaVhxdHBfVGdoWU5QT29YdWhaMU1KbkRabUpDY0dkLVRjV2FVLVk5Rk9KUnAwTnljT0tITThzYlhFb2UxQXQxUWVvLXhRRGhPRmZxUGo5aXAxcjlSNkx6R2N1czB5Y1FSd01nTUxWd2FYNjZqcWNRVWF5RjVVNjdqQkVuYndUYUF1Nld2MjV50gGeAkFVX3lxTFBMUG9JZzBWN0tCR0x5eHNnLXJEZ2FLdnY1ZWE4U2VlUTVqREJSQnE4bXJKa1kzeUZYMi1QREw4T0ZPelp1RjR5dlBLRm5EaVFtSGVCM05HWU5hTWdMR0U1WFZIYUZpcXc3czlnRFh2R19SbmtkUVAyQXZOY042YUprTEFGeVgtWlJ2X2k5b3JTelJnbGliN1ZYQy1xb1l2OUdzUUxGaldrR0l2a1d0NDFOTzNUcTJzUU5jVlJoOU5tTUlpNXFmUkI2UlhVMEdjd3Vjb1FIaWg0b3prR1dyT21DSTlnb25vVlg0VDRFa250UjNEWGt3YUpOQVl0Sk9lOXBpOXFEX2tOdjE3d0FpMHFYWVlZUUpiaG1mYlRfdGc?oc=5",
-      "published_at": "2026-12-27T10:16:22+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "4d516fc0926c69362e0d2d478a6cf9afa5698b5950cd2a8620f31973af3cf396",
-        "84a7c0653c13838e70bc8f8cae29d87fa6b8c98ca3d5bab5adc2ca8d32f10cbb"
-      ]
-    },
-    {
-      "title": "Elon Musk Says He Founded OpenAI As A 'Side Hustle' — What’s The Larry Page Connection?",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmxDRE9IakRDZW5Da2VxQi1GalFUQjVjQ08zY1pYVWZIVmlWei0teTQ5c1EwME5YNDFqTnkwUmxTWFVTTGQxb01ZdmE0d1FqUm14OG5BbV80NnBEUW5ZUU96ZjVSS2dqV1g1UTFSd0lHOFYzNU5GWUdZNjB2ejIzUkw0bEpfWHo5U3NjTER0aEFUZDBZQXlrTkNlZDY0TFRNbnpDRWR5Q0NxcTlXaGJLUzhhQklQZGN6OXI4NDFiYU11bnBSQkJoM3AtUWxtWjdwRUtXZmVBRlhuRjQ?oc=5",
-      "published_at": "2026-12-27T10:16:45+00:00",
-      "topic": "AI policy & research",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "6c2daefe30e9bcf2a239b0df13899fdbcf81b9a1e85eef09bcc46318bc42ed71",
-        "bc4958cd2f040faeaf7e5fea7ffe0ff5e91160f464727671a0d41cefbe00c4e2"
-      ]
-    },
-    {
-      "title": "OpenAI Defines Three Factors Behind ChatGPT Search Rankings",
-      "source": "https://www.thekeyword.co/",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VVkgwQ09MUkpTUUlIRnVsSEUyU3IzdjFLT2Rhdl9FOUFyWmdRRWlPWGtsaHEzOFFNaDNQVHFuNzdfcXBXMWZYeE8xWVBzR2tIVlB2cTAxUVVzLWZfZVBWc1M3YldpVFprT0sxNVhR?oc=5",
-      "published_at": "2026-12-27T10:33:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "8ce6bd5e029a255a88b6547c118bb320bf0b79ac02b03b0ebefe1e2d71bcec9e",
-        "c7796d17594400f9d7b1fe0ecae5e75acab67b94970c2155af3862ca119b9ef0"
-      ]
-    },
-    {
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "source": "The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3R5bHA0YzVxRnZBcGxuUVFoaHU0bVdTV3gwU1dlc2tZLTY2VGpqc21KVWxWMG9ZX1FoNFdnWjBEZUliNFFMRk95V3BSRDJJMEJQcnEwWDRxZEE5VU9FMldGRkppY3dnRnRFdkVneWFzU1J2VTB1czJBbzBIRFBLRUhkaGNlSE91Z0pnZHd2NlEzSU9DYUVnZnR0bDlVZWkyU0N6WnpGV2lKZzdpZGc?oc=5",
-      "published_at": "2026-12-27T10:45:24+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "20cc16338f4f76d2fdb7dc66f3e026156d088767bdc822dd6209652ffd12a7d9",
-        "5a14d529a112dc2ec6c54d6f40f28e612d80f32f6daea1c1569d15c6f928b665"
-      ]
-    },
-    {
-      "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
-      "source": "AI타임스",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218905",
-      "published_at": "2026-12-27T10:47:27+00:00",
-      "topic": "AI타임스",
-      "excerpt": "AI가 자신의 실행 환경인 \\'하네스(Harness)\\'를 스스로 수정하고, 개선된 환경에서 다시 자기개선을 진행해 성능을 높일 수 있다는 연구 결과가 나왔다. 실험에 참여한 주요 AI 모델 7종 모두 성능이 향상됐으며, 앤트로픽의 \\'클로드 오퍼스 5\\'가 가장 큰 개선 효과를 보였다.캐나다 워털루대학교와 브리티시컬럼비아대학교, 미국 카네기멜론대학교 등 공동 연구진은 24일(현지시간) 온라",
-      "source_kind": "specialist",
-      "region": "KR",
-      "duplicate_keys": [
-        "88c7fc9317093246e4b0afd165e645d864b61acb29ad7cb8f8701a2b66a0408a",
-        "c5f7d496cda07c01c41893be134082c47966055aff81739b2e5a59f47989bee3"
-      ]
-    },
-    {
-      "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGRwTy1xNHZUWXFTUGFxZTR1aTlXY284b0R4TnpUdWdWbG5wdkdubm5JTU5ONzgxZ3FER1A2aHFWQVdDWHdLWFc4cWlRQ0dIMUtrWWIyZkw4enlkaGhYd3o3ajZMeU5WVHpFOUpWM3ZDbzdWS1ZGTktWTTJzUVNBSHc0MEh5Sm9QY3UtZWhMT0EzVUhRV0c3TUx2c2tPNklMQ2lkQ2ZrSHQ3TE0?oc=5",
-      "published_at": "2026-12-27T11:01:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "7c723a85af213a59b32c06ba45f1a1e538ba61054b4fdc5f290e24960906af77",
-        "d06c234352c13f227b1d885ab8e79afd5686d4a0ec68c0f9b3e6a9d374b7e29b"
-      ]
-    },
-    {
-      "title": "OpenAI’s math repo gets a belated holiday update, @danintheory says",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lN0NwVnNWZ0dIRWF1dVRmcGZoQ3VZMFc5V05Rcm15REtUTDc2MlNXR2RVWFRUT2duUGtmRkNKQlNfQQ?oc=5",
-      "published_at": "2026-12-27T11:02:22+00:00",
-      "topic": "주요 모델·툴 출시",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "US",
-      "duplicate_keys": [
-        "3bc6bb349a1dc4eed802c77674ca50bff6ec4b7ab178a18ebadab270291001e0",
-        "e61e30728ebf24b46049abbeaccf04e8d3e70b319a134802d074103c5ecfb502"
-      ]
-    },
-    {
-      "title": "OpenAI says its AI proved the stronger Birch and Swinnerton-Dyer conjecture, verification pending",
-      "source": "Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MeVZTZ2NXT1cwUzhDM2NXQy1qdk9Sa3daZEJoM1h6ekhVS09fWXY1OS1fdzJudENFRkNuQ2FYNTRiWmFxVElHam95ajhya2tKcWxXQTNKeTlCaE9XMHluY3R3MDZNSTE0Ykw0WFVvcURQSHBKMzVUUlpPSDA4Ync?oc=5",
-      "published_at": "2026-12-27T11:04:26+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "5d4194119f6b5c7a9c93ec777b9f9decc51f7f1fffddd910abf138526dde5892",
-        "f29070f61889f6f1707444d15c2118d7fd93d08fa4a64a69825050b78e55ef3c"
-      ]
-    },
-    {
-      "title": "Nvidia’s Risky Bet To Challenge OpenAI And Anthropic",
-      "source": "Cointribune",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWtlZ3N3NzcxaFk5b3p2RXNKS1ptXzBGOW8tU2otQ19ldWtNYmFWazlaYkdrX0ZVWThoRWVUYXBMQ21zYVE2T2RSWEx0a1FOdXB4ME9Ia0NHdnZXcUd3U2FQb0JkdWZFRUxEWHo1OExXS1lTeVhtdTYtQkcxWW1nN2pDZ1ZQWnBfWEVn?oc=5",
-      "published_at": "2026-12-27T11:05:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "5890325ce73ee779d1c9eff85281f028f9563dde83ae1d7d8af082d34c0e55e5",
-        "ba4a92cc7c459aafd6a5d5fc37340e20ee4ac6a00796e2465c68dc33a842b582"
-      ]
-    },
-    {
-      "title": "OpenAI Gives ChatGPT the Ability to Build Interactive Answers",
-      "source": "Small Business Trends",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT1lpMnZzdHdHWklSYWxOUThhaHFjR2RsVTFFMzY2RkZjZ0tOYWxzNElyQjBYbWx2c1EtX29PZ2QwdHFFejlocnVEUFpwQnV3QnhzTnM5NnVkOEgzWGJXSGdGcF9RYmxkN3dIUGp0QVFTMjUtTnIzRWhQRGV0elVQc2s3TUN0S3BGRzNPb2pyU0NoSFk?oc=5",
-      "published_at": "2026-12-27T11:16:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "1f92e88c84b7afe09862716363ab09a20ec07bf7e6e913745694d6656165f534",
-        "6cc5a924ca4384fc089e4f566a088d80c6e187ce355e12e4c950f73ae75af218"
-      ]
-    },
-    {
-      "title": "Claude researcher reveals 'shadow company' of AI agents runs Anthropic | 'Our agents invent their own bureaucracy' | Inshorts",
-      "source": "Inshorts",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXBuQk00Zm81VEozclN6SGJPRDVBaG04bEpQWkRCMVVzRU14RmFOX1NnLWtYeXJma0xiMWZSeHBDOXFuaUYtZ28ydlpRUU5mVDc0TWZWTW1uSDdOR241dnpqR0tUVmNhRElJclZmNnN4NzU3ZURDLUNSX1ZMUlFDeHIwVl9WYUpXR25TQlJTcVpTbU1sa2o2MUJhSzlSeWZya01ZX1RJRllmekh6dnFUTTd5SdIBuAFBVV95cUxNT0hzbDRhaC1ybVJpejhuaE1vbFpBazFMN0NJNnZ6QmozYlVuSGJNcUdFLWhuR0ZZUXB4MS1IRDFuak5QQnBUZHUwU3pFUE11XzdSckZmaGplUVEwRUNEbVEzd3dDWlJjWGN5NWdsakhTbl9QRmJrRnB5eXFhZHFuLTFtNEY3RTg4UG1Yc19GUnRCOWZlRktDSkRId0JnMWNQVWg4cS1QY05TX2JVOGhiM3VyRTJJQk1u?oc=5",
-      "published_at": "2026-12-27T11:26:56+00:00",
-      "topic": "Global AI",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "409cf3f3839b68ed8ebb37d64d2ff0a0776ab1fe43d5d31cbabd87785c51793b",
-        "e419fb931f913dc64b833987c852ae88e5637b55e45b5a99141d9ce16b6be8b1"
-      ]
-    },
-    {
-      "title": "클로드 오푸스 5.6 신경망은 다음을 재현할 수 있습니다. The Last of Us Part II 블렌더에서 한 번에 하나의 비디오씩",
-      "source": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEJfbDRXZXNoMXNadjVoZFU2TWw2aE1HcGJIMXF4ZXp4OWpYUVdDTFhuZ2lYT3ZodXZvU1YwUFR3VEVpNlBPNGJyUVJMbVdCOTFpaExncmNQNHZKWGhVX0dvQ2pPVmg5OWF2RVRLZEZVNDM5REFKRkxfZVBJWHlDUEdmT3RFRWlGUi1fcV9hZkxSMDlaSG5yQ29jVmIycGZoNjRoX0FiNHFMN2liODloWWVvUVFZRElfNDFQSGtPbXhPSEtY?oc=5",
-      "published_at": "2026-12-27T11:34:29+00:00",
-      "topic": "AI 기업·서비스",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "2a138bc20456208f4ddcaa61f9e56d7f2f7a573df2c058310fa51d4aa942755b",
-        "93d4baf6ca45106616c0dc940d7f9a32a2d0d454c2d77edbe41f827ea86ac2a0"
-      ]
-    },
-    {
-      "title": "Google Gemini Can Now Access Your Old Messages: What It Can Read and What Stays Private",
-      "source": "Dynamite News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWNJWnJ0TW9ib2V4STRBUTM3UVdmcDNtUWlQdE1Tak5aRU9PdlMwVXdvekRUbDc2M1RVWGdDX1V5ME9DQTZtai1QVjFxU1hKTFVjdnFDNDBhNm9XdDY0MFNTZ0tiRUxGeURNQnpKT3E4MDFYVDM0c2Z3QUtrOE10Y2I4YmRsR0NxMEZ5QzBRNlVJVmpjRjFGdWhOMmRzZ2lEZkZObU9xZWtqX1FDN0FLOEtVZGxaT2FXWkNRanZWZFBwb2hE0gHKAUFVX3lxTFBaS2tJTmxIbVpSSHhwdEZJZHEtaENVR0JwMS1QVlZjLTl1NkUzaHFZSVhkUkhmNy1NTV9vQ2RVU3JDcE80QTkyVFlwR3BqN0UtclpZWXF1NVpLaWJKdXozSFJBRVl5ZDZsN2dYMnFsX1JHTXI3aFVjaXEzdnpRLWpNbmdDNVZHSmt6YWNRWUkzSW9ZYlRacW5lMWhVVld1ZTlycHk5OG9ma1NiaTJWR1Q2dFFJa3RjdVQxZFk4Y3JEZUhxdFZBZ2hfVFE?oc=5",
-      "published_at": "2026-12-27T11:37:53+00:00",
-      "topic": "주요 모델·툴 출시",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "US",
-      "duplicate_keys": [
-        "3e17707b71601926491d493417ea24f0efedaef19619b6a2e7d9dba60c8c5c98",
-        "7153e0f5cba3119d4778b19b3bd2ddc8191ab234fc37c2c59d52b46025dc28f8"
-      ]
-    },
-    {
-      "title": "The Sequence Radar - Issue 1001: Last Week in AI — OpenAI and Anthropic Missed the Christmas Memo",
-      "source": "TheSequence | Jesus Rodriguez",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMUwxdm9fcGI3WUVobVBPQVJsdjVRWjJVWkJfLWFsdXZOcDktQkpnZkp4eV9GbG1kRkRMaW40ekFCSExWQWZ5bEtzU1E1aWxUZ1FwNDNhMXdLZWVwQXhKdmlBcmdycHN1eGRDYy1iSTZKX2JOMldoZg?oc=5",
-      "published_at": "2026-12-27T12:00:40+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "67c5ad730de44d73222305b04ad8d4d16d11482979256672d5fbb553841e652d",
-        "ea0cc43cbae1930b174e62457a96042546b9f7900bfe016d8658f580635697c4"
-      ]
-    },
-    {
-      "title": "[북한 암호화폐 해킹, AI·사회공학 결합…FBI \"피해 4억 달러 이상\"] 해커들은 구글의 제미나이(Gemini), 앤스로픽의 클로드(Claude), 오픈AI의 챗GPT, xAI의 그록(Grok) 등 미국 기업이 개발한 다양한 AI 도구를 사용",
-      "source": "AI넷",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5JNEg1czNkX1dBeHhJUmdMS2V2S21fcHh2SGRqaHVOb2FFbV9aa0NFS05Dd1JYak82bjRxY0Z3aGg?oc=5",
-      "published_at": "2026-12-27T12:01:36+00:00",
-      "topic": "AI 기업·서비스",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "4c0609f244c494d89622a28368a3196d96c19d23b7df94a927367c8a921ffd3b",
-        "d653e167d98c5ce7a9ed814d6fcc4c4699a067d4793fa1ea8007eefd11c480fc"
-      ]
-    },
     {
       "title": "ChatGPT can now give your homemade games and videos proper sound effects",
       "source": "Yahoo Tech",
@@ -4977,20 +4427,6 @@
       ]
     },
     {
-      "title": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
-      "source": "TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdjhDNzV2YnFfa1JMaG5JSXB2V2tSY1BLWHpHalBHaGM4UUgtVkplZER2MmxIVnV1ZmFxMzBOS3NURDZlb1Y3cUM0VjRGMmFoSVFRbVZ0VThLbFpPNHFrOXJ4dm9NVHNMaEszZmZhWUtTVi12NTI1MnBxX3FSNThtMDV2SGpfSHhXSFF6ZFU2aHM5VzE0OEEyTG52NEpDYjRjNzdjaDNNQS1SOEtLREpBS1A1WnV6bTgwUUtwZkpPZw?oc=5",
-      "published_at": "2026-12-27T12:45:05+00:00",
-      "topic": "AI 기업·서비스",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "8536e992d569307557d072049355ad1e4b70a60a2a89a129544c6e76baf36c5c",
-        "b60dbe34de286914f72b3e12977d4b805a8562c3d192ada10c30651a5b450431"
-      ]
-    },
-    {
       "title": "Hiker falls 30 feet after following route suggested by ChatGPT: 'I trusted it'",
       "source": "WKRC",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ1hJcTdoaW5ZNVI3MmFVY2pqcHlveXhxQUt3bk94MUNTSERUSVBLYUNKNDVPZW5BMU83ZmVyczlCZ1hOQ05jTXoxUTVHOFZ2SVIwcm8tQ2M3dl9GQ0YxY3cxRjNRTDUxd1hPcHJHdXhwZ2c5ZmsxRE1Ud1N6Uy1hX1hrN1Y0X3FKOGJzYy15ZklTYm42Wm55bnltbU8xLTlNM19BQ19EUlVkM0xuNWVET1R6QQ?oc=5",
@@ -5030,20 +4466,6 @@
       "duplicate_keys": [
         "606c0ee7e30a2a47b611ec3a89706fefcdf742419a5a93504c1c8cf01aa1934b",
         "ad4857142568b4164ecb2e976e215aafb65b7df8df0e9e04742b1dc12f4ea125"
-      ]
-    },
-    {
-      "title": "Anthropic faces global backlash for harvesting global knowledge while locking down AI research",
-      "source": "Global Times",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LZlREWlFsdnN5TlRHUVNaVUxNRGlkQ1JodC1nNGlESFZNNVlCdHJFM0pEWmUweHpjZ1JINlBsVG5jMkJQMWRnZ2hjbEtpakczWHVzcm9XSnpsaXpRZHdyR1lB?oc=5",
-      "published_at": "2026-12-27T13:48:00+00:00",
-      "topic": "AI policy & research",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "5fd3946c5444899bd70944705896451163fe2507aa92fdcbced754c3531f85e1",
-        "9170e3bc1b8c1bb34cafe276e8d462a2d3793a8d27f0365642a04d5f522d537e"
       ]
     },
     {
@@ -5299,20 +4721,6 @@
       ]
     },
     {
-      "title": "OpenAI Announces Skydive, Available for Plans Starting at $100 per Month",
-      "source": "Brief IA",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUm41dWJUMVAyb2R0MHFfZ0tydTdqV0R2cUNDNlhWclAzZXJkUG9MYWVkQUpJTHlqWUFtV3ZuY3Jtbk15bFFpSGFib0ZHUUhJYURXd1ZRSkVoWW0yQjZ6Tnc5UEdtY0pWaHNvbTVRaFUzZWtfX3N5YW5qTFNvcVhCeURGYVFSOUlBZldkNGl2enduNVAyb3Vz?oc=5",
-      "published_at": "2026-12-27T15:12:57+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "0d1f20802c08d02ba145df4c58e4520b03a0097828e1183edfc23eb180f863a8",
-        "9ca627aa95db207ea1c60d7d7a25545bbc09101e97307bfa7f4859fff30d4b94"
-      ]
-    },
-    {
       "title": "How Grok 4.8 Compares to Claude, GPT and Gemini, According to Musk",
       "source": "Tesla North",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yTHNrM3JwOGJiOW5qc3FUMEg0UElUNVhGVmJsaE5YaGxDWmsyYTZjaTNRWThwTzljTmlCRE1SVEhoY1ZCNldobGVsSngtZWVLdURWYzJOS3V6aDVVZ2RtVlRKdnRNVXp4RFJ0dV9UNVk5em80YzhWb19OVThmZw?oc=5",
@@ -5324,20 +4732,6 @@
       "duplicate_keys": [
         "3cff579cefc9615495275f30df310795ecd33a7bbbd5d4a25027658965bd4cd9",
         "e48760135ad8d9ffc2ca1a222a87a2bc3487d7f52a182e8ffb2e91c39d3f585f"
-      ]
-    },
-    {
-      "title": "Google Adds Cryptanalysis Safeguards To Gemini 4 Carbon And Neon, Joins Anthropic And OpenAI In Restricting AI Use For Breaking Cryptography",
-      "source": "OfficeChai",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV2trd2R0U21IaWQzMUltOHpUSTFKMk9LdXlKaUVwMlpZNThtNzNFWnQ0Q1Q0aGZHWWxaZ0hQYUo2OTd3T1I3UnBLbXJlY0E1Qm9nSUZial83YjZyV093SVNqN1NiWHE3MW8xXzlxS1ZXY242Y1VFU3dDTEMtTkx3S241WjJpZEI3OV9xcFJnU0xyczhiWXJGRm1YVnlNZk9hVWh3X2xFM1RsNlJOQU84U2Vyc2Zmb3JZZ2JEaEYwc3Y0UF9UQ2UyMDNNWVcwQk5nNnczbDhWTjBDWVNtMDBYdGVmTW9LU0R3V01KMTIwWlJxR0UxY1ZScXFR?oc=5",
-      "published_at": "2026-12-27T15:25:44+00:00",
-      "topic": "주요 모델·툴 출시",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "US",
-      "duplicate_keys": [
-        "2b2fb453e7bf8a519d5806d43320cbfa73fc56828d297c300d65ed7c3e61920f",
-        "7b5f414dc7830bebb0055e7ff6dfdfa3353c73fc7877c7b50db036eb624e25db"
       ]
     },
     {
@@ -5394,20 +4788,6 @@
       "duplicate_keys": [
         "40aa2ef19313f819b0184fa63cc3b8831c7efee2c237243e5d3cda936b39804d",
         "f44f61453796f63c7c0bb6135dab62e8eb11b71c3129e894b626ea37f1b5c2dd"
-      ]
-    },
-    {
-      "title": "Google blocks Gemini from helping break widely used cryptography",
-      "source": "Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUFNjeklCSWRReXA3QktuOFRxLURlcGVCSkNrc0ItQkJjWXJER0M0czNMcS1qTm55STJUc1ZCeUZheUJCUHE2LWxpV1VpWGNBNlp4SlBUeG9Qamd1Z1F2aUtrX1VLU2JUNHJveHRaU0gwSEdsdXJkR3BoaVlzblV0U0VndjhFYmZNdEYxbUpsWDRoMUptT2xZ?oc=5",
-      "published_at": "2026-12-27T15:37:02+00:00",
-      "topic": "주요 모델·툴 출시",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "US",
-      "duplicate_keys": [
-        "0ff310ab68850b604d884043e579bffad7423cbcfdbb7adac1bbb62f96cf8439",
-        "19dc7827a640a1ebfabdb24ed899b15b50906ad0c44b3c13103767832c614974"
       ]
     },
     {
@@ -5495,20 +4875,6 @@
       ]
     },
     {
-      "title": "Gemini 4 Carbon과 Neon, 암호분석 안전장치 도입",
-      "source": "OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQXzhWQ25ydVJac1N5RzU3SXdSUXI0bDdNYmZqRzVmRWZRNEpucWlfZmhaLS1DRWFSZWU4cFJYOGJ3bUlDcEhFX2NmYUxBREhweUkxRU1SSEdkbXliSFdLekUyXzVMaXFtTjJlc0VVdTN0MDZqV3g1bGlUVVhnOFAwU2k4WV90dw?oc=5",
-      "published_at": "2026-12-27T15:55:02+00:00",
-      "topic": "AI 기업·서비스",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "4fbfa17a28ac7ff636860ef0421df153139d5655af795b308e3e09a61b8e9489",
-        "90e01e432baecc80e6247dd4920f92debdd3b37a41c8a661f358b0bd85ade2a8"
-      ]
-    },
-    {
       "title": "Record IPOs from Anthropic and SpaceX, and a 466% debut: How 2026 made IPO history",
       "source": "Oninvest",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazVENDJOb2xTdzBoM2psQTl2RmRwY3BIN3Vkc2RBTXBDSXJKVm1vX2U1dWh3cGpmSWxMVHhKVy0xMW1ySFZIMkNaMzhNVndzMi1Nd211ak5UalVNVzVNZnRkeG5weVNGcU53d3JjX0YteGtnb2NxRzVMZzVQenhCU0dOUzNMN3JRQlNXUFJ4RnhET25ZZGxlR0F2NkIyTndka1VqTkwxNkVad0lzcF9wYg?oc=5",
@@ -5534,20 +4900,6 @@
       "duplicate_keys": [
         "3fbdc70eeb9dfcb7e34d1bc013c948327080011bfff301986d07833039edb664",
         "571b22e5cab7fd13c8d444b8545172755d11707a0dc84a58f08311ea0194ae52"
-      ]
-    },
-    {
-      "title": "Barclays Flags Anthropic's Growth Slump, Putting Broadcom's $29 Billion Backstop in Focus",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfU2F6QUt6cFVkSXpvek9XeGdQZU42UlVpemcxUk01eUNwOGFfLUdsaVdCT0M2SXBRYXNkeVZFaDE5WjlKbGg4dkI2NjJIa0hoTE5aLWRvcWJ2UU1WVU83WWF1a1A0UGpxNk1HSVYxcTF1bThqWnc?oc=5",
-      "published_at": "2026-12-27T16:05:00+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "40a3cbc576f115d4e1a2092d65fe915533c3c15e6b2a8751c79f0c96d52f6231",
-        "6b94c6cc247b43ebb55a527e1136c537b866836cae3b667b43a57838704a889e"
       ]
     },
     {
@@ -5608,20 +4960,6 @@
       ]
     },
     {
-      "title": "Bengaluru techie told ChatGPT he was sad after quitting his job. Its unexpected suggestion helped him redi",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQcXZSdURlcjk2OTJxcVpUVnh4bEo3NWV0LUZuYk9EOFVtYWZVOWpwZG54dTR3dENvSkVndFdOT0pvQzR4OFgwVzkwdlo2TmpDaEpCRTY3UXFwejE5VWVBMFpkSmNpcksxLVdvUzdtNU5wb0ZBS2hzdkstakpENHZlOWZ1Y2puWVRaLU44anRyYVBuZ1ZteHZ2QkNqelExUGlKMW5lWjBsb1p0R1ZfaXc4RXNPS0gweEZCTk5tQkVGbWpqenlBNnpZZy1ZQy1sYnBDNDVkTTdjbkJEd3lLZFJFcFZwc1BGbnZvN1NPN3ZGeFdMaXE2aWFnN2lJZ0E4OW5wWnBVR09IcEtnR3dsTGMteG16MXlRNlMwbmZsZE94b1lBbi03S19iUjNpcTRGZlljaWfSAbcCQVVfeXFMUDJoTE9sUXZVR1ZIR25HV3lXbEtQZmZBUHVKX0E1Q2IyR0JINVZ6alczSFJOZlRJY0pjRklkZDhWSTdON1JrQVV3cFlfczVOWWlDZzYwSDhuUjFNU2pqTHZlYVhoVmRHemN3MEZtZUwycGhtbzNJby1fakw4NVFUS0JkOXBZN2tRc28yVm5YcjItSmNQT09uVGVhYUExX2ttamtOVmFPV1llaG9pTGZrb2VhMVRJU3NRdEpBVnNMc1YtUkRKckUwV3NhTzJBRVhlcXVNWGh4anhqMW11ZWlmVHp6VS1jSS1pVjIzbDZFLWd0NnJlY01WXzRlUXRIQzQzQ3BMdWNwTFJ0LXJXbk1YTS1zbm9Ka1ljZnVFWWFrWlZ4bkNzTGxlYlZjTmJpSU12ZkU5NnE4Y00?oc=5",
-      "published_at": "2026-12-27T17:18:09+00:00",
-      "topic": "AI models",
-      "excerpt": "",
-      "source_kind": "search",
-      "region": "GLOBAL",
-      "duplicate_keys": [
-        "282e94d99674c0a090494d8f82449f2e9457fbb375e19e3b2be23fa331bd34d1",
-        "c73b14aa5e4c645597359654272950b4e909cb644f6405fe9a79dfbe3833b25c"
-      ]
-    },
-    {
       "title": "Anthropic's record-breaking $1.5 trillion IPO puts CEO Dario Amodei's warning on AI risks in spotlight | Hindustan Times",
       "source": "Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTUl5cXpFbXJuRUkwRW8xVmRwQzJyQWVJSTJnLUlHeWlLWnl1N0N4Q19LNUhHeUZiU0tZQ0IwQmd0cUxtZXpqM1NnNDNhZXRLQTUzVmEzYzgzbFdhOXRRM3p2S3laSGFFb09yaXViblZOTlBsQjVXcFUyTVAyZ19rNnRzY2FkR1ZnUGlPdXpPRjI0cEwxUzJNcU82SVFhX1luU2tzRWlJZ1BJdnF0ekFfTWUxYU5NcE5lNXJQTWJqb1ZicUQ3NGdKRTRfY0NwNm43bldvRnMtLXRfTkhtc3pmNk5kbWNMNXkwNlQ0eFo4aTNnaW9YR1BkaUI1WndRWkXSAYQCQVVfeXFMTWtUTkpSMGlBcVlsRTRHcEl1eVZDMDdGQjdhM0U4VXhpS2R0T19PZHQ5TTEydi1xYVRuUVpfV29waWhXc1NLeWV0Q1RXenJhNmVqblpOTjhKRTRmekZHTjZMUEN5c3FzREZ5TXVQQzZxcXhtMjVWNWhRV3dSSXl4WU9jM1AzZ0RNUzhuemFHSDc5WkxXZXV1Ui04RFR6bFVlUGRyR2d0RmFTZzNXUVNxTGdXZVdwVjVXVmRyVVNXYkV5c3NtdVJ1dDFzcDU0aWwwR0JHUVh5QTc0OWN2RDJ3R1AtSHZwVVRMNktyS1NIc055OGlxRFpxWWpoaDlCelcxdzFSZ24?oc=5",
@@ -5650,17 +4988,17 @@
       ]
     },
     {
-      "title": "New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single day | Hindustan Times",
-      "source": "Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUzIzNjhyQ3YyOUlnTFdZckloREpkRF9hZUFpZUphN0hjbzZlZE5JTHNMNkJ0N29CZlBSeVhVYk1id1JwNU1sOWY2aVVWTXM2cTI4X0MxNUEySXVJa3JnM05GMlRTQlBrMV9aX1laUFZzRU4xSXM0b2ljS1dXRmVOd2c1NTZPU3YtbFVYNG9pMEcwSU1hVVRwY2N2LWpvQWtvenpZZVBHcnJpRzdzU0F5M1BWc212YWptUEdLWnFURlhaa045cjBVaEVTSEl4YXN5T1lPcEV4eVRhWkhsQ09HZzVPR3dHSnhrQm9oVTVESGZFTTFvbWdiZjV5X2fSAYICQVVfeXFMTVVWY1hqT0RsZEpFc1J5TGVqLTdtcHBRdC1YVDk2Nmp1NmJoTFozRld1SVlmSDBYR0ljdHRmV1lxVHh5MmhEWlI0RzZqT1E3VmREZjZEVEdjMmJUNnhGV3J0YnNfTlpTMUlIb1lSU0JvUjBQbk5TVl9jYktGX0ZnSXVlSFo5aHg5cmpqSmdtWDRqV2U0WlVFcEdhNjNCMlh2ZjJMT3FrMS1XYmdUZU1zVlBoaGVLeUsyYm91cUdDQlZESVBDTFFoSUFwalJ0VTRidy1TdUk0UVM0SUNFSXVFdTRvdEJsS05JU3EzZnA1NWpaZ25DcW5iYVg0RE96MzFEcDdR?oc=5",
-      "published_at": "2026-12-27T18:50:46+00:00",
-      "topic": "AI models",
+      "title": "Best of 2026: SpaceXAI’s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing",
+      "source": "DevOps.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUxlLVhQMzcxR3JiWXR3blBibVA4aDJjVGxRVlF1YnVsVmZ6R2M4MFZRQU0zMUhBME82UmRtYTkwbldVcnhHUEl0S2ZGZjZGWmdFNXVreDVtblRPY3NzQXBjQmI1RzdEbVJiVnEzdEwwcEhoM1NVTF9HdVBvMWhCVXV6M0tzQm9yQUduTVVXdlRiYVU1S2lCSlRobDJ5MjdfLWZrRG1Xa1htUQ?oc=5",
+      "published_at": "2026-12-27T18:40:44+00:00",
+      "topic": "AI 툴·연동 활용",
       "excerpt": "",
       "source_kind": "search",
       "region": "GLOBAL",
       "duplicate_keys": [
-        "63fbe28c2a2c251ca3afa7f6045bea4fdd6d8fcf758cb35065d85794575d3629",
-        "d3f6b8b17beac1ee879df85059fc78153325a13810e3dddcf6d8451c36393de7"
+        "bad5b9d684add214b2811ce265c58f909ac7f28268141d439f3fa27759f88b40",
+        "f786e76b7b499072060cf86f534389903c49486a2b94bb316f4bafdef800f8f6"
       ]
     },
     {
@@ -5673,43 +5011,367 @@
       "source_kind": "search",
       "region": "GLOBAL",
       "duplicate_keys": [
+        "031451a600867f1705f2e37019c3cbf7b08f58104041a83826496176de9bb2a1",
         "56012e68db8cd72a343c3c09d88fa2d83a135a3c3a41a7cc54a3a9a1c8c538cc",
-        "5998b8727471aa99d2e4cf53bbb9837d4a55b4b5c144598ac23973a481341073"
+        "5998b8727471aa99d2e4cf53bbb9837d4a55b4b5c144598ac23973a481341073",
+        "b937f210c4ff99547a688c48e6c782d6c7c3f7b3ad298fc1b71fe151e7df7c12"
+      ]
+    },
+    {
+      "title": "One OpenAI agent wrote a love letter to check its math and another proposed marriage",
+      "source": "CryptoSlate",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUUMxV211QWZTWUE4ejNKZEVJNjBIV2FZa0xJQTlGeGJIY1NiUnJoRGpOaDgzTW5iTXNXeWR0WFBrQTgtTUMwVTdmUmZRYXVFZE95Q0U3QlBsT2xkUk41SFdqMWxUak1BeV95QmhqaXVPb3p5NmQ2ak9aWnE0c3J2UmtKMHFTZ1JZUXdzbUVINUlISWM3bnIxZmtDQjRROUhzai03N01LejJub0oyLWc?oc=5",
+      "published_at": "2026-12-27T19:04:49+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "3ba12647cc257333e92f503e7287474495c824a2ae39f925176e112a32626076",
+        "e802809822ed6939f8bb81c7e05258f6881ba625942a32510e2dd66158289a5e"
+      ]
+    },
+    {
+      "title": "Is Anthropic Stock a Buy Before 2027?",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUIxMzRjOW8yY1AyWWViZFFvdWpJUC04LTFXY3gwdFI5U1BUWUczUnZIaXRXLTgtanpVRndrdkFjYnFyemtRVDRwVTQ1QVJ6aS04TXk3M2RXV0k2VGlmSDRlSThfazZ4Y2JQMXQxcXRzVXBVMXozTFBSYm5PV3hNT2JxWnJ5UQ?oc=5",
+      "published_at": "2026-12-27T19:07:02+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "117703647c464f48a0fa82af6bb3396d67421b710a48b0f35dba6813e61b1220",
+        "2a0581a01f4bb91c99eb50ca00903e89f2879f2bf4d9936097a10c81ba052c96"
+      ]
+    },
+    {
+      "title": "OpenAI Skydive Arrives on Windows With Free Christmas Trial for Eligible Subscribers",
+      "source": "fish4news.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rWTFVWk1zNmxBUlpRMVlwNXNXTmgwbk9LcERCZWZXbDRDMl9BMU1tSE9HR1hQR3VDcG9zOEFJM1RDbjMyWDN0M2dFR0l1MUJ4bFBJSHR0U1dwY1RYM1JEcEJNeE5oVl96X0lrX3dra0U?oc=5",
+      "published_at": "2026-12-27T19:24:12+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "0c479e989721fb269e20c724210548d491e06871ae21cd849fb09257bc047db3",
+        "668ebed6a0b61a3ef0d2269b696c1d19a5cc9f1ad7bfb4f70b7ea69a631f4113"
+      ]
+    },
+    {
+      "title": "Google follows OpenAI and Anthropic with AI code-breaking limits",
+      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGxWSlhPVzN4VUdhYUhvaHUxZFRoQ2JQZlQtRkxOaFNrOWpRQjBvTkJLTGlkbGFWc3Y5TFZuVHBjaWw2QXFFT0tWTVMtQUVpM2lDWEJqeWF3RjF3SUd2M1ZiWld5MFFEZVFXZUFBNWxibXIxMjhYaDRLUmJnYzFRUkZLYXQ1ZE96NGpxRHBFOUNBc2xrVFQtYVpFa2NodkNMcGRvYWE4SFFaV2QzTjdqY0xieU1RaGk1SW5hdVlzTjZFWFhI?oc=5",
+      "published_at": "2026-12-27T19:32:00+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "12e004ab63dd54ee01842210a5c218f2a324c9727a8663e0b0fef7c9eef11a5d",
+        "1bbf901869de3bb7ce987e1f8d39c25784196ecf840eb44ee5b0048735182675"
+      ]
+    },
+    {
+      "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYU9CQktvVExwUE9ja2dUVjFvNFAxYVpFQl9keFd4X1VyVFJzR0J6YnVXV29qV19uR09TWjdMTzBiNG85MU93LXZ5aW5TR0NVSmhXSHBMcWFIMTRQOHhVbTd0N1Nndy0xMXVYT1FHQmRuVDlBWEZPWUdSUlYzVTBqdW0tOF8wMGF2ZUJqbXEtZXBacjNfWUZZTlkyeDV0a2Vua20ydEk4TkgtWXlMaDlFS1l5SFdYc2c?oc=5",
+      "published_at": "2026-12-27T19:33:01+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "1e871c43da7d412f051a5dc609a54685b8916a12144c44132d42da96dfa80559",
+        "310d18c416af14a124ea01a4b77f27956fe881bdf5df3ca375b96b5f08ab4283"
+      ]
+    },
+    {
+      "title": "GLM 5.2发布：开源大模型如何重构AI产业生态？",
+      "source": "Baidu AI Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44cHE1dzNSMVVNV1ZDVThxZk04VGlxVzlvTlA0aWFELS1ZRVNadE9panBwREtWcmZPcmx4bzF4SUJOX2MyVVBseUFmamZIRm5aRU9YZGI5Y2RDc1E?oc=5",
+      "published_at": "2026-12-27T19:51:53+00:00",
+      "topic": "중국 모델·영상·코딩",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "CN",
+      "duplicate_keys": [
+        "8037b00d088c6ba7fd810637f9af129686f9777f8a0b40b6f87db9aa3a9d5293",
+        "f15728f8f556d18c595ba6fc043df48ad41aa900489177601b21793deb645d9b"
+      ]
+    },
+    {
+      "title": "Meet Nikita Khandheria, the Indian-origin entrepreneur who began managing a restaurant at 17; her San Francisco events business now counts OpenAI and Anthropic as clients and handles budgets of up to $2.5 million",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPc0lISFppVF9qOUdYUVRGZ25YQWRncmNLMHU2SlFNS2MtNGFsTWVTWWRvY3d2a1NBbkQwbGNYRUdoOG0wNlpSeklVckw5d1c5Zk82a2xFejRKeE5RSEtleDVHOXhzMU5xMng4OXFGWDVaVVFFbFM4WmpfUk9DaWZ3alFKeUU1YzhaeGk5RmUtUHYwQ05URmJaLWEyMUh5VmloMm5uYy1nbEY4N0RqUGRqRHBCRlp5VFhWQklGN3VBckpVdUtkeDliTkpWaGh5MVRiNzlPU2lSSTJxOE9rVDJFUXE1NFBCYk1sLWRreF9CWjZWel80U0lYY2dMeGxjXzdHNFVNT213NE51YlhocTBuRG5sQ3NEcmMzSTNtamxNMDNtbV96cC1SY3lyUXlBS25EZER5VTRlMGhWQmRVXzZxNExWR1hTY204VTZ4Rk5NWFlaVlRsTGxuc0tiMUhZOG5UNy1mRXpxTFB2OVE1Ym5QdUJLcG9sanphSHRMVms0SkxORktRSG9jYzhDdEJHZ29uZmc?oc=5",
+      "published_at": "2026-12-27T20:27:00+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "04a8b2bd77165be1d2effe1feee1fac8501b47801016c049654b3417db4f3ec9",
+        "9a79271695403a9976c0dcde66ec8ee0ec9597507c57c3b8d1675c56e666fcb3"
+      ]
+    },
+    {
+      "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
+      "published_at": "2026-12-27T20:27:36+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "38843a1ac1c161d7423c4a4fc7c5501f70f73008bce52d58e4dc4a5a1fd656cb",
+        "3deb8177afd752c913575468b3bdf08a4b9a291bfe91966614c55b525583c5e5"
+      ]
+    },
+    {
+      "title": "Sam Altman's Napa Valley compound draws bunker talk as OpenAI dismisses doomsday link",
+      "source": "Arageek",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXN5N1VFTkVCUnBDS3RIMkhRNFhRcXA0MTJzZmhUUjNFc3V4VmpCSEkyNFFiYng1bFhxdklDTUV0bzd2MnRBTG5yLUs2XzhReDZSZTdlZ1A2ZkxkUlZnUU5iUTVUQk1vTjlVSFhMTE5ZbWNOdFd0WW5CWjJGM3BRMDQzdjZUQ3E3RE40OEwtSDNrMm9LeVZYM3ZNTU1SWURqVWRRVW9nbjVfc1pFUTVadg?oc=5",
+      "published_at": "2026-12-27T20:42:12+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "417722430b79cd599bb0af72afe2b02842306178881cd0549dfdc1e3edfadc39",
+        "9b7381b1e6843d73bc85d9e643372086102ff1e5a99c8d334161318476a3d96e"
+      ]
+    },
+    {
+      "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
+      "source": "CryptoSlate",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDVJRlRPOUFNcmdmZk0xT0tqWjhXazRLV2UyRFluWHdvYkRSUW5oTVgtUmtXZmdXR2RqTmcySGhvNGhGR1ZFR1dSRGx6NG5ISGo4Z0pDUGN4ak5JRzZ0a2syN2FyRkpFbkkxb1FlUXJ3SWstYWpyalFuWko2X1MyNElpd3BpVUZseGM4RWZ4dUJ0VFp5bDhDTVEtamJSTUFYOVZXR2lR?oc=5",
+      "published_at": "2026-12-27T21:00:12+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "31443791d1ab79e611c831356895359e75d5a96913559158f68f16fd3ddbc8b4",
+        "ce629b29b09db3b62120811d6180c293bf28f6a248e25d0ae7fe91c52a4e1c24"
+      ]
+    },
+    {
+      "title": "OpenAI will open in Toronto with room for 100 staff. It hasn't said when",
+      "source": "PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFZRaTlxZl9pU0xvdlVTQXRZTVFkQmJNbkkxT2UyaFV1OWY3NEFpeTJ2QkRDektSVU9xcjFHQXhyVEpVQlZWWGthODFiYUNRaGg4S1RUYUFTdzBpX2lHbDdsX3M1T0JBTl90NjhBRFhOdUdvWTc1TlExN3FOOUhwZWlDcVhRYzZnWEliQVk0NkhMZw?oc=5",
+      "published_at": "2026-12-27T21:01:51+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "3ad88b531314a04f2741306f5211f085633cf7ec93d43d65ff7bc3a97b8bc50a",
+        "415364e3d42d26fed8278a2186f5b7f0ab1e406636b5cf29edfa544de7269c95"
+      ]
+    },
+    {
+      "title": "중국 기업들, Anthropic 집단 반격…\"책 훼손 약탈\" 한편으론 중국 사용자 차단",
+      "source": "www.cn-insight.kr",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53OXljSXAwS1pGcHpGTEdqRkpyZlpnMWRib0RyZVNhQnlkb3RhblhXT3Q0VTBCbGdQQWpNV2JiLWNNa19tS2J4dmlhTUpEX2NWY1BZekFyQ2pLZmpIYjQzRjlpU0FxSDMxLXc?oc=5",
+      "published_at": "2026-12-27T21:20:33+00:00",
+      "topic": "AI 기업·서비스",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "0a1eee23f85b453a083266a41557e2aaa0a37c7ddfcb0cd053b3765f95d58031",
+        "2daa2c1fc00ec374d813da3a6ab2da2693f667fb2752158e3fc7f9c3bfa17b8c"
+      ]
+    },
+    {
+      "title": "How High Could XRP Go Without Mass Banking Adoption? ChatGPT Gives a Surprising Answer",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUElLYW1ERU9DR1F3OGxrenJaT2JtdUhCUy1aLThTaVQwRDZMWDctREJnMERQVmlhakpRbHRqNXhpOTZIWVN6S2JZVnQ2aHBieVFveEdSRlFVd1dBX1BzN1U0TnROb1I0Y3cyLXlHWHVzNklUNnRmWmJtTWVXWmQzcURpa3VYbkdyQ0FyNUx3eDFzQlZrN08yMko2aWlWLWpVdVdFWFpXUEJQX1BBbnY2VFhLZ1NibERQQXc0TVpwZE5JZEx5dW1ZUi12NGl1YUl5akpIeXZ3ZHlOai1R?oc=5",
+      "published_at": "2026-12-27T21:23:00+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "0aa8711b374426c088931865868a69fb823c95967409642fd802d8b35c028b97",
+        "73dfbc0b8221c695951fe5bebc51c7805315547e24cc82a2cc56f29e3e88e52d",
+        "cbf7736247657f1296418ca1febfcec2ab51c4a5ffa58e5a5fff8fd35f5bc278"
+      ]
+    },
+    {
+      "title": "Anthropic Stock Gets a New Claude Story to Watch",
+      "source": "Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
+      "published_at": "2026-12-27T21:51:20+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "86d167e9e4b751a5e3d22d95c38dce35b4b9d071a0e6600faf5ac04762b4a39b",
+        "f0665faf8277f92fcb2c2b12c75d679ebd782d2bb975e2de5bde9aa54af9f0c3"
+      ]
+    },
+    {
+      "title": "How I work between Claude, ChatGPT, and Gemini without losing context",
+      "source": "Android Police",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnpKaWc4Qk1OdU9ZM18zaE9CRE00V1FkYjVLNUYxbVJpbkdtSFdNYVYwQUp4alhDR2RGU1d2NWRZdFhfRzZ0ZmVCZXVZVTM0RHFackV4aTNpd0IzZmtTczYzNjZOMDVWQlZrNW1iT201cTZ3Qk5uSWs4NnZ0a285NjBQcEdEdDZ0NzZ6ZkdUVlhyaXRVN0JvVmtjaVNONmc?oc=5",
+      "published_at": "2026-12-27T22:00:10+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "6372c2e01b803a58d3b8a878ab5116038d0c4e4aa3f589f757eae0f043b12bfd",
+        "ccbefa9e10fdf53cfb07168a4ae0ae53abaf97e2b8be98c5b4f716471653665a"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 overtook Astra in DeepRSI’s long game. Penalties widened the gap.",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8yV0JKdVNCQXppTlg4Zi1zakVlOUZUbWowUk90a0lIaHZMR3dhTm5Bc0NNV2Z0bDVBMHdvdzhOMXV4Zw?oc=5",
+      "published_at": "2026-12-27T22:11:52+00:00",
+      "topic": "중국 AI 해외보도",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "CN",
+      "duplicate_keys": [
+        "c2e10cad4d881e43512eaa493eaf2ac429ca4e6d5d772e0a799e24177759f27b",
+        "f92446974a9a92dcdfebd74a210ba778722fecd6307f6c762a9ccf52afcb1bdf"
+      ]
+    },
+    {
+      "title": "OpenAI says its AI proved the strong Birch and Swinnerton-Dyer conjecture",
+      "source": "Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSW1wUGZYSGp4a0Vhd1ZsdFB0THNXYllsUUZmYlZVbmZTTW9NaGpjQjU4d0Qtb3R0MzFsRUo5dHU2MnMzei1ZMmVQR2NDU1FPN2ZjLXhNMVIwdmQxb2N1Y0RMRUNvOHJoOEJnbk9IMlhpdWw1RkdwMEpVMllUQ3lhaGtkVm1nSDU3X2d6TWhyQ2xJOXdFM3p6R0VHQWNIVlRENFpv?oc=5",
+      "published_at": "2026-12-27T22:15:32+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "04320eb050b4ec0fdfba7285a1c2ffefa5eb28e23dbf83ee42292415dbf39007",
+        "c8f313c03dde22b00470e8cf6071b8b412e6df83254b81a148b00a5fbc1e8c10"
+      ]
+    },
+    {
+      "title": "DDG Says ChatGPT Can Replace Lawyers and Predicts College Will Be ‘Irrelevant’ Within 10 Years",
+      "source": "Complex",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWFSbzJXaTl0Y2RqZ0dkS2Z6MG9BWi1RYjF3el83WGg0SVpQMDZvVTNGZE5OQjdfMlA0QmRsQ3duTURhVFV3emg5b3VmaDBERG9VT1N5eTJvbWtVbGRUMVkyN2YyU1JjcXZBWGxQY3k2RjBhck1VY2hCdUluQnNSTHVCblpleTFM?oc=5",
+      "published_at": "2026-12-27T22:41:25+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "358594b200c05f0ab759956e19fb7d5feb13d7b75938318311e13eb0c3760ac3",
+        "99096774800a32232687fca7bf1624759c670e86c6b72d7a3991c2efe406c111"
+      ]
+    },
+    {
+      "title": "Weekly Recap: Kuaishou revenue falls 11.1% and releases Kling 4.5 Preview",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV2Y3YkhqNG8tNnhMbGw4U25nRE9oQTcyZnZUeDdHbjB5UDNURXl5M0ZUMXdsakVrX1NrcUlzV0JDX2lwTXJSbU1hODFUdlprS01pTlJYS3k5V1dXSjRPN3o3ZTZDWFh0elFwUWFHLUNfeWFhU1pqN296TWxMX0YyZlZ5T0JWVGdSYmw1VV9JajlESkJvY2tvZksxV0lNaUwtbTVCZVF1QjFvMzJnY2JCdlJDRXpJajU1WDN1T1BSNmVvRXBTLWJKTkdNNGZuZw?oc=5",
+      "published_at": "2026-12-27T23:00:00+00:00",
+      "topic": "AI 툴·연동 활용",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "aaa1e680835acae0b3838030543934cf81ebcfa19852b77114198f84f0d3341f",
+        "f1654147632704228bf6db13e5ec1c483cd25076c80182c950b107e10228bffa"
+      ]
+    },
+    {
+      "title": "ChatGPT is working on a built-in Spotify music player",
+      "source": "TestingCatalog AI News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1RzWXNZczlyQTE4djhMQ096VFh2eUI0VkZfOWxVNlE0WmN6S203cHhCTkRhVVVHdzltX01sSEhOZ1NobG80Z0lhSkxKd3hzMUpibWdEMHBaM2R1Y3VQVmM4S3EzOWt0Um9wQkNXbGlJTXJhS2NZU1dRdVZBR1hMMHpkbEQ4ZVBWTEpCalhB?oc=5",
+      "published_at": "2026-12-27T23:04:18+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "2a59eafedd7b49728ef70f0e41b717a0a2a43c9ca802a3c5c1392d74d7e37b0b",
+        "aaa39eced9ba53582165b7e7a6c56ead3563ca183606548f2e906eeb7b4ab65b"
+      ]
+    },
+    {
+      "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSS11cUQwRGpYN1ZpN25HNHFmdGxIdVFuRkVNZE5QZndBNFZ5QTMweDNhZG5BNjQzbk5WZ05pcWpBNVhnR0YwOEhwelMxWEFDMVNDVFQ0MlRiQ0M3WkxFSXFmLTF3X2c1ZVZFNEk2ZlFDN2RyTnRhRGtrVkhIejE0bk45eTNibWotcjNHMlhSdzhzcHJyZWNpQllDRXJTblRleTM3ZmRLWko3YVNuS3p5WllUMld0WGhrQVlJVVo2c253T0FqdGdtUkdzV1FyNEp1M0tsMDkwbW03WEtxMVBmT203NmY4cFpnYmlYYUhmSFFMOERHSXJ2SXgzczlpZUVvRHVhVw?oc=5",
+      "published_at": "2026-12-27T23:05:12+00:00",
+      "topic": "AI models",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "1f57d900d5ac5acd972952671d5b6816a0206b6e6ab8030dd79184281bf1164a",
+        "77a8731d263f05acc97690f50e7ecd5931c018eb68dbb4bbed3c0719de0521a3",
+        "7915339536c403699c1073f8fb080ffa729bc52988b9486d36f2f2183cf2f6cb"
+      ]
+    },
+    {
+      "title": "[IT·AI] “멈출 지점 정하자”… 오픈AI 수석 과학자, ‘AI 군비 경쟁’ 경고하며 개발 속도 조절 구상 제시. 글로벌 인공지능(AI) 개발 경쟁을 최전선에서 이끌고 있는 오픈AI(OpenAI)의 핵심 연구 책임자가 무분별한 AI 군비 경쟁에 제동을 걸고 나섰다.",
+      "source": "AI넷",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5jMThDazVuVkdFdTQwenVlVWNnVE9mbkFwU21TVkFfX2thLVZ4NnNXd1U4blB4MkRKZDFPN3RZaEU?oc=5",
+      "published_at": "2026-12-27T23:12:00+00:00",
+      "topic": "AI 기업·서비스",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "b5f34d557189e1358a662dc6ad86bd68fe001627fccd51fbc6e3a4744cf081e3",
+        "bf23f243b328aafc7814c85c9d65062fb14c8d0b26fab05a36afcd1670737825"
+      ]
+    },
+    {
+      "title": "딥시크, 이미지 검색 API 출시…사진으로 비슷한 이미지 찾아",
+      "source": "AI 매터스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JT0RHNXJSMmlxaEZCZ0NVSUtRZTRVdGdBLS1ac09ZbDU5LUdrVnFNS01VYVNEaG4tZlB0ZTR3YmY0RTRHRHd0SW8wR3d0SGtZbkVTZw?oc=5",
+      "published_at": "2026-12-27T23:13:20+00:00",
+      "topic": "AI 기업·서비스",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "693a5e7a0828b0433cda91ea833d5ac87559a23f9de6641931b393e5f2122a54",
+        "e393270f81efce2b6cad73c0b9f9cf0b10134c427f38f7ea3138258729f3c73c"
+      ]
+    },
+    {
+      "title": "소프트뱅크, 오픈AI 데이터센터 맡은 SB에너지 상장 보류",
+      "source": "AI 매터스",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BOF93N1JITWd0LVpFOW1PQ3FHcjZ2ODdxdHBzQUs2SDl2NE5wVUJqN3kxeGxWZjBKTHA4NHkxckpfSS12S3JkQmV1a05CMVVWV3lmXw?oc=5",
+      "published_at": "2026-12-27T23:13:42+00:00",
+      "topic": "AI 인프라",
+      "excerpt": "",
+      "source_kind": "search",
+      "region": "GLOBAL",
+      "duplicate_keys": [
+        "23f9a18e9f937a478eff56293ae82ee7ba2ce1fcc0063ffd29e56e50617a968e",
+        "db2e044c9c6c94a222bb96ec93218c221c338ded7f58860f66e6b1c0cc05870f"
+      ]
+    },
+    {
+      "title": "8点1氪丨雷军：暂无造火箭计划；开业仅四个多月，贾国龙旗下“天边羊多”首店停业；Anthropic在东亚收书超850吨，扫描后全部销毁",
+      "source": "36Kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRYU1qSVlJX2l4enAyNFQ2dHNXbFkxVTU0aWNRUzhNbDk3Nm13b0VJWV8tMkdYTmRKUXI2ZVA1YVJ3TUVnSTVEbmlkWGlRUQ?oc=5",
+      "published_at": "2026-12-28T00:07:14+00:00",
+      "topic": "중국 AI 전문매체",
+      "excerpt": "",
+      "source_kind": "specialist_search",
+      "region": "CN",
+      "duplicate_keys": [
+        "91fd7beb0b09a97fa85343084071daeae35eed337cf5481ecf8fc47d58a6bddc",
+        "f4b9a34d788ab58979b21903efc22fdcf3e0fd17e966bd4522f6505bfa0205b6"
       ]
     }
   ],
   "last_success_at": "2026-12-27T19:04:49.469367+00:00",
   "sent_stories": [
-    {
-      "title": "Anthropic stock rises as new Claude launch and index-related demand support shares",
-      "title_ko": "Claude 신규 출시 및 지수 관련 수요 증가로 Anthropic 주가 상승",
-      "source": "Quiver Quantitative",
-      "sent_at": "2026-12-25T21:31:31.591259+00:00"
-    },
-    {
-      "title": "Can ChatGPT use your computer while you sit back? What OpenAI's new Skydive tool can actually do",
-      "title_ko": "ChatGPT가 사용자의 컴퓨터를 사용할 수 있도록 하고 사용자는 편안하게 휴식을 취할 수 있을까요? OpenAI의 새로운 Skydive 도구가 실제로 할 수 있는 일",
-      "source": "The Economic Times",
-      "sent_at": "2026-12-25T21:31:31.591259+00:00"
-    },
-    {
-      "title": "Stock Market Insights: Innovation or risk? What OpenAI’s rogue experiment means for investors",
-      "title_ko": "주식 시장 인사이트: 혁신인가, 위험인가? OpenAI의 무모한 실험이 투자자에게 의미하는 바",
-      "source": "TelegraphHerald.com",
-      "sent_at": "2026-12-25T21:31:31.591259+00:00"
-    },
-    {
-      "title": "Claude saved logins let it 'act as you' on websites while you're away",
-      "title_ko": "Claude가 저장한 로그인 정보로 사용자가 자리를 비운 동안 웹사이트에서 '사용자 대신 행동'할 수 있습니다.",
-      "source": "The Next Web",
-      "sent_at": "2026-12-25T21:31:31.591259+00:00"
-    },
-    {
-      "title": "Grok 4.8 Expected to Use 1.8T Looped Model, Musk Says",
-      "title_ko": "Grok 4.8 Exp, 1.8T 루프 모델 사용 예상 - 머스크",
-      "source": "Emergent",
-      "sent_at": "2026-12-25T21:31:31.591259+00:00"
-    },
     {
       "title": "[이슈] 오픈AI 에이전트 가상 결혼식…직원이 안전 감시 껐다",
       "title_ko": "오픈AI 에이전트 가상 결혼식…직원이 안전 감시 껐다",
@@ -5973,174 +5635,51 @@
       "title_ko": "버그: Grok 빌드 설정 탭이 반복적으로 열리며 채팅 입력이 중단됩니다.",
       "source": "Cursor",
       "sent_at": "2026-12-27T19:04:49.469367+00:00"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title_ko": "Google, Gemini로 인한 암호화 취약성 방지를 위한 보호 장치 추가 예정",
+      "source": "TechCrunch AI",
+      "sent_at": "2026-12-28T00:11:48.116233+00:00"
+    },
+    {
+      "title": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a $9.1 Billion Problem",
+      "title_ko": "Anthropic’s Growth Is Set to Slow to About 14%, per Barclays. Cipher Digital Has a 91억 달러 Problem",
+      "source": "TIKR.com",
+      "sent_at": "2026-12-28T00:11:48.116233+00:00"
+    },
+    {
+      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+      "title_ko": "Google은 Gemini, Anthropic 및 OpenAI에 대한 암호화 연구를 제한합니다.",
+      "source": "Business Insider",
+      "sent_at": "2026-12-28T00:11:48.116233+00:00"
+    },
+    {
+      "title": "OpenAI's Dots are now available on the Apple Watch",
+      "title_ko": "OpenAI님의 도트가 이제 Apple Watch에서 이용 가능합니다.",
+      "source": "Mashable",
+      "sent_at": "2026-12-28T00:11:48.116233+00:00"
+    },
+    {
+      "title": "Unexpected AI Wedding Surprises OpenAI as 17 Agents Organize Virtual Ceremony",
+      "title_ko": "17 에이전트들이 가상 결혼식을 주최하며 OpenAI에게 뜻밖의 AI 결혼식 서프라이즈 선사",
+      "source": "International Business Times",
+      "sent_at": "2026-12-28T00:11:48.116233+00:00"
+    },
+    {
+      "title": "Google Gemini AI 모델에 암호화 해킹 차단 안전장치 도입",
+      "title_ko": "Google Gemini AI 모델에 암호화 해킹 차단 안전장치 도입",
+      "source": "데일리바이트",
+      "sent_at": "2026-12-28T00:11:48.116233+00:00"
+    },
+    {
+      "title": "Grok Bot computer full again (219 GB) – unreachable since 27 Dec 18:09 Paris – same as T-L23928 – please restore without reset",
+      "title_ko": "Grok Bot 컴퓨터가 다시 가득 찼습니다(219GB). 파리 시간 12월 27일 18:09부터 연결할 수 없습니다. T-L23928과 동일합니다. 초기화하지 말고 복원해 주세요.",
+      "source": "Cursor",
+      "sent_at": "2026-12-28T00:11:48.116233+00:00"
     }
   ],
   "skipped": {
-    "ae3556e9e249fb899fd91e00573570bf5a9129513a5a15f4804f475a8a479e9b": "2026-12-25T21:31:31.591259+00:00",
-    "66bba44db160fc5a8d5346c3a4f53b63c60224c15feb251784e2759ee0351185": "2026-12-25T21:31:31.591259+00:00",
-    "1be3459b7951e377506e3189dc3f80d6029efa4dd04d53e37c1564f3f517ed57": "2026-12-25T21:31:31.591259+00:00",
-    "49ea73e401df677547c3cdbdc850bf7be02db4d66f1a016c1a536c56bd9855d2": "2026-12-25T21:31:31.591259+00:00",
-    "6b4d413e1782f80c7683f70308b6cc3a1b9bd14f08d5db6b64848ea7120cfc0b": "2026-12-25T21:31:31.591259+00:00",
-    "c432342859e678f0cb2205b5cd9579c2f4ca146b1af317ae8057d38a8c675903": "2026-12-25T21:31:31.591259+00:00",
-    "5bb649876b66f31080031c64f3be6d7d466943cda17f7b19cf60e1620a9c8e0e": "2026-12-25T21:31:31.591259+00:00",
-    "36431af999c318dc416404e5005acf3af6e6316f5226cbe6f8b8f55655779f36": "2026-12-25T21:31:31.591259+00:00",
-    "9cdff97d4f753f1623ae6fce750295fff3bc1ad734d49ed950aebd991c884c2c": "2026-12-25T21:31:31.591259+00:00",
-    "539ab91351d7112b308f392f9238133ed3cada355ddc89bfc783ee458e563848": "2026-12-25T21:31:31.591259+00:00",
-    "87efcad6691d7ec25f4a724f04c8492dc82bb3001d05402dbb901823f599b178": "2026-12-25T21:31:31.591259+00:00",
-    "ec8da36e98306a134cd4f4dba3513f1dc9617ea2e9281f0e1174c04d9656bdb3": "2026-12-25T21:31:31.591259+00:00",
-    "a59261132c02b16359035ef78128d7d38c9e0e2ca4c87d57a0435c3c6c840747": "2026-12-25T21:31:31.591259+00:00",
-    "9fcaa81f8c8ebc32634806c2905895f1f48af7bd5ee2766bc032a24cf86677b1": "2026-12-25T21:31:31.591259+00:00",
-    "e15c73e6fd41999f041ddcc732fb30ad2863c9b7ae06312c791c431d5ed7b287": "2026-12-25T21:31:31.591259+00:00",
-    "ae74114bf246ac1c2aaef3495e28e8738cd400c828df78ab8bb17f4e3a8cdf81": "2026-12-25T21:31:31.591259+00:00",
-    "6c9d04d08f9f1ba1d8bcc621f426226fdc4265a444912cd4373de46537138604": "2026-12-25T21:31:31.591259+00:00",
-    "e5686521bc9bf07393c0510171dcd34fd4d876be7d10c4c6b424812497598b35": "2026-12-25T21:31:31.591259+00:00",
-    "1656fb6b43d2c0ab03d26e7c865afa7d143217a72940b8d2fe3d1b7cbd996ac0": "2026-12-25T21:31:31.591259+00:00",
-    "0a4b7fd5f24fe27fdfb4c25e726e6268bd360b513cd890f3715f01420e2d8966": "2026-12-25T21:31:31.591259+00:00",
-    "264a3da68b79bbb82893a07210197af6b010c9dccca2d330adc5c8ed012495a2": "2026-12-25T21:31:31.591259+00:00",
-    "0c2afe746cf08d657e7fb78f88de3ad583b70202141a2431d45618e150a995ef": "2026-12-25T21:31:31.591259+00:00",
-    "cd77b80e5ab828051406c68e7ca566cd7ff676977fa7091c691df92837558c96": "2026-12-25T21:31:31.591259+00:00",
-    "d34423e79026d2c1df0f14f53fe3c55b211ee883bde9a44da1f601a2c22d69f5": "2026-12-25T21:31:31.591259+00:00",
-    "4cc1c0ab54fd118604ba73bcbf8ea9185f2b05139427a707c29331d5a77898b2": "2026-12-25T21:31:31.591259+00:00",
-    "206a9d7633e948be0cdcdaa9aa31293ddadf1f4639dfe219976bcb3522c62cca": "2026-12-25T21:31:31.591259+00:00",
-    "2f7522a8670abbe8610da73505c2a39cf192d07fee9492e17b735b444050e4b2": "2026-12-25T21:31:31.591259+00:00",
-    "6ca23b823b4b7a717663b6ddd7957d55b3a5ccfbd415526f1e9fc34c991fdcd7": "2026-12-25T21:31:31.591259+00:00",
-    "7dd4fa51c78841fa8ef9c3070a4125847af338de5dd96598f6bb725201b10e15": "2026-12-25T21:31:31.591259+00:00",
-    "c442b8a173a038cacf92918e96772296ad2fb8fb5ced71a923e313b763096c7d": "2026-12-25T21:31:31.591259+00:00",
-    "8d1b043bbed1f4e49bf9ad6a5d18cd8a83b565f311b31afc008c144f016ac84c": "2026-12-25T21:31:31.591259+00:00",
-    "7ae004ffaed3deeddf8b868c2f9dd5112e7717c6ed5a14c4626168499b0970d9": "2026-12-25T21:31:31.591259+00:00",
-    "ebcad8d141c55c9aa440d2e1611fc36d8fbe09b02d91da7d5c8347b2301f0719": "2026-12-25T21:31:31.591259+00:00",
-    "2cf22d460a711d1b9a24a2f04d0bb98f88168ce27bcad574dd7be426f53c5e9d": "2026-12-25T21:31:31.591259+00:00",
-    "2a102f40da31b50d88f34ddb1fb5902093cc68437b78bb56f70ad6ee1e3cf317": "2026-12-25T21:31:31.591259+00:00",
-    "567ce63d3563bf1524d6658a9bad02502d559d8dcd35fdd0bba2b05803c53711": "2026-12-25T21:31:31.591259+00:00",
-    "51141c7fc53ce7f94f454393333d7a3212138b4be80c232b683fb847dcdb63d3": "2026-12-25T21:31:31.591259+00:00",
-    "a8405e472e649af1d20096b4505052ab29fc69da0a310bd7adcab38d6fbbcd4f": "2026-12-25T21:31:31.591259+00:00",
-    "e35eea7ebd5ef32e47209466ed2c1a3b0c1b80da5985f8e68acb9d8c78c12407": "2026-12-25T21:31:31.591259+00:00",
-    "806cc44d108894185af67e31f44f643aa9ee29e5b49a510d79da279f69715c18": "2026-12-25T21:31:31.591259+00:00",
-    "9b2ccd17b3e7cf4878f0887cdde6cc9e0b519331a1d24b43220590b340db28f5": "2026-12-25T21:31:31.591259+00:00",
-    "a12aed8f02f156887c9857a55494b73f4e03b9c2005b12582c8b596c13c1735f": "2026-12-25T21:31:31.591259+00:00",
-    "375e1c313be9897fce0f39d750821df1d51b0758267b051cd690af672dd903de": "2026-12-25T21:31:31.591259+00:00",
-    "a551b53e62d1a3c4daac5cf441ee05c6731bd44aa529ef251df3b2df99233d82": "2026-12-25T21:31:31.591259+00:00",
-    "68e418f733aec6e5f47c2d5e116daee388c1e6d4d662f9552d4395a9d0282008": "2026-12-25T21:31:31.591259+00:00",
-    "e2c0a3a0ddb646e6559456a78b20cd946aaa012f90a660a65e374997e3f27478": "2026-12-25T21:31:31.591259+00:00",
-    "fe71e9bb86bb30bf3c2bf1bc259eb8e3172992ab320e144365746fea207130ee": "2026-12-25T21:31:31.591259+00:00",
-    "3513c913cc3eb125388e970bae44e5eb85a8c4297d67f260294efe32a740369d": "2026-12-25T21:31:31.591259+00:00",
-    "376c6eff8ab8c3524e1abd19fb44ce735106dfb2dd7abaee24dfdc0b3eb749b5": "2026-12-25T21:31:31.591259+00:00",
-    "af32da63519f5034fb0cc79c003306eed54e06d8bc09c7d1bee7dc201cf197ef": "2026-12-25T21:31:31.591259+00:00",
-    "66b9df7f0e0d6e3990437e0e52ed8ab690ea6d9dba897f286755a0df50b3ec53": "2026-12-25T21:31:31.591259+00:00",
-    "52d98a75f1adfeda4df29e3423e4203e31fef61fcd098b62c94d16b9004c64cd": "2026-12-25T21:31:31.591259+00:00",
-    "bb317662cbb19d3b0de1494e8abbbb4b613dfad01bd8574aae1d5822a0814ab0": "2026-12-25T21:31:31.591259+00:00",
-    "4a73f6ffca8f6d77bfba7f86491133978098209991056167ce08e1a58534108d": "2026-12-25T21:31:31.591259+00:00",
-    "8bf50ceefd8a257facc71861115e93b704f8a71a87506f266b7720236e8fc3f5": "2026-12-25T21:31:31.591259+00:00",
-    "73a59b809169fade21c75d16cd38cbb5956e3126fabbbfe1589af5ccb9df5922": "2026-12-25T21:31:31.591259+00:00",
-    "0301870c089e37de5a0e3994257e21e938b7c2c6c89ac3e21b7b3aba9fa98af4": "2026-12-25T21:31:31.591259+00:00",
-    "37346a101195f81d353c33a44081f623f51b8518f1f59dfe5ebb79ae7cee3217": "2026-12-25T21:31:31.591259+00:00",
-    "e25c46d0d229fa225ef480b54ea8bf6ec82315ab3dd624027254634839184b6f": "2026-12-25T21:31:31.591259+00:00",
-    "51621060e0f84cbba1f0a4d56c1e1ac1dbe4870726ab1a59efd78a9bc9a258a7": "2026-12-25T21:31:31.591259+00:00",
-    "0c17604e6e0aa9a35a120d4fac63a2ced4e52b122c78c80386eec8ad549978a1": "2026-12-25T21:31:31.591259+00:00",
-    "5dd6559b44ff3059299db8ff4d7f4aedc32d13aa1723edcbf32002925c97b5c5": "2026-12-25T21:31:31.591259+00:00",
-    "e728c53f9cf6919d46d68804920c526635daf908414e7f0ec95ccb79db408870": "2026-12-25T21:31:31.591259+00:00",
-    "fe4c96997c504b3da2921ca75d78c98097d1ad84035d8504e766083a5fab1c84": "2026-12-25T21:31:31.591259+00:00",
-    "16d341a794152a2f6f677b2c1cbae9a44bfbb810a11f75f96fd8c39b26294ff0": "2026-12-25T21:31:31.591259+00:00",
-    "c303be3e35c355d6a592734428cac9f1b906492f532ec528f9fa33b42f2f7375": "2026-12-25T21:31:31.591259+00:00",
-    "683c81d233156c7810e9fcef7a629b038b3cac9e9db8f5d4bd4e869da64b6350": "2026-12-25T21:31:31.591259+00:00",
-    "9f17b7940400ee50f6da06db681af9b66e3a1dde2276e8624ed1e01a67a2964b": "2026-12-25T21:31:31.591259+00:00",
-    "6fadf74f7d07484e01d7dccc6c9af301987b3e1e217e015fc8ce8c6c70d32fd7": "2026-12-25T21:31:31.591259+00:00",
-    "83d72b499d54d14889cb9200feee570ed30f3ffc21b4904e9c8b5726bf5c9700": "2026-12-25T21:31:31.591259+00:00",
-    "44461a5f19ea143449e8a674facb235ab11288accc33f6f9460b799e89aca3af": "2026-12-25T21:31:31.591259+00:00",
-    "672244b4d32491c39fc9a076083b438d1e0ebd7901d565a99f43e88f7a96e5c9": "2026-12-25T21:31:31.591259+00:00",
-    "1d1dd2426e34898453352f972ad13d753061a9f5308a8484a11d0de2996fb681": "2026-12-25T21:31:31.591259+00:00",
-    "177bd15ed40033d10feae7e4d285f6250e1c61c4aa4e3aa74ba3bcb6e520e899": "2026-12-25T21:31:31.591259+00:00",
-    "c1bb504a5454918e2edf5431b20f0b94a1cb15e5283f2d97eb2bb2ad994ef80e": "2026-12-25T21:31:31.591259+00:00",
-    "ac20396921a41ddee317d12c360c4c87c1b72b6946206653d53840ec0174ff7f": "2026-12-25T21:31:31.591259+00:00",
-    "08055427485340476d616e1aea1c921cc0967fd3ccd2d53b4aea55166e517087": "2026-12-25T21:31:31.591259+00:00",
-    "0e3345350730c5a61c073b5c527234b45fcf397537f27a1380f4a7c204344405": "2026-12-25T21:31:31.591259+00:00",
-    "521ba58f6308d7b816fb0da77172f5841e9357d3b7c4ac9e19a327479a82dd94": "2026-12-25T21:31:31.591259+00:00",
-    "d86b2b8d917754b3d09e0aafdc5f8cbe1f00beaa0019074a6c693880dc039b25": "2026-12-25T21:31:31.591259+00:00",
-    "051426d96cd6faddbe5034c9b1cb77a62f7a707634933caf312d7fa0f4ed5a98": "2026-12-25T21:31:31.591259+00:00",
-    "8c5d4510d24b463cc3445009de45bdb9a6a755bbcbb01e87e6ed8a25ec0b7d8c": "2026-12-25T21:31:31.591259+00:00",
-    "07b4ac376caf078ef5a9b2423672f00525df9f3d52032799e4538346059cbdb5": "2026-12-25T21:31:31.591259+00:00",
-    "a53af3990ccdf4bb2dde91d5e60a22dd64d76c07c6a1cf56b0fbcb82402c3ac8": "2026-12-25T21:31:31.591259+00:00",
-    "4723c541a6087ed809c7a1b6bc3dc6b6b279b2f962b2eacbaa092dafb5ed54a6": "2026-12-25T21:31:31.591259+00:00",
-    "8f30bff051511ab4be8f8d1ee89bc46d8eca7efb69b6c622e8f329773d359a2b": "2026-12-25T21:31:31.591259+00:00",
-    "8ca4e39450cf1a82989b494c1d828bc3cffab73a4693525b105e04cce6b8a3a0": "2026-12-25T21:31:31.591259+00:00",
-    "8d9b86b4572b80474feac4a9ef800a1733dd2ce40cfbbce2a1339d37bf9fda3a": "2026-12-25T21:31:31.591259+00:00",
-    "f0fa4740d5d2f672dba76ab4cc07fe601d82db7b93d4025b532cc820bf2b32be": "2026-12-25T21:31:31.591259+00:00",
-    "1acfb2a9831c80c394b2ef6c5d78384c381f401c4c2be0aa3805fd2916bf5e96": "2026-12-25T21:31:31.591259+00:00",
-    "315d9726d6fd3376058a207e746319c00f7a53e641ca8b29dd2943926f837a2d": "2026-12-25T21:31:31.591259+00:00",
-    "0c3739a9e0394e9d7e5f9be20a7f2317723a78423c265f11efdf4d0dbdee3006": "2026-12-25T21:31:31.591259+00:00",
-    "fe03cd2f197e0a0c5def1e6f1b2b57ef866def3d7969b4dc1397d42c01721e69": "2026-12-25T21:31:31.591259+00:00",
-    "f895af55b49f2aaa64704a4faf9d635d9a412e28254e417e13d7a06b0ac32422": "2026-12-25T21:31:31.591259+00:00",
-    "a6d6608eba0880764a88f33be886a26b127bc9ee2a19770efdc5be0f4344b773": "2026-12-25T21:31:31.591259+00:00",
-    "05be73cfca8d10907951c13e84094c3469340fdd6ff277218e7cc00aa6f17958": "2026-12-25T21:31:31.591259+00:00",
-    "efdfc004e1baa6c7b1d0f2ef06711b2ee8e2fbbb549355b852b5fe7fa6f89a6a": "2026-12-25T21:31:31.591259+00:00",
-    "2180a04c05b79f6d7afcd920f7cadee75e31ff6e75b479eff3d427500fe01577": "2026-12-25T21:31:31.591259+00:00",
-    "6791bffece9e3a66a6f638bb8ab78f58a053ae56021b69f79114826e6a32f5b4": "2026-12-25T21:31:31.591259+00:00",
-    "fe654ca6a3f00f178530b6dd84420c1a49a95fba10343e5b7ded57891db1c43f": "2026-12-25T21:31:31.591259+00:00",
-    "e49c37d2cd88720c75677f4bc95e678d9292ea65121aa4312e4df942bbcf0d60": "2026-12-25T21:31:31.591259+00:00",
-    "6ff4148e64e79e7de616343a92c277f3cb1342d8aa844e6bc3072940d73e6f98": "2026-12-25T21:31:31.591259+00:00",
-    "9bcb924717bd0367bb42da3078e9ae17f7441d4ea6df8b34ee126c4dfee6194f": "2026-12-25T21:31:31.591259+00:00",
-    "52c3a1aa47f9262471e5b678eba80e694b6aabc36213b9c761555229ba31867d": "2026-12-25T21:31:31.591259+00:00",
-    "3350da8d015b9bcc2ae67c74b001a489f99b64c66a8d6899575f17d8dc925300": "2026-12-25T21:31:31.591259+00:00",
-    "38562d3a607aa5eaaf2d8d9238606061c92c0d08a9bab1532ca9f14bc3099000": "2026-12-25T21:31:31.591259+00:00",
-    "6b61ce10c672f8e7ebd6d1166eda92e08c53b42ec0745dcbc6749c0af3b222fe": "2026-12-25T21:31:31.591259+00:00",
-    "37c8f4315a1905a91881885c7b146f0ea6cd800256cb8a5f47927c1e1d73dca7": "2026-12-25T21:31:31.591259+00:00",
-    "2e34288ca9b2b4c2141a3e192b6645dfc6a465530578e232c0bc5e54b188899f": "2026-12-25T21:31:31.591259+00:00",
-    "ec7cee028f5521d0677287c2fc8b7ac279e0f73da9827d290c2ca9654bd50ab0": "2026-12-25T21:31:31.591259+00:00",
-    "2ab8f86d463f70ad40c5b54e4dd22f00bfdf5e7f1552d9435954752cd144fc31": "2026-12-25T21:31:31.591259+00:00",
-    "9062c2d8434449a0f5414179c5d5beecb566d48ccecc5d44f225ca2342ca90a5": "2026-12-25T21:31:31.591259+00:00",
-    "755de4d2a4e630e9ad13d08d60df36a5412566b8749d3b5f90bd1c7f9594b2f0": "2026-12-25T21:31:31.591259+00:00",
-    "88d29fefb383f9a60a8158d7ff71b6fd330b4da3c6de9f63066487bcb749c7e1": "2026-12-25T21:31:31.591259+00:00",
-    "bebdfa752a1ccad63a60bd07ec5a2cb90b0b4d28e6ac62daa6fd5e624a906f54": "2026-12-25T21:31:31.591259+00:00",
-    "3fbc3c7fd791ace3cc923c078b8af18314d38fd572cc9186a38c6d7becaf0338": "2026-12-25T21:31:31.591259+00:00",
-    "80d1339e777780613cfaf7586e4b56bb8573ab9e2b973176675eb169f74b4849": "2026-12-25T21:31:31.591259+00:00",
-    "b70067dc342a671ab1db4d959c03e883cf505795bdbb3e154c8f4748b35bceeb": "2026-12-25T21:31:31.591259+00:00",
-    "f0077b5d8d35359f94c39a2c25db321c805cc6c745295d5a3f19f5e157d447d7": "2026-12-25T21:31:31.591259+00:00",
-    "3ce57abc7b26ec6d787b095ed52044ebb9c1a59eeb8b96f79b889d180610b36b": "2026-12-25T21:31:31.591259+00:00",
-    "c20c8b473ff80dea664c3dfa05543b84e062f7d4fe487b0bbbac5485ff8585c2": "2026-12-25T21:31:31.591259+00:00",
-    "e9e03ad2e9fd45af74508feeb35796aa52c7bb0fac03f052c6dcaea0e1047a19": "2026-12-25T21:31:31.591259+00:00",
-    "89fc04a11d499643688cbc4085d49cd6c70d504bce52f2421662a3aff552fd9b": "2026-12-25T21:31:31.591259+00:00",
-    "d3b7291907f9a538fc8c4fcf4b713320ea3516937ff829a2c9f29bd2d01930fc": "2026-12-25T21:31:31.591259+00:00",
-    "fd297f1da496a39dda96198a9bc0d953f0b912cc8a5a752ad033e35c66f5ec03": "2026-12-25T21:31:31.591259+00:00",
-    "438a1135509a5c89cf10554ac6d7f9175aa081d3bc5023da71ff911696ec17bd": "2026-12-25T21:31:31.591259+00:00",
-    "e1e8bebec810ab2bbbeec154c80445c3fe17f9ab035bf4b1a6c07ef38da8bebd": "2026-12-25T21:31:31.591259+00:00",
-    "1fae328668bdc600a5149853008640a5b9739b4901a33da0e23a6ae0dcbf4f89": "2026-12-25T21:31:31.591259+00:00",
-    "9d6a6101821bafd7348d63baf402526b172788e71e3c882dd69735a7c765c4c6": "2026-12-25T21:31:31.591259+00:00",
-    "f698f63f8b205262e6f679ccf1e11be3970cbb30b540a2766262815f68dc8918": "2026-12-25T21:31:31.591259+00:00",
-    "d59cdf62bb0d9a90f7aacb9702a4777ebdb255762e3d82f286b1ecbf3dae7521": "2026-12-25T21:31:31.591259+00:00",
-    "1eba5ed3c48171cf11f844334c414c78c483c7933fb53bbb3f76373177643cc1": "2026-12-25T21:31:31.591259+00:00",
-    "0f58f0e13e89df7c1f43e16f1bf027b5056c5891526e7d7844da8d4d8907a164": "2026-12-25T21:31:31.591259+00:00",
-    "1494cfab3a66ef8975be2debb517f6195422b23fe47aa59436487b228f4f5fb0": "2026-12-25T21:31:31.591259+00:00",
-    "cfdc03532c917760c1542b3b67b32e8f4be75154fc74cc9106b06976da9e4bee": "2026-12-25T21:31:31.591259+00:00",
-    "ac500cdd689f165680a3c1685e9bc396fca45b38cdb16dcef206e996b50d3187": "2026-12-25T21:31:31.591259+00:00",
-    "bd55c47c6f6655049e3d9d3d83d248c992bf8c0e64910d0bffb8a34b3a236242": "2026-12-25T21:31:31.591259+00:00",
-    "bcea2b43beb4659e7faaf95ebed1e21a386091906a6dcf8dec2f1aaf735382ca": "2026-12-25T21:31:31.591259+00:00",
-    "aa2d8880130930c8112766ccdaecd5a636db50b57e8cc424da7def4b32c9984d": "2026-12-25T21:31:31.591259+00:00",
-    "35bb098ffc91a39b96c9b23b52b5e1f830298a51cfbdb36a794c39b7bb4662b2": "2026-12-25T21:31:31.591259+00:00",
-    "2449c091f3a9086448e24b91615799aaa058cda626e1e6a15ba2a2022c64f668": "2026-12-25T21:31:31.591259+00:00",
-    "9dd989f09e2cebc4417b388779f9de825b87ea5b3355292e15bd8c77e41d7409": "2026-12-25T21:31:31.591259+00:00",
-    "011f27272187eaf4ec8abca61e0bdfe92accaacda6c1c2a303bc1dc32b7bbedd": "2026-12-25T21:31:31.591259+00:00",
-    "8fafef6a83ca198bf6ef65396ed2fe1398d3d028f1111fc7128dd4d45e59d2a7": "2026-12-25T21:31:31.591259+00:00",
-    "d90f9fe93262d3ff3e6f87bdeda118b65c3ad2821071343a87c3916ae796df48": "2026-12-25T21:31:31.591259+00:00",
-    "cc471451eaf5f61187779711922e2ad31d23db2c906030b1187c763b8601b748": "2026-12-25T21:31:31.591259+00:00",
-    "1efac88d63fe650fef3267cbe9705f8b5605faf3850f568cbe1e2f13372bd496": "2026-12-25T21:31:31.591259+00:00",
-    "b522312ca5a672c65ed4875d786647fe3da01185f46a3a33805b247c574b1323": "2026-12-25T21:31:31.591259+00:00",
-    "71895f81bfe8bfc82df03d93d7bb85adcbafb6e1557192ecb62b1458ca539062": "2026-12-25T21:31:31.591259+00:00",
-    "ecbd0ebb86bb6db1ed8728f703aec86c97f8d3c9fd7ef7c949133e6a8f6163ab": "2026-12-25T21:31:31.591259+00:00",
-    "1ac81e37608d07eefd2cd610251ead081a5230b6c0b81345744ac2245ca01b4d": "2026-12-25T21:31:31.591259+00:00",
-    "6df20b9609b73ea965240adaa534cce5755812394f6f00376c2cf9b1efc3856a": "2026-12-25T21:31:31.591259+00:00",
-    "96a958bb749c0b889bd7c2b545343bafa0426d58f6d84cd4a89d335d483e4447": "2026-12-25T21:31:31.591259+00:00",
-    "013f0165f7717ade68b3f2e8df622611ab850648fcf3a576a874b930da7a558a": "2026-12-25T21:31:31.591259+00:00",
-    "0a4c75189579f4aa0237c9b48002e472212de3a5115d1ba6fa5d5bf3f24745db": "2026-12-25T21:31:31.591259+00:00",
-    "f9aee1685c999bde71ecf42680400c0d8358c966f1c14e9bf7af96e737329029": "2026-12-25T21:31:31.591259+00:00",
-    "af1e2391aafca3746b840f10d6d3440a3cbf0d3d1ac287544b4280f133d80caa": "2026-12-25T21:31:31.591259+00:00",
-    "88e6ad0d43bee77e0e4c172d52fd5181667d4b38b1af65fa899fdf8b1ad6104e": "2026-12-25T21:31:31.591259+00:00",
-    "99abd029797a99ae588b77a0b39bedf133c6b7b35dfc8ac34209dd5b14a18773": "2026-12-25T21:31:31.591259+00:00",
-    "1a129464ca6a596bab0974bca5e522c7d855c7525d823fa160ec8306d9dcfbd5": "2026-12-25T21:31:31.591259+00:00",
-    "2f6ed6f8ec754a9e818bee80c188c4614008fc356eb7cab3ae2777bb16861ca1": "2026-12-25T21:31:31.591259+00:00",
-    "9f548ec790ddf85736c4d5ff2334d5923ccad1565a13af35aead86ccefd8724f": "2026-12-25T21:31:31.591259+00:00",
-    "6464d3747e9b1e370a96a7409eb280da50bd2a4a489fd0fa5387abe52bc2e71b": "2026-12-25T21:31:31.591259+00:00",
-    "1d246c36799bae9390a4dbeb30f235d96489dde94f3862f211daaf328c1760ef": "2026-12-25T21:31:31.591259+00:00",
-    "174b097df110fee89589177fd606e97386ce5d20e839c2e5a4e227ecf5ea47f7": "2026-12-25T21:31:31.591259+00:00",
     "0f964e5d00cc43d7c7d9822570aeecb10cc02b185732c4f8d0edd0f080df8232": "2026-12-26T02:35:45.952246+00:00",
     "3b5e3c2a4a0d57a5ae65fcc52aaff5e37cf92a1a849e4d6a7e3b62388501b139": "2026-12-26T02:35:45.952246+00:00",
     "7d5d18ad3d55395b33be7193b4736c1eb051cb752066608cc8cd501e2b819b6a": "2026-12-26T02:35:45.952246+00:00",
@@ -8246,6 +7785,251 @@
     "ce0931f99ebc5c31a4bf77d76214c16951500d39817a514301508c38e64cb644": "2026-12-27T19:04:49.469367+00:00",
     "2f3bd85fe51d0534f52f8e314dd019ea03eea769c7221759717f5c8b36eda64f": "2026-12-27T19:04:49.469367+00:00",
     "e9c6b365c09cc8ce168bde2b89d355243b2cfa3c700bb9a70dd4a6a11b0df122": "2026-12-27T19:04:49.469367+00:00",
-    "53225dbd6887d65657fa9b36b7cc6ec950c2a546155ce8fc15ea5e72532503eb": "2026-12-27T19:04:49.469367+00:00"
+    "53225dbd6887d65657fa9b36b7cc6ec950c2a546155ce8fc15ea5e72532503eb": "2026-12-27T19:04:49.469367+00:00",
+    "f8bc4b1cb7af83248451808eac16ab8985673d812de8ee05eed83c12beb68013": "2026-12-28T00:11:48.116233+00:00",
+    "7a4399944e553ea0e47e52b4840ff3a451680c9f89e0c6b7eab7daf1d059b5ac": "2026-12-28T00:11:48.116233+00:00",
+    "ddcc09e976e6e9db1234e358193cd8c14f1807ba181da09fe3b04b2f9b5e18bc": "2026-12-28T00:11:48.116233+00:00",
+    "02a2175d2ed51994bf77a5fd800584c5cc06ca8d7278920245368f666fa9c736": "2026-12-28T00:11:48.116233+00:00",
+    "a9651467e32002f9d8e07b424ffdfa620a5ffff78c93cc252512543cc7317454": "2026-12-28T00:11:48.116233+00:00",
+    "25dc3ae1711e5119fcb96ac1c90c28081f479e4a4ea7cdc38ba41c5b230109e1": "2026-12-28T00:11:48.116233+00:00",
+    "8b19e37c874dea9a1e6220590f45a5651b92f1aed51f325c74b7d65889fb12c1": "2026-12-28T00:11:48.116233+00:00",
+    "83ee15018a78940985fcdb736488d45e8fc57e841cd8c740c7d0d9e4d332c83f": "2026-12-28T00:11:48.116233+00:00",
+    "b1f11264e53404ef7813537ce268c383a8b9520dbafb91df0823321bd6dacbf8": "2026-12-28T00:11:48.116233+00:00",
+    "3890b4cc9ac31a605f8135e0059cc408a50d8c4b6c1fbebb249c1781e5a45b11": "2026-12-28T00:11:48.116233+00:00",
+    "b5de0999df807e33d9038820630a27bdf53e4d51f8d7dfc90f801c209d73401d": "2026-12-28T00:11:48.116233+00:00",
+    "07f5e39a2469b9c89ff8f259ac9036388345ae9eb25d1e6f359c1b088276656c": "2026-12-28T00:11:48.116233+00:00",
+    "58c0ee1b4d5949042e67b6a326f7758cda48afbb09f0b2fd5b6632f7dd029389": "2026-12-28T00:11:48.116233+00:00",
+    "5d1e146e476dc1f3ce85ab112af811695ba20731d7edfb318c4905c9e4676c1b": "2026-12-28T00:11:48.116233+00:00",
+    "41a707c1aafb02bf050f0110793a226773154bf3617c4b7c9ad1e14aa310405d": "2026-12-28T00:11:48.116233+00:00",
+    "e7f5f0797e87bda801d6aef7047cdc6a2457df69e0ef7472a4e65dd093a01ea6": "2026-12-28T00:11:48.116233+00:00",
+    "3301870e1dc5ad2f44968e30f9f75b94fdb00c476d8d0482a857283119fb869c": "2026-12-28T00:11:48.116233+00:00",
+    "d116f3b46c803f55527be5ef9fccba53f84d7509d51595d5b6aa13e25578a4bb": "2026-12-28T00:11:48.116233+00:00",
+    "6eda11daf09fe0202d22450f642b8fa920331f37affad94fb4d96ecf49e17e0f": "2026-12-28T00:11:48.116233+00:00",
+    "9a41b1a497c9de028a2ded35b8b3d7e55f4b7226ee9d3e2179ff86ef45de51f7": "2026-12-28T00:11:48.116233+00:00",
+    "4e39e6b3c7c62400dd8e5680206ee9e86f48e3e2685b038cb099cb3f962a512d": "2026-12-28T00:11:48.116233+00:00",
+    "1cd6bf9301489026083d6b71a1722b2a4aca4895771f191927da4de244a2e174": "2026-12-28T00:11:48.116233+00:00",
+    "0926d3c5204fad330be3a5d58dcc70699e9f7455cc0fe3b314c46ccb6d7be67a": "2026-12-28T00:11:48.116233+00:00",
+    "5dc868f08d99464d01e6ba7fd1b84dd71c3b73efb63c281dd12214a61b81d4df": "2026-12-28T00:11:48.116233+00:00",
+    "04d4d0053b5ff405d379abcc7653a23400394427d371462ac8b1ff9107881794": "2026-12-28T00:11:48.116233+00:00",
+    "9a003b0cf7bb82d97e17652bac0fe38567b7e72d7a65235f12227de32c931110": "2026-12-28T00:11:48.116233+00:00",
+    "f6d283008079443126b950dc23eac8128cd6a5324b56999d3366d925685e6bfb": "2026-12-28T00:11:48.116233+00:00",
+    "176aee53aecb7743b10fd21b3db6f1f9913ea97784d39547ddbf67656fb8186b": "2026-12-28T00:11:48.116233+00:00",
+    "bccf0c339c9de42174294748edf29ce1bcac9701916068652c5c9471797f2c39": "2026-12-28T00:11:48.116233+00:00",
+    "3d1c72b1650249ac1f1e271a711c9e15b4383ab4ef118ca6463b5dfd0c29d2b7": "2026-12-28T00:11:48.116233+00:00",
+    "50273790b6ef472e7f298b0ee146a2e6b54a3b079762d7ddfa9f66e78f1facbe": "2026-12-28T00:11:48.116233+00:00",
+    "8528519806438050a7c9edd210da614e364fd1a7eec7e95cf059e97712de3bf9": "2026-12-28T00:11:48.116233+00:00",
+    "946191b199d60b8f265bf6afe25d9e243cbe92b539a47cdf205f69d319297daf": "2026-12-28T00:11:48.116233+00:00",
+    "8bb418c4e3fbe294be18715b81cfda69e8278297d82e32075c49bd96cea896b9": "2026-12-28T00:11:48.116233+00:00",
+    "6ef1d02754b2acd152e9d9dec75ebf6092c0d2988cb1779269e486a5767c9306": "2026-12-28T00:11:48.116233+00:00",
+    "c033d353be097f824c4f1ef580565c21bd27ab9f01e24a412e28d19ddce6dc37": "2026-12-28T00:11:48.116233+00:00",
+    "cbdf78177e1c44055abd755442d8d1595da63d58f8fef23de29ff907ba7778b7": "2026-12-28T00:11:48.116233+00:00",
+    "2b157f083564144311e22fa33f3061ff1a175cd7a55d709378be9e2f62163c24": "2026-12-28T00:11:48.116233+00:00",
+    "e7d4174b4b0c6ea0828bc2c13cb38226148a86979549a799cfcdc6de4ed781c1": "2026-12-28T00:11:48.116233+00:00",
+    "6d1b2415bb02faf1bf0b34fd6f07a480d0cf422fccb81c911dd87a6cfd11c83f": "2026-12-28T00:11:48.116233+00:00",
+    "dbdbf9dde0d6a9c96965257b9d536dfc61c24f1c3af20d74c797ffdc91dd5ba4": "2026-12-28T00:11:48.116233+00:00",
+    "c9a8e696ac042bfeb6389454bf0eb8a610d0a3494f82bca2599c57d5ba1a979a": "2026-12-28T00:11:48.116233+00:00",
+    "c51af60ffd32826b94e251713441d5b46432321a862cdad6b256bbace3e13c74": "2026-12-28T00:11:48.116233+00:00",
+    "bf5fbbb8223fd353670c4da3cbfaa0f1b03e7e77393649c956f438bde4eb92dd": "2026-12-28T00:11:48.116233+00:00",
+    "4158d9e64b11de3426c4c12258341aa24e709b6d708eaa4681681d6e65678b75": "2026-12-28T00:11:48.116233+00:00",
+    "b7b58178a4b41d32d4ffd0e38b7b3f2f67d33212b8d05ae679ada9c2f06ed84c": "2026-12-28T00:11:48.116233+00:00",
+    "c0d8f41f5c529385b7355dac958e20380166d1ea44f1d6ce87f05bc09f24c679": "2026-12-28T00:11:48.116233+00:00",
+    "97adfadffddd636503f727c3a8f8c16f68aa4a60a2db55c42914cafa0c458242": "2026-12-28T00:11:48.116233+00:00",
+    "36f9700fa793ef9503c0a498ae438c350cda311f2869f8fb0b35934301313fd9": "2026-12-28T00:11:48.116233+00:00",
+    "7a1f69275010f9bf881b3b01461b2ade7062e6e9314aa20f23ebe0cc468d8b47": "2026-12-28T00:11:48.116233+00:00",
+    "4c42bf1f99f93d802e340aecd0e6007f4dff92cdb9a3541f79231f41ebc93b04": "2026-12-28T00:11:48.116233+00:00",
+    "e41330126ab1b927f1818a74677ab2ef2e2147724134d319767ac40fad58f84c": "2026-12-28T00:11:48.116233+00:00",
+    "bc42a855b7876a5cbcd6a450b79eb6a5c637677c620f4802450db916d6ec1a0e": "2026-12-28T00:11:48.116233+00:00",
+    "c2f34d5996d3b3ac97c395ad2b2e3d172ba90db2df93157c2f0685117a52a69d": "2026-12-28T00:11:48.116233+00:00",
+    "227d41e970af2d018741663e2d56a51babf5e072c2eb2da7c22bb133995f82ea": "2026-12-28T00:11:48.116233+00:00",
+    "687a2d4af42fecc994f3fb9a1de38d8e7b1333cd1ee9d06d7831eadcf6a7f8aa": "2026-12-28T00:11:48.116233+00:00",
+    "dfea16e0228694e4f8521b173082b29ca471ea549f35966242b091b27055dbb6": "2026-12-28T00:11:48.116233+00:00",
+    "5287518b864b6832ae1e70805a0fe1955eebe82e6f2952f590e774114f01dcf9": "2026-12-28T00:11:48.116233+00:00",
+    "4eee1a1571d0c8a5f117d763a758c860d77d2dd53d4200402f943381ebc093ad": "2026-12-28T00:11:48.116233+00:00",
+    "500acfd71871e6ef7e9184296d9da7d5fd1a52d8066a270d765555d7d4641f43": "2026-12-28T00:11:48.116233+00:00",
+    "b965a42d6103ba572a2d666a36b2bd48a497150bf90cdb468118585c3a2d2b26": "2026-12-28T00:11:48.116233+00:00",
+    "3df27fdb1e89c9b494be5c8fb75f950119e061f56a46167a3bbae4e6a11464a1": "2026-12-28T00:11:48.116233+00:00",
+    "08e02d8d3c5cf5bebc1c650fe01d235da0b7b084ca44ddb77adcb80efe36d488": "2026-12-28T00:11:48.116233+00:00",
+    "34cd695c0790a92e255395beb3d03b53c23ce6aeb8eb6ba1f731be6f23bea979": "2026-12-28T00:11:48.116233+00:00",
+    "06e9d70e1b23eeba08179eeddb95173076b08a8ef8f62e572efad67430f65024": "2026-12-28T00:11:48.116233+00:00",
+    "af61161c327b504100b0d8e103e0f2faeef7007bfc6866791c420e7be065f0a3": "2026-12-28T00:11:48.116233+00:00",
+    "1467ab650d3cb309c83c73748ec95fbb1eb856b69040c62ff09e4060ce208f9f": "2026-12-28T00:11:48.116233+00:00",
+    "1f9e78657dc8a2b61568828a0e620260ff00fce2093ffbc754ede75eed5c341c": "2026-12-28T00:11:48.116233+00:00",
+    "eaa36a2d94d6753f664a70d9f9e750946707b4c6f808e66a59a01c21bf46ca03": "2026-12-28T00:11:48.116233+00:00",
+    "1388528ef3db160143a2689336f82d3fb453d3647288bbede3de1739559e42b3": "2026-12-28T00:11:48.116233+00:00",
+    "941bb2e58a2b91e0f44af805b7edbaac726a8918bb181c8d3129b80f6b8d3151": "2026-12-28T00:11:48.116233+00:00",
+    "0e90b429083c0d191a57ec203fb9c70de5e43a15a9399312428bf5efb35746f8": "2026-12-28T00:11:48.116233+00:00",
+    "18498732c97cbba62ea603a699df1bd02eaad13990d621f9cee040e678478137": "2026-12-28T00:11:48.116233+00:00",
+    "f6b5063336494307d435d6df8b07e3d4b269aa9a642606a972ed112d7c5ec7a6": "2026-12-28T00:11:48.116233+00:00",
+    "1c06a6829ff03385a842d0c2498aa9225f00c6962f282513ce375ce445727c8a": "2026-12-28T00:11:48.116233+00:00",
+    "d828bd89602e7e57e4b7052883418e6ab96042adfcae00d89f491fedb473e158": "2026-12-28T00:11:48.116233+00:00",
+    "400c03946487a8cfff2ce86e0753945fe5311950f519c1551fce279b68e36bdb": "2026-12-28T00:11:48.116233+00:00",
+    "025794744534f07af63328a8111a03c5a9c66d8a46acbf69ff3f20cb6a251ca0": "2026-12-28T00:11:48.116233+00:00",
+    "8d2e02143cfcb55a594b18e9517cccb8ba3afd7ab1014e6102de21511d89c699": "2026-12-28T00:11:48.116233+00:00",
+    "f5aa82bf069f6f5f4d5effe28e707786ca41531128e3cbcb4d959ad46528f913": "2026-12-28T00:11:48.116233+00:00",
+    "3132fdd8847808326fc42e550f15dc96519001e1b50a7de8f170fe0ead8760b7": "2026-12-28T00:11:48.116233+00:00",
+    "2694b65de2d3c2dc1a3973d2d260e9cd7de5adeb729b1e6aebf403e398c9692a": "2026-12-28T00:11:48.116233+00:00",
+    "9cfa1469685b0636c8975111f80ecf037499faf87f9d79d932f9cab6011fd7cb": "2026-12-28T00:11:48.116233+00:00",
+    "1d3887b24f90e6464e89461d876d88d919a6325d31a1a6181fcb84fb7d43d03a": "2026-12-28T00:11:48.116233+00:00",
+    "a1254a65544b25d72f9bbb2a7f430b0a9b52e070a59fc3c45e21bf20db5b08dd": "2026-12-28T00:11:48.116233+00:00",
+    "93de61521e3a7da86d00a5779e8479109b033d7490302cac9373ca4018c19cfe": "2026-12-28T00:11:48.116233+00:00",
+    "da7784f86ca473b14b7094bc4b7cb93c345dbf5838a9b059b9a80195d8bd3327": "2026-12-28T00:11:48.116233+00:00",
+    "436def618edba213aa65d92c8ce1356b36adab0e03682c94d58d4838a0d6d861": "2026-12-28T00:11:48.116233+00:00",
+    "dafdb6df8cb0eae0b92c31f1763567ffd39eaa8ee88653f7736ed1ae590b2e67": "2026-12-28T00:11:48.116233+00:00",
+    "5849b3e6ac1922db8e384fe15328daa2a8d2e0a837a880828de0258427e61139": "2026-12-28T00:11:48.116233+00:00",
+    "4d9d39d2306abf8af86d0ee257cbd93f6025c224975b3eaa9a7da68fe82b10f2": "2026-12-28T00:11:48.116233+00:00",
+    "428ecb5470e349098f1dede360c958faf93d59598aee7e5b314a13f7df91007b": "2026-12-28T00:11:48.116233+00:00",
+    "d3244fb9163217bf096be23bd1983a6d22dd3cd655fd40d8772cdb11eedd6c9e": "2026-12-28T00:11:48.116233+00:00",
+    "e1ee7ab0af67d146a4264599da55ba6ed394f836e6d27bd107a937595dffdbf4": "2026-12-28T00:11:48.116233+00:00",
+    "dab28be225ab870b5f20780a495539745c99922a4c281ff8cd57910cd3ca3dbf": "2026-12-28T00:11:48.116233+00:00",
+    "b2b0c2d332cc68aef34774dd68083f1cb8999b8f56b1d732dd64f29740730c19": "2026-12-28T00:11:48.116233+00:00",
+    "0fddc8de1b15b24ecb924393d221efd1126ffe892279e3a9471a0919d7185ed9": "2026-12-28T00:11:48.116233+00:00",
+    "3b2817dca2268e0c007da32278884df6013913f604b5c82c5ea80e7fc0cd4836": "2026-12-28T00:11:48.116233+00:00",
+    "3f40c4dc921bdc6d0a9e130cbf3e6ab5c6e582ce446609403377c639b08d3cfa": "2026-12-28T00:11:48.116233+00:00",
+    "4e5fbaeac09ed4e737cb5136f22cfe85de6f94c78a5401d46da09b5b5184e492": "2026-12-28T00:11:48.116233+00:00",
+    "92ddb98179c0474c7b2cf0f3aa081bf35cad4cb980f0ac7f5d9a9aea0c4223da": "2026-12-28T00:11:48.116233+00:00",
+    "e7a8eadec7cf536665745ea8edb6e87596a9bfeb760acc3a3605088111db89ae": "2026-12-28T00:11:48.116233+00:00",
+    "03d6da0c81af6f20d6595f19f485c8004c1b5fabf45c08ba02964c811e84fc63": "2026-12-28T00:11:48.116233+00:00",
+    "0bb3eb21b0f19e70fc352b83790e37fea51b6cdc7509cb2c87a2fe8879a7fdb3": "2026-12-28T00:11:48.116233+00:00",
+    "9d6fbbce0bb582befbafe3fbf495e4dba1282fe606d80b9e4d5bc8358c5a29f6": "2026-12-28T00:11:48.116233+00:00",
+    "02226151ff065240d0332b84c9ffcb32b88a42ed1f64df3ec5818b3d33374642": "2026-12-28T00:11:48.116233+00:00",
+    "d1efcf92640b84f4740121655558d7af0b6f2dc3ec7ac3b017085ca2b63bd6d3": "2026-12-28T00:11:48.116233+00:00",
+    "d0c42f813f63d326081246d54ef2eeb649b0f35fd04a9f72cea76b3d8fde5c32": "2026-12-28T00:11:48.116233+00:00",
+    "55b7a343d20acc3f3f5851d081349023b8f21dc16ccd94a1544c438ceced3c6c": "2026-12-28T00:11:48.116233+00:00",
+    "b0ff349021ccb77421aa614c13bc9146eedd84afff06244cc82c397db40a6465": "2026-12-28T00:11:48.116233+00:00",
+    "18694b6a79e773c104ba5393be4f3811b916b61497206da18a7b81a2b0675574": "2026-12-28T00:11:48.116233+00:00",
+    "d89eed663748312f9cc228dff885c9f757649611140d057050fdb9381bbe3b65": "2026-12-28T00:11:48.116233+00:00",
+    "2f5c3b213c4d6448d2babafcb88c784f7214040bef765238f061f4334ed7f6ec": "2026-12-28T00:11:48.116233+00:00",
+    "cff0f36b525191e0d55151e2bddd42c2273348f14c221a422802330aa45822cb": "2026-12-28T00:11:48.116233+00:00",
+    "c284b6e1283bc8a6a076191bec929ac04ea6ceba7b7218933ecf95e38d710e62": "2026-12-28T00:11:48.116233+00:00",
+    "2c0921928957b4996661b638535b34dcc6b0d5d51ff683869f1eb6c38dcced74": "2026-12-28T00:11:48.116233+00:00",
+    "bbfddaebc2fa6aefe51b90188403ade378669c911e63b15025ea88e7894fd07c": "2026-12-28T00:11:48.116233+00:00",
+    "e92ec839651eee370cb24360dfb9df4faff1d11d5cb55b319c9c4245aa61c290": "2026-12-28T00:11:48.116233+00:00",
+    "5019cbe1e158bfbd3d3f0ba09a37cfc68f4bff340514548a52446e8695bb605d": "2026-12-28T00:11:48.116233+00:00",
+    "beb7f1cedbbaf38438ecbaec5462f12a7596fca18d891c16f8fdb641bf390367": "2026-12-28T00:11:48.116233+00:00",
+    "e1af35d500b1ce90f8594ef41795cc1d496b61fb37227bcbe77680ce8218b3d1": "2026-12-28T00:11:48.116233+00:00",
+    "6739c90a6b799e7bc145e15061af209c9b9db78b83ac1511e62b329eb90e6f3d": "2026-12-28T00:11:48.116233+00:00",
+    "a5bafa21d9bd0af1c0d8af876b63e2f3944eb394a5b23f5a39beaa3784c1d539": "2026-12-28T00:11:48.116233+00:00",
+    "6725baa1cc48923f83914e0e8f01ab9ca63b02b67efceba50c593f9743f404be": "2026-12-28T00:11:48.116233+00:00",
+    "04b03c8f24a95ed56fce232503b3508da4ab63dfd6f63117a44a179313a21832": "2026-12-28T00:11:48.116233+00:00",
+    "15287e7c24ba6e9d00c85187572e7224b32e35238ee298f50fb054f7711e8bde": "2026-12-28T00:11:48.116233+00:00",
+    "76265fb35e0368e0caf70aeee8ac64ddfdd677fe4d4af01b486f4be42df1a693": "2026-12-28T00:11:48.116233+00:00",
+    "a6302c2ebf948460b0b5ff10182db67378809604a7300438183a2115ec86b75b": "2026-12-28T00:11:48.116233+00:00",
+    "435fe540dd795d5a23293c55dde73b4dfe45777a4fba244c0ab89920e83c220d": "2026-12-28T00:11:48.116233+00:00",
+    "e96d1d1a1262ca2f41c37796ad957b3a25a4c10c92c1c2290244f4ce4c2059b1": "2026-12-28T00:11:48.116233+00:00",
+    "041766ae92b33a3f1e2e00afc6d960133786c53e94ce508c5d0ef7a7a09c367a": "2026-12-28T00:11:48.116233+00:00",
+    "da88f5abf9cb202b21e94e122cdc41beb27e2d97aa2bb538cfaf260e63e2cb21": "2026-12-28T00:11:48.116233+00:00",
+    "39f19a7168927be6922af646f35b3935ae7c35b14b65a6d640210c54716a7d89": "2026-12-28T00:11:48.116233+00:00",
+    "46913bd16cd877b784515d2ef8c14a638fedd2861bd636e0a1b3a0f00e00e5b7": "2026-12-28T00:11:48.116233+00:00",
+    "4a61abc75f1a739bc9be7f5f8ca7f40421dc39603868567d967f96301d662108": "2026-12-28T00:11:48.116233+00:00",
+    "344c495c6679fbbe9e1cab001238e985674045ecc7cc74e710f3d1c608f44d83": "2026-12-28T00:11:48.116233+00:00",
+    "84faae86216a2160719a15a6c878d02031d8a05db03488a25149433eb82d3694": "2026-12-28T00:11:48.116233+00:00",
+    "4d452f62cf08fb69f6b294f9a7503f484256d7c7316da37d8c62ca1346d63fb5": "2026-12-28T00:11:48.116233+00:00",
+    "75552403b9e795d8b4973ed28d1fafaa48c3ae825dda678c08e0140439c7cd1b": "2026-12-28T00:11:48.116233+00:00",
+    "73c8284fd9ddf6f0ec2074bf963c1dc0e1800474718b97ec37bf5a69c932740f": "2026-12-28T00:11:48.116233+00:00",
+    "1fe59933e79f13e97e7a0452385da4926c7a30943ae64569c6f8f97cf1a6df61": "2026-12-28T00:11:48.116233+00:00",
+    "bfc3a30261d2ff8630cc60020ec571cfb9deaaa8696e249f4e3b5321ed61d3c9": "2026-12-28T00:11:48.116233+00:00",
+    "8cea770f74c8b950399a16154888941054a25404fe790e58074e42c2ca812475": "2026-12-28T00:11:48.116233+00:00",
+    "a3a42147efb59c92b7db6e5e4d62a4367fd9ef65427c725ec2e4fb88c0656e64": "2026-12-28T00:11:48.116233+00:00",
+    "018ef2fe6d020828d86d441073d6b6e24034a3a5f0b3426d919495ee935f03df": "2026-12-28T00:11:48.116233+00:00",
+    "833b933bf6a6e0686f9441db712284595dd6d069f0a37a145b3d1c0359e9b8c3": "2026-12-28T00:11:48.116233+00:00",
+    "25c062784e00715792720d89bdab0261c7299bde187de9a5e0fb815ce595c514": "2026-12-28T00:11:48.116233+00:00",
+    "1a17d20960594a7952932406dbf5dda56e72aece6c75984b9a10d58105cf0989": "2026-12-28T00:11:48.116233+00:00",
+    "205c8d5218abb8e297c02e4cd0a5562033c06c0eca0142a515eb7eb5471f3d94": "2026-12-28T00:11:48.116233+00:00",
+    "b0fba5b26698303ab7ab92654416021effc7adc076496d94396b9b9cca6aed71": "2026-12-28T00:11:48.116233+00:00",
+    "f91ed4bd8f6e604f8f3611755bda99f532ae05e90d04b0b3afc8ef9982739940": "2026-12-28T00:11:48.116233+00:00",
+    "7cf92172674f63a6ef4498e613b91d880908690705b87908416a9d0c0191239b": "2026-12-28T00:11:48.116233+00:00",
+    "af9d35489bf206218571369b00767382e8071d3f2f49d0894bd941dadd89b2b1": "2026-12-28T00:11:48.116233+00:00",
+    "2c196f902bacf5be4b1356eb2e8b0dd7567e76e2bfdb291d0039b06b4d315435": "2026-12-28T00:11:48.116233+00:00",
+    "038f1c43ba51f5c942d8d86d9227f56b22a5ac10c6b5ccf6ea3d0ae3494c57f5": "2026-12-28T00:11:48.116233+00:00",
+    "b8f913034ea39603089123b5f05495ff71654bfece20cecfaa1be1c7d45c181f": "2026-12-28T00:11:48.116233+00:00",
+    "59dd750d32b18eda6490fbc5783502ddd8397942bd7083cf36ca02b24b198473": "2026-12-28T00:11:48.116233+00:00",
+    "9f350501a6271492e9ad2fff58066fef3d4afc6bab7652557ebaabb9c7f0f3d8": "2026-12-28T00:11:48.116233+00:00",
+    "e1889ca2a50eea02b8552d18d0a6fe737750e93f218d017d77ced97394211a12": "2026-12-28T00:11:48.116233+00:00",
+    "08a3fdd72c99658964681f9e585013bbbb10c8ebc37ae4f697b4a1847b9be38e": "2026-12-28T00:11:48.116233+00:00",
+    "4e8164c2db36fe5e06d164f4490eaa3a5445dec6bfbf600b53ac9ffc11c799da": "2026-12-28T00:11:48.116233+00:00",
+    "caa3a6859d4d782ac110381d3a4ea06ac92019f57c5d9c761608685bd36659f8": "2026-12-28T00:11:48.116233+00:00",
+    "a5efaaf83f76f68f58b1760034db4826c5887439fe90ab9bfb582798d4453b57": "2026-12-28T00:11:48.116233+00:00",
+    "196bceaf816ce15a5ccacfd58a27233570f4721419271c0f753f661f667e523d": "2026-12-28T00:11:48.116233+00:00",
+    "be791ad8c3b52630e73073c09980553c0cebaa052f2618296517efa1cb3c2cc2": "2026-12-28T00:11:48.116233+00:00",
+    "cceeb03c41e006343d84bbe5e78724e4e43454b86ed9d33355c5ba7377319fbc": "2026-12-28T00:11:48.116233+00:00",
+    "99b4c8820690a3885f351e4cfadd8e99b222d4b2a8cdd067a3f0983a6e1a65e3": "2026-12-28T00:11:48.116233+00:00",
+    "bcb58cad5abf71c3203cc268cf1cba37eab345fb85f9256e5199ba9210b7d35e": "2026-12-28T00:11:48.116233+00:00",
+    "a910367ce0e7ea937db1bfcf44250f0428b3be5a9aac928324cf4b488651249c": "2026-12-28T00:11:48.116233+00:00",
+    "57d26edb83d14e3fe0d631a9303c6de23118972fbfbd337efbb048a86755f941": "2026-12-28T00:11:48.116233+00:00",
+    "8aff312e1500a618f61e57eee704bdbef9e26a83437762110e9c15a9cecfc0df": "2026-12-28T00:11:48.116233+00:00",
+    "6d9ec9d87c873747498ea26eb46e632a0e73110661c1ff8c48496cb11e1f5611": "2026-12-28T00:11:48.116233+00:00",
+    "b81ec66cd026723a81a1b8b46d68d9f4aec04c367a8fa167a927b29b517f12bd": "2026-12-28T00:11:48.116233+00:00",
+    "a31af6401903384d6c46e4cd03b59633dde004c5cfc129e7a0f4483b2fd21f34": "2026-12-28T00:11:48.116233+00:00",
+    "9e7109c3ee91a2cd2f298a0c03175672724a56c42ef9a7d73949c3189eb09eec": "2026-12-28T00:11:48.116233+00:00",
+    "9ffe9fedad35614b29d0442838f1f0efa5c316454a0b659518e994df95187ac1": "2026-12-28T00:11:48.116233+00:00",
+    "edbd5063b42e71a9a69a929c520aac5f33a06d5a6e29e8bc350877c7732348dc": "2026-12-28T00:11:48.116233+00:00",
+    "86fa090412a6c8b85260a3a08ada4b2c8933ae1c20fbad3eeccc3a7df1c4b7f3": "2026-12-28T00:11:48.116233+00:00",
+    "dafab1c8272d0dc02798a0b0b97ec1a4376c2abb990e35ee5dfbcfcba3cd3d9a": "2026-12-28T00:11:48.116233+00:00",
+    "0307a20ca7163bc963860b0facfc1f09152a6a425b0654aa3e8cb9e06d742324": "2026-12-28T00:11:48.116233+00:00",
+    "2fd955a635e19c42106cc1b64cb6f4e8e783adc317e637a3ba12094e4746d9d2": "2026-12-28T00:11:48.116233+00:00",
+    "f6d6db6c936f556c141476ca56d04f892e6040a1de945bee16c1f9ddbf6e8699": "2026-12-28T00:11:48.116233+00:00",
+    "40411e2caed5ef54b9d96313492496fe90fe4d50b7c8d771878ea5a7ec3abc1e": "2026-12-28T00:11:48.116233+00:00",
+    "976d176768c6526f3fb4f9a7c8191f12aa7f61aece64e6a1b3f63431c53b2747": "2026-12-28T00:11:48.116233+00:00",
+    "f7d0eee26e065b0ed209dfb88a40f32ac2d986a0b35e4ff578248ae4e7aa8651": "2026-12-28T00:11:48.116233+00:00",
+    "a21bf1ac5ee62258070de14044dfe60c4c22377b38604d77d5b20da5d76ecf0e": "2026-12-28T00:11:48.116233+00:00",
+    "1f2b1b73ce74224226648368f0898fd34ad057894cc2a0e069a672700cbe86de": "2026-12-28T00:11:48.116233+00:00",
+    "efa6ff0a9e73e75c08cc145acf22145f4cea7c0be0acdc0e7c4a6c735815ad92": "2026-12-28T00:11:48.116233+00:00",
+    "058c05675f9d6737a5fd7d6a28ed9aab3d53296555aa2d5d93319a7874457813": "2026-12-28T00:11:48.116233+00:00",
+    "0bfbd52644748edf97ac5e8890ab0c7c5ebdda6d9d895147be84b3c03d0bd699": "2026-12-28T00:11:48.116233+00:00",
+    "cc054dfcc22b96e8c04bca546a371a450638712913d07be1fc95a2dc675369e0": "2026-12-28T00:11:48.116233+00:00",
+    "d3a1c38e102a128d67b7025bd8d7ffd5c6dc56160fad23a886c3c0d4dbfaf814": "2026-12-28T00:11:48.116233+00:00",
+    "8e916e2f49c4737956403f496dc3c567fc77359473bdfd79a985f12df0d3bbf9": "2026-12-28T00:11:48.116233+00:00",
+    "e0a4f74f636b2f57ef1dc12a530a89d99f3272da70424786b89eb54aff2d71f9": "2026-12-28T00:11:48.116233+00:00",
+    "21504fb069f9f382a1c13a97c069dfa4cdd6635e201cc8046a8a17408d06b9e7": "2026-12-28T00:11:48.116233+00:00",
+    "e5d77906a4c82a88690c1d61ac0f68e0c202e23b3f1f513b3f32c8edf68688a3": "2026-12-28T00:11:48.116233+00:00",
+    "4d80e6a209e1e6766fdbd0ce566ffe83270eaefd10eb116dcbf73b0f286f5a84": "2026-12-28T00:11:48.116233+00:00",
+    "578f1e46620d17e4b0a1ee31d1f448e655c9bb68045dbf159594bd54276cb4c0": "2026-12-28T00:11:48.116233+00:00",
+    "0a79d7a5cfbed55a4e434c8788acacbdaacc2e185052d0b819ef09745534580c": "2026-12-28T00:11:48.116233+00:00",
+    "0d7cf357b15dad924d5fc8a039d6786ac4c56e29ae0eea7990081d97bc3e57da": "2026-12-28T00:11:48.116233+00:00",
+    "fce0a17f92c81064d322f3f4d61d9070fb3bda4cd471c8953564ee8700586b96": "2026-12-28T00:11:48.116233+00:00",
+    "0503690d045f20fdf2d8b004c0a86361f50f6396b1e1c482a08daf8b40de4b73": "2026-12-28T00:11:48.116233+00:00",
+    "b78ee4a7e4a7020a8904c399c426668788ceeb584c804767fee4f2c60921bedd": "2026-12-28T00:11:48.116233+00:00",
+    "938d01dcd7c33658ce1457996da7337086a30031a321bde9cf9a1a14392678b1": "2026-12-28T00:11:48.116233+00:00",
+    "5609a44092f9a45d1f17be1ea9be91c8428209caaca2a33a591556934b1dcc13": "2026-12-28T00:11:48.116233+00:00",
+    "d83ffa67eeecd45bd411a143ea50122b1b0c1ea3116a8fed8673f228d73db8dc": "2026-12-28T00:11:48.116233+00:00",
+    "129c2838b89171330a2613e2ede4ccc724adb501037862f6da5b4224040ca08b": "2026-12-28T00:11:48.116233+00:00",
+    "545514b4fd4a20d28574d053d4a4ef59ca4c9cda75c5bcc3210b8993aa5d5e37": "2026-12-28T00:11:48.116233+00:00",
+    "1144c6b5fe61bc4b0d378df24cb214d80ff6cfa2c6c579f4bf831d15bea18ef5": "2026-12-28T00:11:48.116233+00:00",
+    "6036e0d206a742d1c3f4fb53c39a53327053699c5e234b8ed907638b45aff65b": "2026-12-28T00:11:48.116233+00:00",
+    "d9576c0af41c2044e3cfbc642388fed69de39ae02d0f19bb0d37bf76fd3d6130": "2026-12-28T00:11:48.116233+00:00",
+    "08bf80932dc6715c18efd75512311c7dbbde6a8d56be5c47b50fc5fa16f5e5f9": "2026-12-28T00:11:48.116233+00:00",
+    "43de629810ee980513a8b38af326d40a1c468bfb28bd81d9f44c779d38bc4253": "2026-12-28T00:11:48.116233+00:00",
+    "23fc149d3a3ddecc4cf046dced52ef0c16fd0567d9c7dfdbfe28b528c3d4b62d": "2026-12-28T00:11:48.116233+00:00",
+    "e520c241074323522054d741a2ddbf7cddeb687acded10a17d250f6afb64521a": "2026-12-28T00:11:48.116233+00:00",
+    "e20854a58878349de2d5f5d6a2c1ab21c83320c8f721dddc4428d6de7da7e8e6": "2026-12-28T00:11:48.116233+00:00",
+    "e582a4cf1fcdd8bd387326325b63cd10f318066c3bb6685beee59ca157bd9e13": "2026-12-28T00:11:48.116233+00:00",
+    "cf8bc71e9f99722a87ab922cb99ad7c7856873d30734def6122351699327fb9b": "2026-12-28T00:11:48.116233+00:00",
+    "290f8fe2691c23dd3543840551e5d87c7d31ea4054a24a99da81a881fee8d8ea": "2026-12-28T00:11:48.116233+00:00",
+    "cedb7a1747720ba2d48007186984dd77c87428b80ad39d1be5da2a44279492d5": "2026-12-28T00:11:48.116233+00:00",
+    "60eac06de4ebd2ff7ff823e47d8cbdc49cc450d60b7eab92f6d716b2fd07a077": "2026-12-28T00:11:48.116233+00:00",
+    "b561cf580a44304138698bdc7075b44d4eaa22d5f06b3103435b539aba17ebb2": "2026-12-28T00:11:48.116233+00:00",
+    "7577e4e69e4d95d71f12f70ff0882fa1ee9dbcd640a3b7f254c29a872b36f743": "2026-12-28T00:11:48.116233+00:00",
+    "ce089874a9f3643399384c9ce819b33796db71c90e7b057cc94f9a2c34185077": "2026-12-28T00:11:48.116233+00:00",
+    "a09d4fd99742b4f8eaa8d2c81ad02918000d71baf92c2a681148dd019c829d4e": "2026-12-28T00:11:48.116233+00:00",
+    "19dc7827a640a1ebfabdb24ed899b15b50906ad0c44b3c13103767832c614974": "2026-12-28T00:11:48.116233+00:00",
+    "0ff310ab68850b604d884043e579bffad7423cbcfdbb7adac1bbb62f96cf8439": "2026-12-28T00:11:48.116233+00:00",
+    "a4fb64045e9d77183318c0115c9862ce51979f0b68b23241d2c9b2a99920416e": "2026-12-28T00:11:48.116233+00:00",
+    "d81a21e22817ff0c92a5ec48fa9c773c60654956f730137ccb726f27057219e4": "2026-12-28T00:11:48.116233+00:00",
+    "63fbe28c2a2c251ca3afa7f6045bea4fdd6d8fcf758cb35065d85794575d3629": "2026-12-28T00:11:48.116233+00:00",
+    "d3f6b8b17beac1ee879df85059fc78153325a13810e3dddcf6d8451c36393de7": "2026-12-28T00:11:48.116233+00:00",
+    "40a3cbc576f115d4e1a2092d65fe915533c3c15e6b2a8751c79f0c96d52f6231": "2026-12-28T00:11:48.116233+00:00",
+    "6b94c6cc247b43ebb55a527e1136c537b866836cae3b667b43a57838704a889e": "2026-12-28T00:11:48.116233+00:00",
+    "8536e992d569307557d072049355ad1e4b70a60a2a89a129544c6e76baf36c5c": "2026-12-28T00:11:48.116233+00:00",
+    "b60dbe34de286914f72b3e12977d4b805a8562c3d192ada10c30651a5b450431": "2026-12-28T00:11:48.116233+00:00",
+    "2b2fb453e7bf8a519d5806d43320cbfa73fc56828d297c300d65ed7c3e61920f": "2026-12-28T00:11:48.116233+00:00",
+    "7b5f414dc7830bebb0055e7ff6dfdfa3353c73fc7877c7b50db036eb624e25db": "2026-12-28T00:11:48.116233+00:00",
+    "9170e3bc1b8c1bb34cafe276e8d462a2d3793a8d27f0365642a04d5f522d537e": "2026-12-28T00:11:48.116233+00:00",
+    "5fd3946c5444899bd70944705896451163fe2507aa92fdcbced754c3531f85e1": "2026-12-28T00:11:48.116233+00:00",
+    "0d1f20802c08d02ba145df4c58e4520b03a0097828e1183edfc23eb180f863a8": "2026-12-28T00:11:48.116233+00:00",
+    "9ca627aa95db207ea1c60d7d7a25545bbc09101e97307bfa7f4859fff30d4b94": "2026-12-28T00:11:48.116233+00:00",
+    "282e94d99674c0a090494d8f82449f2e9457fbb375e19e3b2be23fa331bd34d1": "2026-12-28T00:11:48.116233+00:00",
+    "c73b14aa5e4c645597359654272950b4e909cb644f6405fe9a79dfbe3833b25c": "2026-12-28T00:11:48.116233+00:00",
+    "4fbfa17a28ac7ff636860ef0421df153139d5655af795b308e3e09a61b8e9489": "2026-12-28T00:11:48.116233+00:00",
+    "90e01e432baecc80e6247dd4920f92debdd3b37a41c8a661f358b0bd85ade2a8": "2026-12-28T00:11:48.116233+00:00"
   }
 }
