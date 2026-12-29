@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-29 12:43",
+  "generated_kst": "2026-12-29 12:57",
   "us_session_date": "2026-12-28",
   "indices": [
     {
@@ -48,22 +48,22 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.47,
-      "chg_pct": 0.07,
+      "price": 106.46,
+      "chg_pct": 0.06,
       "as_of": "2026-12-28"
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 80.74,
-      "chg_pct": 1.06,
+      "price": 80.8,
+      "chg_pct": 1.14,
       "as_of": "2026-12-28"
     },
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1334.28,
-      "chg_pct": 0.08,
+      "price": 1333.98,
+      "chg_pct": 0.05,
       "as_of": "2026-12-28"
     }
   ],
@@ -677,6 +677,14 @@
     },
     {
       "n": 5,
+      "title_en": "South Korean shares rise over 1% as tech stocks gain; won strengthens",
+      "source": "The Economic Times",
+      "score": 10,
+      "published_kst": "12/29 12:48",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWlpekFaeFotQ2VUaXY5dmdtRFhpVTA4MzVVRTNrV3BUNjdscVBTcEZkUjU4enQzWk1BSE41S0NXd2lyYVp1VGptemRnSFN5c2VVYV93d2NjVFZVZFloUjF4RmMyVF9jRUJ3c3ZjZF85bWVObGxwdXRkUXRjWHhlQ1U1b2REdFV1bkprOVM4Yi1CRTlyX2szeW4xSzVIYjNGcmxWN0R5MHoySGRJVWw4UUxnUE0xM3VIOE8wVlZDR2psNjBjVjRXajdUb2YxYWRiNkZ4SmtIaG9icXJn0gHiAUFVX3lxTE5vN0pvelZMUmUzTmZFTnltZXZoUXZONEg0OGtIT2pYMHBsUTRCVFJqcjhhMWRBV3hVV0VxU2V1UWQzUVlMQVZVZmx6a3FFOUZuX3p2NFJtNTE4YnhRWWhuUjZZZ01qQ1d5TGEyTnRaVVNWOTdnZ3RXRDgweTFMdFhINUdCYkpYR240RThZX1FZWmswVGxGYmxNZmZ2NjNReG5ObkR3ckZkbUtrZklTWEQwdWg4amZVcHdTbURkNEt3V2dVWXBYRlZPVm1jOFR2VjNxeXh4QnZPLTNpdzNXM3p3Z1E?oc=5"
+    },
+    {
+      "n": 6,
       "title_en": "U.S. Removes China's CXMT From Military Company List After Court Ruling",
       "source": "조선일보",
       "score": 10,
@@ -684,7 +692,7 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenRIeUxYVks1c05nUzA1aW1sbHhkSUJEMUZibGNMaWJoMEViUFZVZzVrVmlIcmdhUEgxZG1XbWJNMHNrWlVTb1RtV0xNeTZKMzhFUVF3M1IxejhSUDhzZkJfTmwtN3d2ZzhGS1Fic1l3bHJnckZ6VEVROTFLc2VqbmlzWV9QWDJn?oc=5"
     },
     {
-      "n": 6,
+      "n": 7,
       "title_en": "Samsung Electronics, SK hynix rise despite Wall Street losses",
       "source": "mkbn.mk.co.kr",
       "score": 10,
@@ -692,7 +700,7 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBram5panBLZnlyaXh5TWVyNWFwbjlnZTBlUjd5cU5ILUtKWjEySnhQcmJuUUY3RGtub2ZMdVNsU0lBWTM3QzZqWk1RcVNqdFZpeFUxZE1R?oc=5"
     },
     {
-      "n": 7,
+      "n": 8,
       "title_en": "KOSPI Rises 1% Despite U.S. Airstrike on Cuba",
       "source": "조선일보",
       "score": 10,
@@ -700,7 +708,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTk9rcEZIU0dlSTFjbFNkZkxydmhIZTFwQW00WjZvX0VrT0Y5OU1tajJKZ0JpUDIySVF6TGx4alA4cGJhN2FHSXZIV09jcjVJeHJqTVZSMktRTFh5UWIyR0NmSDF1ZUlvRmJyRTlOQmNSc09wellSUnR0LTNyNWp4aXpCMlhsb1lCMTQ3Q2xn?oc=5"
     },
     {
-      "n": 8,
+      "n": 9,
       "title_en": "South Korea's SK Hynix Rises Over 2% Early; Samsung Electronics Holds Firm on Ex-Dividend Day",
       "source": "BigGo Finance",
       "score": 10,
@@ -708,7 +716,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xR2psSEVlRHhvWFpCcEhiYXc0RUk5WWZHdm5xdVRYZ0dlZTdRNmNVbU5DbGtJNElSTjZpR1RsZGdTaHczOFBkMlBLWVVUOEJfYktSSE1ZdzhTSHdrYzVRMHFyd2IxUXp3ZkM3dC1MTld0YlgwbHc?oc=5"
     },
     {
-      "n": 9,
+      "n": 10,
       "title_en": "Retail Investors Dump 1.8 Trillion Won of Samsung, SK hynix",
       "source": "Seoul Economic Daily",
       "score": 10,
@@ -716,7 +724,7 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkNSdGFzWEJMa2h1Y09ZNHF2U3p3WVFZZGxOVm9tTE9OWkl3Q0c1RHRkT05wc1JlVHNvWmZoMlFvWmhUOUtZVjVHeHNsZU94VjNKUjlNaTRpSnVnbXBESnE5S29vRHVWaXI5ZFpZeUYzd0pMUlRBWXlFMmhPcUpKWEtVbmxNN29jdmdYSXozZlgzS0hiUG5jYWRaSmxBLVNFTXRV?oc=5"
     },
     {
-      "n": 10,
+      "n": 11,
       "title_en": "KOSPI and KOSDAQ rise by over 1%… Samsung Electronics and SK Hynix up despite U.S. airstrike on Cuba",
       "source": "머니투데이",
       "score": 10,
@@ -724,7 +732,7 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySThkVTdjQ1JXTEp1RkZnVkQtT3RidVJRcDNiVEQ4VHA1bmpIU2VTZ2V4WGZQaW9Hbk1ldXE5VEoxZ2ZYRmxqa2V5X2tOVmdMN3JEVl9PZmluQjZ2QmdnSXVNTzlQZTZQSEgzNQ?oc=5"
     },
     {
-      "n": 11,
+      "n": 12,
       "title_en": "Korean stocks rebound despite Cuba strikes and chip export concerns",
       "source": "Chosunbiz",
       "score": 10,
@@ -732,7 +740,7 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkFWcVVjOEk2LU9QSTlDeC1uaGwtN2xwN2MyeUp3QTFfcXhYSDRVaDEwMUF0Sl9KeXhkRWFId1lQakhmdlNQLTdKZHRTY1JvT056b25hVjJDR0NEM1RlVlhDT0tDRmFUOHBVZDFibTVrQWdzeVlxM0VRNzBGMVN5VdIBlAFBVV95cUxOZlc4RHFXLTB2cjZMMFhVWmFfMTZlOWNIeHI5QlRwZ01FZkk5ZC1zdXcwT2xIYkNnWmtucVdXa3Y2N2pKbDJkaXBBWWNlQnRSaDRoOEU0dktBb010S1duczFvT3VHZVhiQjg3bW51bmRRUkhncXF4aTJjOC1ldDJFRFpKcHoyQVlmbFQxUFhOSi11VTRi?oc=5"
     },
     {
-      "n": 12,
+      "n": 13,
       "title_en": "U.S. Airstrikes on Cuba, China Restrictions Weigh on Markets; South Korean Chip and Rare Earth Stocks Rally",
       "source": "BigGo Finance",
       "score": 10,
@@ -740,7 +748,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pT1cyZ1Z4Wm1SbXRmakx1ZkQ4dDlaSTQ4OTQ4S21TWFhCZkdxMW82QUhWdXJ4aDdXaTYyRDVCRWdPZl9oYmk4QzVFSC1RYld0clRLR3RhcEM2dGhPRUN6WjVMNlZBd1dZZzJtdWVyWEMwQU5VTlE?oc=5"
     },
     {
-      "n": 13,
+      "n": 14,
       "title_en": "Stocks under pressure from strikes on Cuba, US chip export ban",
       "source": "Yahoo Finance Singapore",
       "score": 10,
@@ -748,7 +756,7 @@
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeV9sVERYQ3BVOW0tMmJhbFdjdHNXRTlQWUFiRnpHdUJ5dnZjTGRVRFdHamdjd2dtZ1lndTUwbzgzZnRxdFJXVWxwQmRfcHI5M1Q2THh1Unh6TWwxYk1pdG12T1pLbVBsUHRZUTRwUWctOE9hbUxqcHlOR0RQTFZmTU9hb18?oc=5"
     },
     {
-      "n": 14,
+      "n": 15,
       "title_en": "Investors brace for a wild 2027 as U.S. curbs and tumbling stocks deflate Asia's AI bubble",
       "source": "Japan Today",
       "score": 10,
@@ -756,7 +764,7 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZk9KSGVsX2MwbldXN3laVG5zSGFPM0F4R1JQSWowOXRNQUdqS1ZwTzBHQnlyQjRsQWM1bDRXZHlUUEc1Um5uUkFCMlFhWFFPamlMTlI1NC1PM0JTLUlFRC0ybjhNSjdYQ19QaFJrR0loOHBURnJBM1ZGdVQxbHdtbGhNX3A5YmUxME45SzRZMjkxSTk0YkY4T0dqWml0RGZJVFdJWVQxejV5NV83X0RNVUhZMEFDUU8yejNYams2YUF4SHNrajRHWmpraw?oc=5"
     },
     {
-      "n": 15,
+      "n": 16,
       "title_en": "Santa Claus Rally Hopes Fade ... Can Samsung Electronics and Hynix Rebound in the New Year?",
       "source": "파이낸셜뉴스",
       "score": 10,
@@ -764,7 +772,7 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50LUFpNW5tTXd6ejZ3ZkFScjZRYjJkclVaTWN6S2ZPNEYtZF80b0FKQVVpV3ByMjhHU001YzY3X1lTSEZReDVQQzJBaWtQMkhuVzJEdG1sSHo?oc=5"
     },
     {
-      "n": 16,
+      "n": 17,
       "title_en": "How Did the US Stock Market React to Trump’s Attack on Cuba?",
       "source": "Yahoo Finance",
       "score": 10,
@@ -772,7 +780,7 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNC1sUkc0djIxS3RaTFFkZnJDbmhaOGQ4MVJmUkpHUTBjZ0ZlR1VpVUREZXhMVXRXdjl2ZTIxaDktcWlSOU5MbGthbXNNdjVKZUlmNE1PYkNDd1otNEM2cXVEOU80Um1uaU1Nc3BDRGVlbC10ZC0wV3gtcDdpdVRRWXY3bHpadUtMQ19Kemd1UlIxN3pi?oc=5"
     },
     {
-      "n": 17,
+      "n": 18,
       "title_en": "Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade",
       "source": "EnergyNow",
       "score": 10,
@@ -780,7 +788,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0dobWFMMG9yT29rOFBobWVVVkk1XzJaN0JtVWMzMHZiQmphdEk4d2JSb2xDMG1oODhzVW9BbGVOYVBISFRKd0p1QWMxUkItcmFmaGhIbTB6aWtaUzlsWFVhSHIxQ3lhZmlEQl9nZGxKT1dCcGFnUm90eWtlaE1YRGpsUG14VVNzbWpiLTR0SGgybVFWay0w?oc=5"
     },
     {
-      "n": 18,
+      "n": 19,
       "title_en": "Israel military denies strikes that caused large fire near Beirut",
       "source": "Reuters",
       "score": 10,
@@ -788,7 +796,7 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5"
     },
     {
-      "n": 19,
+      "n": 20,
       "title_en": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%",
       "source": "BigGo Finance",
       "score": 10,
@@ -796,7 +804,7 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0R2l1bWYyZ0dFZkRwbmhmcHcwOEhGRlBZSWlWT25ZR0V4Yi1vUFpyT3NZcWdvNGJQc0pCUVdWMDlNeUdwZzJiZTR4bDB5Sk1WbjlZWUw0U1loU29CNmpXNDBKX2xsRE9mN2d4Q1VvYVpXbVBpQlE?oc=5"
     },
     {
-      "n": 20,
+      "n": 21,
       "title_en": "Oil Prices Rise as US, Iran Trade Strikes, Israel Moves Further Into Lebanon",
       "source": "EnergyNow",
       "score": 10,
@@ -804,7 +812,7 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVJQY1ltUFNqWkdiSGxyTHluMk91TzRuQS1keU8xWEE5dHFEZ29BMnlYTUJ6azl1WlN1REQ3cWg4dTBmaHVZRWFqYXV6UloycThYSHRPdGh3ei14VXV3eC1XZDdJRnNGNU9qalhkSWtwVWprZjRTcmJ3VXk3ZktBQnhXc0JzSzVLSGp5djhWamE1WXZHTnQ4QUNvNS1mX284RE96cW1uUQ?oc=5"
     },
     {
-      "n": 21,
+      "n": 22,
       "title_en": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
       "source": "Reuters",
       "score": 10,
@@ -812,7 +820,7 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
     },
     {
-      "n": 22,
+      "n": 23,
       "title_en": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide",
       "source": "The Financial Express",
       "score": 9,
@@ -820,7 +828,7 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzDSAeIBQVVfeXFMT2dxMWJaOVByZW5FanlvTW4xRTRnNGFFU25oekYxRnRDcVo0ZGhmNkxwM3ZKbWNWN1dUVGYtY2YyRkJUbVEtYUZyYlBoSDZGNC1SRmNfRWpYNzZTREtyWmhiUUpNRkEzSkd6ak9YSUxHZlliSzRENUJpdWNKbFZUNXBqUlNXbm5FNHBDMHctVWxpSTlrODlVSmJmd2VSMURCLTBDTG1yMGFHWnhjNDNEZUsyd2g4cmNTTG9jQUdKVzNvUVZSNkd1N3NvM1UwU3BTRnA0QUVXYl8zZi12bE9TLVJzQQ?oc=5"
     },
     {
-      "n": 23,
+      "n": 24,
       "title_en": "Cathie Wood's Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
       "source": "24/7 Wall St.",
       "score": 9,
@@ -828,7 +836,7 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWHVTNTVFaGVnRnhaU2VyNmtIVXkyMnhBWTNNOGcyWG90N2p3Y1JEczZYcmp3RVRJWElBRFI3RFFtT3JFVXlmQVZydnc1RG51NTVFMmEzaHo4dWV4QjJaUnBUY19MZWpEYzh5WEFPeGUtdFJNRWdjWWdrTlVYMUpkTXRFYjdHSDU3ZV85SVN3cWN2bHpSQ2YyeTNTOGlmQm92NUJ1WUROYXJ2MkdrYkJlN2ZGak1vYmJmZFdySFcxdDh2WmM0MkVsZUtwWGx4TTFxMFBJVXdRdVBocmtPM2pQdng0eXVGcl9jcGxBSEMyTQ?oc=5"
     },
     {
-      "n": 24,
+      "n": 25,
       "title_en": "Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
       "source": "24/7 Wall St.",
       "score": 9,
@@ -836,20 +844,12 @@
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5"
     },
     {
-      "n": 25,
+      "n": 26,
       "title_en": "'A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,' Says Michael Burry. Broadcom Has Soared 32% in a Month",
       "source": "24/7 Wall St.",
       "score": 9,
       "published_kst": "12/28 23:48",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVjc3SWlka3FydVdnR2duZ3NFQ1gzeENOVmNFenhRdkg5TGliUmNwT0xuZUU2eE1vU0RIN2JDTzZXaHE3dmo5NE5TcU9oaWFZNmx3dGQ1RlE5S2xaa1JKYnc5Q2FvR1c4WHZKaEhoUERFNUZkUkM4ODg1SjViWllHTE40WWFNX3dxaVV1Z3NWR244WTc0TTRtTGlJVlN6S3VzV3VYTHBJUU1XM2FmdkFrYXhPemxGaHpEQWhNZS1FeWc4T0pqV1htaVg2ajFDbTU1OUhGYnZTRDgzU000TlZHY21PMnZ2UjQ0Sy04QkJBUWw2UWYtT3FBNWVyQWhjWGhoeEt6N2k4YV8?oc=5"
-    },
-    {
-      "n": 26,
-      "title_en": "World Markets",
-      "source": "MarketWatch",
-      "score": 8,
-      "published_kst": "12/29 07:21",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WSk1SMEVJUWVGN1RIVTEtSThObVFxbkFHTE9ySmdyRUx4NjJMNWsta3lOaFBOVFF5eUEtN0lVaXc5QlFiTEdiQVZYSQ?oc=5"
     },
     {
       "n": 27,
@@ -869,19 +869,19 @@
     },
     {
       "n": 29,
+      "title_en": "First Solar Earns a 58% Gross Margin and Trades Like a Dying Stock",
+      "source": "24/7 Wall St.",
+      "score": 8,
+      "published_kst": "12/29 05:02",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnBjWldVRG5hc204bFlUVTc4OVJsMDFzZ05lOS0xUnJVRWE3anVoZnRVWlV4V0h2aUVseFFDSF80Z2ZOb05STTVWQmdEVlRtbGsyaEpvaTJqUEUzdjloWTlZSXRDbFE3ZTJaSlUxX3hDT1BLX0VOV2NId0gwWWl5aFdLZHFmUWJ6aC1FaXNacmpOaS1iejg0aUhIM2EzdFdIal91bDhVb1BPb0t0b2c?oc=5"
+    },
+    {
+      "n": 30,
       "title_en": "Trump extends pause on striking Iran’s energy plants into April",
       "source": "DD News",
       "score": 7,
       "published_kst": "12/28 22:57",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUdKRjlVd09raWl2X044WlJDZ1lzRG9rRXNfdkpPS1I2MGdQeDRpTy14MmVpOFA2Y0ZvSWxhb1Ftb1JnblFUM3lkTjRQNVBqdi1VVDFSaUlaTlpXR0JVd1plZF9kd2c1cndnc3hVZUNmT2NKVy0xeFQwX3g3M3F5LU5acE9DZWRPZWo3WkE1TFlZdw?oc=5"
-    },
-    {
-      "n": 30,
-      "title_en": "Gold Price Falls Below $3,600, Heads for Worst Year Since 2013",
-      "source": "ClashReport",
-      "score": 7,
-      "published_kst": "12/28 22:50",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDg5TWh2QUoxS0RVUjVoUV9ZX0xKamt0S1puaVYzRTVQdWcxWHJtdUFDX244OEU3THFHSE83c01Objh5S05zbmpoVU9PQzgxczVfd3hqSm9yTzdFUEFWS1FYalJ1S0RvWGdzX1FYeXdnMlNydXJjcVE4MTl0ZGRXRWtrSUl6ZkxURHo0S0RveVJlVXgxU29tZF9ZSC1qVjBwNGtjVUszOFYyNWJTZEJZaTdhdTNXU3lrbzRjcXMtclJuUQ?oc=5"
     }
   ],
   "earnings_calendar": [],
