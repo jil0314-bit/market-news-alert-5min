@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2026-12-30 10:50",
+  "generated_kst": "2026-12-30 10:53",
   "us_session_date": "2026-12-29",
   "indices": [
     {
@@ -55,15 +55,15 @@
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 78.54,
-      "chg_pct": -1.69,
+      "price": 78.6,
+      "chg_pct": -1.61,
       "as_of": "2026-12-29"
     },
     {
       "name": "원·달러",
       "symbol": "KRW=X",
-      "price": 1336.08,
-      "chg_pct": -0.08,
+      "price": 1336.31,
+      "chg_pct": -0.06,
       "as_of": "2026-12-29"
     }
   ],
@@ -651,6 +651,14 @@
     },
     {
       "n": 2,
+      "title_en": "U.S. Treasury Yield Tops 5% on AI Investment Worries; Nasdaq Falls 0.66%",
+      "source": "Seoul Economic Daily",
+      "score": 15,
+      "published_kst": "12/30 06:24",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONDBLdG9UVFdSS1EzbEhSNTEyNk5pcFZ1UWh2UHltUkhhdFJDbF9jaDZLazUyYnhCUlBoaF9pSWh0bUxQRXBBSnpJMEhkSWxwREJNYkZsR25NbkN2YmYzaHVpWkVLT1doOVZnb0NtR3I4NDNfMHhyZDhyVXJxWnUxel9udzU0dk9EamtrVGtCYXdCTy0wTk8zYWtOcEVCUQ?oc=5"
+    },
+    {
+      "n": 3,
       "title_en": "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
       "source": "TIKR.com",
       "score": 14,
@@ -658,7 +666,7 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLW5lTl84UUVTUHowNlVmNzdLT0pvM0JtcnlHTWlYY3MxM2tQWUNEQk1MdmprNnhQV1NydGRIcTN1dGlzT3YwM2VmQjNHbmJhWFBlR1NNdUF5bVNhOVlDRkJoWVh5ZFlXS2pkbVgzV0lCTXdBUVE4WXRUb18wM2VPZXJMQzY1SWNzV2xWTTJMNjZnakI1LURuZ3E1SklIeFJxTlpKT09rZWVpN09kLTNoWXRpY1BfVDdyTWlMcTVaMFV2Mlk?oc=5"
     },
     {
-      "n": 3,
+      "n": 4,
       "title_en": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
       "source": "AOL.com",
       "score": 14,
@@ -666,7 +674,7 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qTDhSaW81MlBXZXBJUl9RTlRvX1pmWElGY3VpYWNub3BIYndFM0RnNlBfT2dSYTVNVENsYlJ5ZTRXcUVXSlk4Vzg5elctblI4WFk3RFhSUnByNXc3MjdibWR6UzJQZGpURDFYeng1Qy1pTXNxbEdrbzhuLXdWQQ?oc=5"
     },
     {
-      "n": 4,
+      "n": 5,
       "title_en": "FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?",
       "source": "24/7 Wall St.",
       "score": 12,
@@ -674,7 +682,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRlM2c3dSWUZZdUNHazd0aE9uS1BhOHJMOWFFNlNkT29fYzFsN21ySWNMTjhVZGpScFlsMXppeGxiUERlNmpuUlRHWWVRc0RjaW0yQ1ZkS1h2Y09MWkV5QUQxZFlVUUZyS2sxalRzZ1pvM281QkM2SU1FMWVVM045SDJYUl9XbXVpbXVMSUY4cXlLb0JEcmhlU0VaRTVacFpfOERwUHQ3RFVCcW9JeWxyX0wyRkptem1Gamo0UXJBQXRnT3MtWXdwRVFzNnBSemRhanpQMER1aXl4UC16T1JfS3hpbVVsb2RrRVlOM1BkX0lsSG5OUkYtMktGa1JTcXdzUm1nLVBKeEpZbVkxbzQteVZR?oc=5"
     },
     {
-      "n": 5,
+      "n": 6,
       "title_en": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
       "source": "TradingView",
       "score": 11,
@@ -682,7 +690,7 @@
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNem1Zckd6SlJUTDZoMXhHRzVJMWZUblAxT2FNNFZPVTk4Yk15TEtIdzBGNWVsNEhMY1hvUEdOWW5aaGdZZ2NYX2JvQVRCSlRlNmJNTldDVjlIM0Y4cXY1Qll0STF2WlRwSlJ5cl9qb3RqdURMMUk5N0Jzbk4ydHJOd0dPSXJpb1R3MGpIa1NEOTRfNWJKNnI4T19qLXByMTNJaEUxV3RkNmhjWFN4dWNoemExSkYzY1RsekZEVlY1MTJLQXVnbGVzRE5iRmpEazlMMUxtbXVkT0VmcW5hSktqczRVdnhDWjRJV1B3QWFWbmREYndoTXZMYmJfdXZ3am9GSFpqU1Rhbnc0ODEwd25GVEE0bw?oc=5"
     },
     {
-      "n": 6,
+      "n": 7,
       "title_en": "Dolphin Daily | AI Models Stolen: Cybersec Catalyst Refilled?",
       "source": "Longbridge",
       "score": 10,
@@ -690,7 +698,7 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mRHBqYXBJNW5xa1ZuT0gwM01YdGtzTTNMbVBEUWN5WExfZmJyMk5fZzJtVlMySTlIaVdhaDdNUnRDQ2ZVWVhabDBPYy1MRVhjdWg4bXNvOHJOaTQ?oc=5"
     },
     {
-      "n": 7,
+      "n": 8,
       "title_en": "KOSPI Retreats to 5,160 Level on New York Weakness; Foreigners and Institutions Net Sell ₩250 Billion",
       "source": "finance.biggo.com",
       "score": 10,
@@ -698,20 +706,12 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pNnF6NUltSGdkeE5ZUVVDQzF0Nnh1dWZHcWtodHZ3c2E0aFQtYTdtV1VLZ09FZjE1REF0UzJkMjJoUU5nWEV4TFBXMjJFSHVsTFEwVG5VNFA2SU5OWWJlUTVxUlBxelA5emNSQnRINEoyNEdlVWc?oc=5"
     },
     {
-      "n": 8,
+      "n": 9,
       "title_en": "Kospi Sinks 1.76% on Final Trading Day as SK Hynix Drops Over 3%, Samsung and Kioxia Both Fall Over 2%",
       "source": "TradingKey",
       "score": 10,
       "published_kst": "12/30 09:41",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM1JWb19yZ3BxX1daWGk0QXAwRS1jWjNEZWNpQ3dYRFdDZ0N1REc2ZmdlVlVqdTV1UDQ4akIxREhvc3p0RHpkMVpjTWY4bFVRaEpFVFlIMjZRYVR3WnVURnJhWmpMdDdmUVJDN25fOHdyaWVSYUFHME91eTJ2VE4zQWdib0dmOHlYQkxYT3ZBdW1QeXhlWXRDMjhFcGhpeTlSN1lUUmFmQmVCNWg2SXV6RnJJNHZLWjRyR2FDZlN5RldGZjR6T1ZJM1FLbExrWkxIcW5PaEdHTmx5cWZkUm9sYlE0NW4xMm5UdFE?oc=5"
-    },
-    {
-      "n": 9,
-      "title_en": "Shinhan Securities Cuts SK Hynix Target Price 37% to 1.9 Million Won; \"Memory Price Uptrend Intact\"",
-      "source": "BigGo Finance",
-      "score": 10,
-      "published_kst": "12/30 09:05",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1waC1MTmp2V0Vzb0xSRXZRNzZfSjQxU3NkNDdjSkl2SUJLV1FKcWFlUHJQV3k1c09ZZDJlVlB3VERISUVqbkdRNDlEUl9wTGxiWElNVWx3R3VRN1NWaEdhcEFSclVMWUp2aGVDeGg2aF8xb2lEeHc?oc=5"
     },
     {
       "n": 10,
@@ -731,14 +731,30 @@
     },
     {
       "n": 12,
-      "title_en": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14?",
-      "source": "AOL.ca",
+      "title_en": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:a7c88da6e094b:0",
+      "source": "TradingView",
       "score": 9,
-      "published_kst": "12/30 01:35",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVAyTXFRQ0JhY0hiMzZxUDM3dkNJUkxMN2Y5aFV0QkJlaGZacWV6YUlDeWp5enpXV2JER3pnSUF6ZVREbmlZRHlGNmVBNUNhRV8wNXZmamJqemp3Q0JKWVZhRl9KM0NENFBSZHZTSnRFNlZGc3N0dmNPZS1zc3h3T25Idw?oc=5"
+      "published_kst": "12/30 10:31",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DZWNOSlBqUXlNTmRCdHNSMWJ0RVdrSEQ3bngtTW1zU2pDLTR2eTgwX1BVN3B4Y3FObWlVSUhUbmV4amk2U2RqdmhpRjJGUElhcjdac0MwUFI5M0VGcF9jQjc0SHhwS1E?oc=5"
     },
     {
       "n": 13,
+      "title_en": "'Everyone Has a Tax Loss,' Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here's What It Means for a 65-Year-Old With $200,000 in NVDA",
+      "source": "24/7 Wall St.",
+      "score": 9,
+      "published_kst": "12/30 02:02",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSUlkWGZmcHBRa1B3THNFa0cyNk9rQm5yeDE1WURmMFlwTGlRczBnN0hDVWFXMG1lQ2poS0VjVmVRWnpycUx0WEJyMTdneGNZbWdWMEZlUTlFLV9WeWVsaWRnSWktcHRrSFFoTHZrSWk2eWVNWmdrd1JsM2NaSWU3SXNWUWY2cWo2aG1LZHhJQUpDUVdxYzEyNUlQeHNsb0M3U2h5elRDeFV1XzlmYk12MURZeUJvbU9VanQ1akxnYlpJb2lFTldVSXYxSmdKNVFsUXQzNnpSMjlnUEc3ZnFMbnRBaDY4NHJ5dE5pemVtVHRQV2MxZWhPNFZWMlVpZUY3UU5ncjgxQnMxdUUxRVhSTnRzNEU?oc=5"
+    },
+    {
+      "n": 14,
+      "title_en": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14?",
+      "source": "AOL.co.uk",
+      "score": 9,
+      "published_kst": "12/30 01:35",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXJOeTF5T0t1Qi1ETGlaenprTXJMUWI3WkZnVzh1Y0hnaXJ6LVZwU0ltYUZHdFJZQnJ3bTdLSjBma0p5d19BYVdRUUlSNUY1dUNvVmVVSmpMeF9aeXBSdFkzcXc4b0lwY2pPWDNwSjZXeHZJVU4yRXdQb1FCU1JIMDlwS0lFQ1E?oc=5"
+    },
+    {
+      "n": 15,
       "title_en": "Micron Made $47 Billion in Just 3 Months. So Why Are Investors Selling the Stock?",
       "source": "Yahoo Finance",
       "score": 9,
@@ -746,7 +762,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFY1cktac3ZsWVlSVUpEUDM1YkhZYjZnN0VkZ3FCbDZ6WnFvR19uTnAtRm9TdjN6NVdpbTduNF9EREljUjhvVTN2NU1IME81dGpmMEFfUUhhRzBGZjBjY21FOVlmcUZqTHNNTENRZmx3WS16VmxZcElJTU9ubFl3dFNWQjF4eFROenUyUDBGX3pReGZ5MnZB?oc=5"
     },
     {
-      "n": 14,
+      "n": 16,
       "title_en": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now?",
       "source": "24/7 Wall St.",
       "score": 9,
@@ -754,7 +770,7 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVW5BMnNlT3h4di1rdHRxT2dGd1VlV1FVbmZnbW1VQlJHNThjUjBCcDJuV0tGOVVJd0o4M2tqS1c0NlpxMUpkc3dMN20tTGZzQjcwVFowX2VUSWJsdXI3VWs0U3I3WFRPaFR6S0ttQXU2UVZrQ29wTnRZTFdZX282WENYRENsMm13MU13NTRMTGFFOGFNZ0U2c0lwekwzWENPcGxvRkdn?oc=5"
     },
     {
-      "n": 15,
+      "n": 17,
       "title_en": "Chip stocks stumble, but semiconductor ETFs deliver up to 41% returns",
       "source": "The Financial Express",
       "score": 9,
@@ -762,7 +778,7 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamVYU29iQkljR05rSDdId0xFWWt2SXBTZVdIRzBfa21DdTItOUlucDFNZWRmSnFQSFFjNkJvMmpVSkdOQWFKNDBQV0MxaHZhMjdCUDRlYVBlYTV3QlBldnBCblhNbEwxQThlUjVNMlp3dTJ5YklXU09XSGhpTU1sZXNrZGVPbkh3REJmazV2emdyaWJSWTgzOUhvWDZMbjhoUm9BdXpEVmF0blYtLXZxR3ZJTWswZUFqQzNyMXV6cFh6R0ljWktockt1bEJpVHhwc1HSAdgBQVVfeXFMUGk1QlBxbmFwd05ZdjFjNnpYVGxuak5YYnVOcTd3bXdJa2dfSGF3OFNCMF9OU3BWXzR3S1RQR085ZTVfVVJJS2U1b1BOSFZwYTBLSWo4ZllzNjE0eVE3VDJYVnFRemQ3eF9BQ3hLbm8wd2dWM2Q0RW1MT0Ftd3VPX016Sm1DUVkteHJmODhkQVJHcExDLWZzbnV5S2Y5NV82dXYxQVRmajh1R19JZm9kalFiWmNLSDQ3aUU3MG1rZlhaNjJHVU4xM3hFeEdhR2pYbnlmRXk1SHEy?oc=5"
     },
     {
-      "n": 16,
+      "n": 18,
       "title_en": "Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027?",
       "source": "Yahoo Finance",
       "score": 9,
@@ -770,7 +786,7 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVpEN1BUVDFDZXpxaDBFYjJVVXE0b3VyYlNqZkRZaFJfTzEzZkl0VE52UWQwY2diUWpqYzBKR3FnOXRlNkdidkx2RjJab00weEo5QTlyam1PVUxZQlNxdzdtekZIbXZEODZ4THN6U2lmS0xOckdNNHJURWlSaGdCWVRROHV4dzlPUURjc3N5MExNVjlXSG5vNFFn?oc=5"
     },
     {
-      "n": 17,
+      "n": 19,
       "title_en": "Magnificent Seven Earnings Growth Forecast Trails Rest of S&P 500 for 2027",
       "source": "PrimeXBT",
       "score": 9,
@@ -778,7 +794,7 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc3VVOUdVcFVCZFByMUlrWThfMkpfNm9QTVRSUC1RcHdZbFRDSHE4VVRSMDZ3Rkh1YzFuMFdoazFKaXpuX0dMMXlUVVZ4aTktY3B1TFJnOWNxLXJ5UEhqM19sYWl6Z0JkaTkzamdEajZ0QWhnaGk1WlJfNnRoSmNtOHJZeGlQdDFBNEtJeEtPWXdOSmRMc3dKNFdNZDVaMm1NZEE?oc=5"
     },
     {
-      "n": 18,
+      "n": 20,
       "title_en": "The “Magnificent Seven” Could See Slower Earnings Growth Than the Rest of the Market in 2027. Here's the ETF to Buy.",
       "source": "The Motley Fool",
       "score": 9,
@@ -786,7 +802,7 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRE10ZU5zRUVYNWhEaEdZcHJ3ZVBXLW1IUFFsUnVTOWd0cFpqR0NadUUxZVNVUXUzaWI3RUpyTG5YTUhBeHlfaF9MMmFXZUttS2d4ZVdmdGJCRE9EZnF0V3lIdWg4OFYyazNnV0Q3YWVoeXp4cDJVREVtQnltYXBwTDFvbE1FVHp4aU1PNFJXM1pFTFgzYVBxUUZfWXZzTFNoeEJSb3ZCVnljeVN0d1lmY1V4N0xUdldnVl9Nc21jZ3JndDBEc2wzbnN6MG50ZE9OUERaSGxtYlYtRjhTQTJjeGtoV1lzVHZWTWc?oc=5"
     },
     {
-      "n": 19,
+      "n": 21,
       "title_en": "[Closing Market] KOSPI Recovers 5,238 Mark, KOSDAQ Surges 3.27%",
       "source": "Businesskorea",
       "score": 9,
@@ -794,7 +810,7 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11S2RsWEJvV0dwdmJpT1VjUmlDMmpqY2JtYzYzOVd1YlZkNW1zdUhzTzF3ZEFvMjM1dTRUOFdlY3o3bnp2UklDSHpuY1ZtSmUxUjNwTGhDY0ZUM3VPWTEzQ2huV1R1bzM2Zm9QWGt3X1NQbGxq?oc=5"
     },
     {
-      "n": 20,
+      "n": 22,
       "title_en": "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion",
       "source": "Yahoo Finance",
       "score": 8,
@@ -802,7 +818,7 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd3FaUE1TX2R0cnd1X1hDTFBuUms2MkxiZ0VLNmk1TDVUb1E0U2RYdHhnT3RHUXdYekRUU1JuSTNMUVR4WDRHQ0U0YWpjSDBUTDBGczJmWC1oc2NCOUliSW42aWdUS1BBNGh0VE1zUkdwSVVfTEVWeWxSbEljVzRvdnctOHlLb29TZWFUWE9pamJBTDFG?oc=5"
     },
     {
-      "n": 21,
+      "n": 23,
       "title_en": "Why HudBay Minerals (HBM) Dipped More Than Broader Market Today",
       "source": "Yahoo Finance",
       "score": 8,
@@ -810,28 +826,12 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbHBoZkxZTHZSUExoVnJMZ0NEQkJsWlBtdGRhOWc3RHR4dkt4cVJ0OGdRMGwyN3JVNGJuZld3aFcyempMa21aNmRJS1VCc1k1RTRxTUd2alNMeTkzOUYzaGNxRVFiYVFWNmRPdk9iemdKR3V0eTVSd2pyay1ocVAxellfSjFpOEg4cEFhNGlydEtXVTRFemdrU1prMA?oc=5"
     },
     {
-      "n": 22,
+      "n": 24,
       "title_en": "Red Cat Is Down 70% This Year as a Securities Lawsuit Adds to Its Troubles. What Will It Take to Get RCAT Stock Back to $3?",
       "source": "24/7 Wall St.",
       "score": 8,
       "published_kst": "12/30 04:54",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ0taeWllLXBraElob2xmX1prdlFIc0xYV1hrQjZLdjhtLTlpVnRYeG4xbU9aNEpyTmtHWjdtSFBFX1V6dWxCc21OemhkekN4aDlMQS11QUF6RjhTTHRHSWRaRUhMYk4tZ2plUTA0S1UzRGlnYTZJRVd0eWlNMmtNRTdNbjlVblJwTHRyYjRraGRabHpSOFRoN3dHaExXR0tDM2VPODlTNjFuYkFYQUlGWmNudnNYQWZsLVBsQWYtTzA3VlRJT2F4UFRQckk5TWZQZUdPTDNmRk16RjVmdEdXV0dVeVpmMmhzU3pVR0JYcGdpTjkxd1E?oc=5"
-    },
-    {
-      "n": 23,
-      "title_en": "Archer Aviation Is Down 62% This Year and 12% in the Past Month. Can ACHR Stock Get Back to $4 by 2028?",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "12/30 02:54",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTUY2c0hEZ1hCNTdsRUFpSEZ6Z1A3NWZ4SXVUY2JSek5UV1NSZFU4UzVwcWJqQ1MySUZnemJpalVXYXQ2VDZIN0cxM3JHUVF5U2lQQklwaVVoblJGX2lvRUpOcktrb0pnUU9OcHZBYjYzQ3o5dnR1SUZoZXJmaXNaMnpBTXlJLXliMExCRy1wdkNZS29GdHVQS3FxNGxHclJGalRqcFpBU19hdDlzbTFkYzdmb2JIb0tuVWl5ekNzVDVHdEwyN0hNN1JhMmRfU0J0UUlDUEt5c0s1dw?oc=5"
-    },
-    {
-      "n": 24,
-      "title_en": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In?",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "12/30 02:52",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbzkyVGlMa0V1cTdWSUJmUjdUalcyclJ5UXk2aGp4T0dwMDZzeGg3ajk4VGtISzh1MmdjUmpZRGZjNmxMYmxPaXJkU1phQmZudFZxS1lFT256UjVhTWtrWWFmV2ptV2gxN29kNlphWko4bmRVWXhRSzNzb0kxclRYeFZEZVdweHJ5a3A2QXlSSnRqUkwyb0VsNElWNXlBNFBZaEhNSkZWRTA4cWZQd1ROOG9LYmNSREpZelhjSzkwRmNGNElWOWlzb3oxRDlnYUxqeU5ZbWd3Y29TQzl2bl9lM3ctTWo0MVlON0tLUlFB?oc=5"
     },
     {
       "n": 25,
@@ -859,14 +859,6 @@
     },
     {
       "n": 28,
-      "title_en": "World shares advance despite losses in US technology stocks after strikes on Cuba",
-      "source": "reflector.com",
-      "score": 6,
-      "published_kst": "12/29 18:46",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcnFSWm5kekRMWWVNdHZ2NjU2RU5MaEdkdGN0c1VDNlBQUk9vdExOTnFDUFdMVi05N3dnMFo4QTdSajBOS29tVmVZMlJPOUlMT0VrXy1jdTEtR1FPQVZ4TkJHZHJZNVZqd1U3ZFRzSHVLeENGNnBPMU9GT1N3V2psZFBoYVltNGdqakZzQ2ZpNTMzY1pBY25Vd0pFeThqWFljdV9DaDQ2dXpBakdrUkF5OEs0UjZjS1k4Z1RFa0ZWTFFpWTNnRE1MSDVQZFNfbVhqM21BcklUTXRhU2xVMVhpTFllQ1ozNnZUbEtTb25HSHA5cU5yanEwWFQ0eXM0bGFH?oc=5"
-    },
-    {
-      "n": 29,
       "title_en": "South Korea's stock market has retreated more than 40% after leading global gains, with the share prices of Samsung Electronics and SK Hynix both halving.",
       "source": "富途牛牛",
       "score": 6,
@@ -874,12 +866,20 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUVKNHFaektQcGg2ZkRFV0hoY0t4V1B0dHVyczlEN1o0UDRMSktVcVc0NUUzaXdwRlAtSkVTVXNMWjlVLTUtdUhDZ2gyUnZ3QTY1ekxSaDAzMWhDVEttbVdXaFI4WGtCcld0TGNlWTZocVZUNkJ0UGJnS1Z4M2JuRWs5c0stZUlONHVOdGl4dFNpQUQyNnVUbkVpaEk?oc=5"
     },
     {
-      "n": 30,
+      "n": 29,
       "title_en": "Won-Dollar Exchange Rate Closes at 1,330.3 Won Despite U.S. Airstrikes on Cuba; Intraday Low Reaches 1,328 Won Range",
       "source": "BigGo Finance",
       "score": 6,
       "published_kst": "12/29 17:05",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqdWl4c1A4TDNBQXFBbnFROFpQZ1hKem4xLXNBX2lXcGNxX0tMNTVFMHY4OFJScnhyeEl3WmNYd0xLcXBNYXJ6YVV3SC12RTVra0lneWd4cEotaE9MWkh4WDhjMnRDOHYyS3JDbHFZX01YMi1Eanc?oc=5"
+    },
+    {
+      "n": 30,
+      "title_en": "Asian shares mostly advance despite losses in US technology stocks after strikes on Cuba",
+      "source": "Yahoo! Finance Canada",
+      "score": 6,
+      "published_kst": "12/29 16:34",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHpFV1BJcVN6S0Z2MnJ1TFJBYjdqeHlsSHZVT3ozOHZaVlp5WjBySmtnUDZCMmotRU1PY1daTjk1NDZrdmgyc0cxajI0RHBZZjg3aHNpOFJ3eUdObVFCV0RhSERpQlhPRTU0RzdMNEJCZ1ZRWDhJbnpNQjhGUThUd3BpSzI1di10OWJJVA?oc=5"
     }
   ],
   "earnings_calendar": [],
