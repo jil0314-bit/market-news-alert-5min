@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_kst": "2027-01-01 11:03",
+  "generated_kst": "2027-01-02 10:56",
   "us_session_date": "2026-12-31",
   "indices": [
     {
@@ -48,22 +48,15 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 107.45,
-      "chg_pct": 0.42,
+      "price": 107.44,
+      "chg_pct": 0.41,
       "as_of": "2026-12-31"
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 80.64,
-      "chg_pct": 5.61,
-      "as_of": "2026-12-31"
-    },
-    {
-      "name": "원·달러",
-      "symbol": "KRW=X",
-      "price": 1330.31,
-      "chg_pct": -0.25,
+      "price": 80.87,
+      "chg_pct": 5.91,
       "as_of": "2026-12-31"
     }
   ],
@@ -619,7 +612,8 @@
   ],
   "expected_stock_count": 63,
   "missing_symbols": [
-    "AES"
+    "AES",
+    "KRW=X"
   ],
   "big_movers": [
     "리게티 -5.4%(양자)"
@@ -641,243 +635,243 @@
   "news_candidates": [
     {
       "n": 1,
-      "title_en": "South Korea's KOSPI Seen Swinging Between 4,300 and 9,000 This Year; Chip Earnings Durability and Fed Rate Path Set the Direction",
-      "source": "BigGo Finance",
+      "title_en": "BREAKING: US, Israel Launch Fresh Attacks on Iran, Trump Issues Fresh Threat",
+      "source": "The News",
       "score": 17,
-      "published_kst": "01/01 08:25",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VeElxN0ZBbWMzOWk3LXVISjltZmh2U2ItSXpUY1R3T0ZBT0J5UkZsd1cxT3gzUG5Ed0hYNVlCUlJ0MVpucHNqSk5ObEN3VnBCV1J3akZsMjMxdXA4bnh2NVZYdUJQNGVFMXEzSXVBRXQzbEFmTnc?oc=5"
+      "published_kst": "01/02 09:24",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGlfQXN6ZXRJelVpVHQyQlVBVUtzRUQ4a3RkTXNmN3NnLXM5WE1ZOC1ZbGZUdzN1N1ROVjU1ZjZBRVlmNWNCUEozaVRMem9WQW1Fa2lKajVpQVFMbVc2WXhlOE5ZQnpOQTFMaEdYZmhHOXV3cE10d0lzRmFRdUM5RlhockxEUkhxRnRtUXlZODNjVFp6ZlUybVVwT2JDTTNWcnlvZkU1Y2ljU2hUVUhoWDFnVHBwQQ?oc=5"
     },
     {
       "n": 2,
-      "title_en": "Oil prices surged amid reports that Trump is considering new strikes on Iran",
-      "source": "Українські Національні Новини (УНН)",
-      "score": 17,
-      "published_kst": "01/01 04:47",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWUdXdVE2UFVKeTNOSFFod3pvY2ItaERyenI5MWdNQlhULVpQeFhDaTRRQmdTOTZjcHVMMFpzY0pmYjRGUkhuN3lQbTJKNjJLanJ1V0ZWTWlKWVhSYTM4UzVHXzBCX1lZX1dEektoR1duOXpkRkd1X3FyUG5Xc1YzakNHU2NsdWJSRjBqREZTaGhaSlcwN2FOedIBlwFBVV95cUxOSXpvVHFGUTlEZHVqX2w2SE1qU1VNRjFsa3E4el9EQjVmQ1FnaHRHSDdYVkppOGk4dG45VWlscDJBa0NvVDhDc25pWFIwX2p5U0hUWmpDU3hmTHlvVEtNVTFZLVBuMVhuREpqVzNIMVdXS1NuRWlrNFhxaV9xYWVwenU4ckFqSTFta2lfa2tQQjd0VUtzZFhB?oc=5"
+      "title_en": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+      "source": "24/7 Wall St.",
+      "score": 15,
+      "published_kst": "01/02 01:07",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbXdmMi1zQzhnZGswbWw3QmdScWdfSm9jbWE0R0RPV0paOVUtNXJCTmhYYmY2TFZCcGY3Wk1KZEV0OEo2SHdsbGF6VVM5YmdTNGJSUWVmTkRmUE53NldVcTJsTEw4X2FXUEU3dldDekZodHV1R1JFdEwyVTdqdjI4ZU1ZSVlwU1ZzYkFlSi16YWhRZTd1R0FFRW5rR2d6T3BqVnEwdURYWWtuLUVROHZmVUpMWlJzX0FkUDM5T25qa3pXX0Y4MnVWQ1RBTGQtZ1pmb2pfRVF3Q191YXM4RTJEYi1DeVY1NzZJQjQw?oc=5"
     },
     {
       "n": 3,
-      "title_en": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
-      "source": "Stocktwits",
+      "title_en": "10 AI Stocks to Watch in 2027 as Nvidia Stumbles: Broadcom, Micron, Palantir and Big Tech Face a Big Test",
+      "source": "International Business Times Australia",
       "score": 15,
-      "published_kst": "01/01 04:02",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWWR3aVg3d1M2TGFsNEJkcE9LR3dWS1UwOEN3M3Z6cmJjNTUxUkZsWms3X1J2cXJIM05vWGJ4V2ZGOXlOSWYtN0dtVkJ0dGI2YVl6YlM3MGJTQnNTRGZiZWpPQ2ZlakpRMWplOHduTldIUEJfdm5DUENzRWlkQVpoRjVCa2pocDBtblZFUTFwWXpLY084YkJMNTlqT2ktSXZkYS00cTBMTWhNSVpoZU9CX3R1dWlwRkJKaEFEb2lMOUczWTJWOVNTTWRPcWJGREk0UG5ZRzVWaWlWWVk?oc=5"
+      "published_kst": "01/01 12:06",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnNYdFBFcGFNQWkwemRrNXFQYWcxT3h2N3NSbDdZN2lUX21iUXZKNHZPZDNfSUhRSXYtbHJfeFF1R1ZVODFkaTVackFWOVFUNWw2MXNDWURxaDd6M1BkNWtHMDBzTktQbGlzc2VwTVNxbmNsTkplMWRsX0VGeDlPMw?oc=5"
     },
     {
       "n": 4,
-      "title_en": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
-      "source": "Reuters",
+      "title_en": "AI and semiconductor-focused ETFs hit 500 trillion won before shrinking to 413 trillion won by year-end",
+      "source": "재경일보",
       "score": 14,
-      "published_kst": "01/01 08:26",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+      "published_kst": "01/02 09:10",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1QkFLZTFuWVVfS1ZKdnE1bkZySk5pckJFcHd1Wi1NRndYSE5kaTBpdWpGcmZfSzE3STdUU3BXZ1ZSVF9rQmFxQjZrcjlwMmVwQnYyZVJ1Sm56SjRNUU9NRU9R?oc=5"
     },
     {
       "n": 5,
-      "title_en": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-      "source": "24/7 Wall St.",
-      "score": 12,
-      "published_kst": "01/01 02:32",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEhjN01XUmdPbnlxQUdjNzFhR2huYWJNUC1sajk4WEltZ1lpRGJibDdmU0cwdm1jcHVPRDFKVjY5a0Vib19JZVNuc1Ftb2ZxWkVhU0tyb2lDc21PZ2RhMC15WkNKZThsN1JaTUNHcERXcmlSU3g2dzkyS1Q2RzBmR0tVbUpUSXFHWjIxa050X0VXaV9YbGtnWDdVd1Z6SkRBLWQ2eS1JYk0yWFZqNWRIRTA0UkhPUUpjNnRLaU91c2VxMjFGeVp0b0M2eHIza0p6LWhVeA?oc=5"
+      "title_en": "South Korea's KOSPI Ends Year at 5,177.80 After Supply-Demand Battle; Funds Rotate From Semiconductors to Biotech, Battery Stocks",
+      "source": "BigGo Finance",
+      "score": 14,
+      "published_kst": "01/02 06:55",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sOHBRdGl2WEN2bG1wUG9sU1l5WTljb3dNZzBZLUxsRlp3d2VCWFhTUWh2MFN6NlBIRTR1ZXpjS3k1RGUzS2wySkNGam4yQ3VfZnBlWHg5U1BTRXEwZmppYlNkd3ctWF94S1BaQ0lHMndEeFVtckE?oc=5"
     },
     {
       "n": 6,
-      "title_en": "Stock Market Today, Dec. 31: BlackBerry Stock Slips Today After a 12% Surge. Can Its Massive 2026 Rally Continue?",
-      "source": "Yahoo Finance",
-      "score": 11,
-      "published_kst": "01/01 07:03",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTFmYldTQ3ZIcnlqcnM2Tmx0UmVTNnZhc1h4cWQ3cHdGWDFKSG52NDE4aHB1em9JaGVoV3Y4dUlkR1Y2X0d2Y1lMZUtqd0UzQlo4ZE03eVVoUmxFWS1OWDBHd3NmZEdHYUQ3ak5fNVJLdENEcTZ0a1BpTkxuWjNMcVFLdDlFRkJuSTI2d3oxcFhHWG5a?oc=5"
+      "title_en": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "source": "Reuters",
+      "score": 14,
+      "published_kst": "01/02 04:55",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
     },
     {
       "n": 7,
-      "title_en": "Trump Says No Decision Yet on Renewed Large-Scale Strikes on Iran",
-      "source": "UrduPoint",
-      "score": 11,
-      "published_kst": "01/01 04:09",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPalowd09lNHh2ckhzQlFyOWkyVmtvSDc3c0VyaFdtQUpZWm96eWdlMWpxM205ZmVNVWZSWEtacVRRZ0I2ZHJKak5rTXo3TUY0akN0TUFVamhZb2VQX2ZldWZBQm1MUVBXc1lWY2UzVEQ5TEVjbW53YWxuNTdUVG9tTjlrS0hIbm5vdGFWUkdGR2ZJZW9IdkZoNjkzZm9rZw?oc=5"
+      "title_en": "SMH vs. SOXX: Which Semiconductor ETF Is the Better Buy in 2027?",
+      "source": "NewsBreak: Local News & Alerts",
+      "score": 13,
+      "published_kst": "01/02 07:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVdRYlp5bHE5UG8wMktCb1VBbHdWSFYzSTRieG10RVVLRndnQTBLeDRyQW5zTVdZeFlZRl9oakJpd2JudDNRNjcwRU15dHF6dE5qQlFUdHFtUWdHc3BjMEN4RC1WMnV6WjdDYUkzZHhSNGE1NFVaU3ZEYmhsRE5jLVNJcTgyRVZVT1BqRlh4QU1Ea2tFQ2dCeUJ1WmRYVWVDMmdScVozRXJYWm5FY0JBUmJMbDUxTzRXNzRMSlRuSQ?oc=5"
     },
     {
       "n": 8,
-      "title_en": "US Imposes 15 Percent Tariff on Refined Copper",
-      "source": "cwibc.co.id",
-      "score": 11,
-      "published_kst": "12/31 16:17",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10Y1lmdHAwYTlkbUdVenNUZWdaMnFQTFVjQm1fMWZUOWhJc0pQdWdmRjhadGstNFBUVWZmTk1Zc2JSSmYzeXZDZkxOSlh3MlRYRGwwLXYwdFhaV0U?oc=5"
+      "title_en": "Samsung, SK hynix Set Another Record in Q4",
+      "source": "Seoul Economic Daily",
+      "score": 13,
+      "published_kst": "01/02 07:00",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0VQT0ZLZ215TVMtZGlGZ09CaTNKWkQtclpmWkFCLWtBX0xVTW04V2xKVDczaUowUmo1MUhYSnBCXzhmOFlqNFh5RjY5MHp6SExQRzc5R1BZNDI2dV9zQ2duUzZmbkVMeUJsM1VsLXpXUEF5TnV3UzlqemQ5bElkdFZBalFhVV81bUJqVw?oc=5"
     },
     {
       "n": 9,
-      "title_en": "Micron Falls for Eighth Straight Session as SK Hynix's ₩10 Trillion Equipment Investment Stokes Memory Oversupply Fears",
-      "source": "BigGo Finance",
-      "score": 11,
-      "published_kst": "12/31 12:25",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VT19uUzJtVXdxT3hUSzdWMXRSaEVSZldkM0lFLUx5RWIyNjlwTDRENi03SmV3clc4ZmhYVXd0SHZKVm5OdkUycEVEd2xZWlNOX3JxeURsLUFNcnpLZkpkeUo2ZHRNTjc5VzVpY1o5SVJsdHJsaEE?oc=5"
+      "title_en": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+      "source": "Yahoo Finance",
+      "score": 13,
+      "published_kst": "01/01 23:37",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5"
     },
     {
       "n": 10,
-      "title_en": "Stock Market: KOSPI Rises While KOSDAQ Falls in 2026",
-      "source": "재경일보",
-      "score": 10,
-      "published_kst": "01/01 09:05",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBETVhVa3dMNWRoSldxZDdjN19yTDNFWG9WYW5EZWdEcDlQWG04cVhKdGRxOWpmQU9oMlNFSTctSms2eldLNThSQi1qZ19waWQtZ05tUFI1RXk3dlJrT2NsUDhn?oc=5"
+      "title_en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "source": "The Business Standard",
+      "score": 11,
+      "published_kst": "01/02 10:29",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSUkxOUhpUXhFU0F1NEs5WDBMT1dCQWZZcWxjMjMwRmw0eEV2ZVBUeUtXZV9SckJaYjMwQi1uLW04VkxOQjZqNG51MjY0YjRjWHA1Nk05YWIwRHpWWHJfZXpLcXI2dlJsTktxeHhWR0ZzekpfRjA0SkhDeEowX0o0N25meEhfOVFUUHhMREM2X0RZUWRab2NWWGtfeHF0aE1rcnVRbXF6REVLYnc0Z1JuWHl5cGszamNMcHl6aUpB?oc=5"
     },
     {
       "n": 11,
-      "title_en": "Server DRAM Spot Price Slide Eases After Halving From Peak",
-      "source": "Seoul Economic Daily",
-      "score": 10,
-      "published_kst": "01/01 07:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb2d5aERURVN4Z1NJaUJ5bWZQUzRWQlhRRWIxMUs3cHZnTTdMT0E2WUk3YU1nZFdSN3RYVUR2M1JnTWtscWp6TXNnaXpIdHhCSjJXd2FiQnAwNl9Bd2YwWmNnOWR3MjlYUlZaRXQzMGRlZzhNUFVYQ09FYy1EanZmczdkQU9laHNDeC15b1BpNmstQ3FucGxKWFJIZXF1UHJJVUpj?oc=5"
+      "title_en": "Khamenei's bunker target, senior officials possibly hit",
+      "source": "Israel Hayom",
+      "score": 11,
+      "published_kst": "01/02 10:19",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2FrWnBnMFZKRWJ5OWVFalVqbHQtbWJYRXFOYUxKdHdjWmxKZU5mZDE3QmFMZEF6S3g1ZkNmR0ZlVGRFMEFrczJqVVlKWXk0U0I0OGdJY2oyMjkyeThETnB5b19ESDFNOGZBT2xyVERvYzJ6cXJCQ1VVT09GSEVKOFJRdUw4LWdKLUJoeWpwdHlWLUxsZWx4Yg?oc=5"
     },
     {
       "n": 12,
-      "title_en": "Chinese State Media Slam U.S. Chip Curbs, Vow Self-Reliance",
-      "source": "Seoul Economic Daily",
-      "score": 10,
-      "published_kst": "01/01 07:00",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2lnZGtxQkpWdHluT0lyYk91cHpLaVZ3Ri01eS1wekNCdmY0T01GQnRnLTF4cE9kem1HejJEbUlCc0t4elJ1TVIyZDF5VHh1SVREUEJPQWZLWUd6VHhWdkctSlJjY1p4bTNVWFkxenV4OG9nZkJmR1FuX2NuQmtnbDR6N01zQ3BrcDhvWnpYSHNjbU1UMGdSdElaQ1k?oc=5"
+      "title_en": "TSMC, SK Hynix, Samsung: Asian Chip Stocks Rise Even As Nvidia CEO Jensen Huang’s Controversy Tests Investor Confidence",
+      "source": "Stocktwits",
+      "score": 11,
+      "published_kst": "01/02 02:21",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWUpWX21FNDNaeTlfaFpYQ3l1dmlPSTZuSG1WWkRuRUlYajAtT0hkbWZmTGc5NTVBcjZSeTQ5OGJSWENmR181Nm9SNG1mbUpkMWE5UV9HWXZCX2l0TnRKRmhLZEdkeFhsNUlHN0VmY0dqN3dYLXJGenFFdWVWTFRlSTVCQVdyWHNUdUVfaGxuSlU2T21BLWtVMG1EMTdvMzRRZUxwOGRnb1BNQ29CQTBYeHQ4SUFnR01Db1VtVk1haU8tWk9UclNsMzRQNkxQcWlvb2QyOFRFYUxDWmhJcmNyYnZmaWNWQ3VFcWNqNk9hdHduR00xYVNvUXlSWmZEbG5VblF5Sms1WE4yalVq?oc=5"
     },
     {
       "n": 13,
-      "title_en": "\"It Went as High as 9,000 Last Year\"; KOSPI With a P/E of 3.5: Samsung Electronics Co., Ltd.'s 126 Trillion Won Is Key to a New Year Rebound",
-      "source": "파이낸셜뉴스",
-      "score": 10,
-      "published_kst": "01/01 06:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxaUo1THZZM1p5M1JyX3gxb1FOTnpMenBKTlFQeWVVa2JYVG5KN2lVdTcxSzg3NE1haEdzT3dZcFBLTExEaW54T2tudkJXY2g2RUZncFU0c18?oc=5"
+      "title_en": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?",
+      "source": "Yahoo Finance",
+      "score": 11,
+      "published_kst": "01/02 01:42",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOczBDWTBqSnljWURNUk1yY2VrY1JrbTdBUXpfZjFIS0xzQk1pd0xMZ2JQUHhaTHgxdUV1LWcxYno1VmcwOHltTkZZOW1tOWpsTTI1UE9DX2VubVJyeXNKM2R6ZG1fbmxlU0M2UC1FT3dVRUNzNUVWYzNVVFRHN1NGVk5RdkNBUDNQMzJybUJaR0NrRk0?oc=5"
     },
     {
       "n": 14,
-      "title_en": "SK Hynix Stock Rises Premarket After $7B ASML Order",
-      "source": "Stocktwits",
-      "score": 10,
-      "published_kst": "01/01 05:31",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3dsMnRjUWdiWDIzcXhsaTdpS0c2elF1ZzlGWVMydF9YanZ2M2x0TVFRckF5LWg4bWhfV0Z3WnZhTDRTZE1SUVM3THc4VmFlOU1LYktCTkRPUlkta2VwVmF6ektXSHdhODI3dVdFdXpTVEV2U19ySnUwUDg2RjlEY2ZMdlRYMC1RclRVbGRZRVlYMHQyZU9MQUFRdnFjQUpLUDdwX3ZJNElYcU9Uc0tzalhsVHdNdw?oc=5"
+      "title_en": "U.S. Cuts Car Tariff to 10% for Automakers Building Local Plants",
+      "source": "Seoul Economic Daily",
+      "score": 11,
+      "published_kst": "01/01 21:43",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlpFN194d0g2RHdGN2NZdkthN3lPRmExdGNnMDBoSFkyY1QxTmxTY3FJN1JhWExyQ1NIWWtpdDl4T2dmVEpRLVkyRzY5ZVJMaFFNRVgwVzRhOXY3dC1faWw2ZnlCQUJ2OXFBeGhsRGFiTEhCUkpQNEhJSTVqYUNfQWxLVElOdjVyeHB5Rk9jV3FLbXVXcnlWUUZuNl8?oc=5"
     },
     {
       "n": 15,
-      "title_en": "Iran says it is ready for war as oil jumps 6% on reports Trump is weighing new strikes",
-      "source": "Antigua News",
-      "score": 10,
-      "published_kst": "12/31 23:09",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTm4zajFEa0lFM000aEZTdnNaX3lGcXpEUU5Tb0x3SEtfTjNlWHF5Tk9fcVZXdThONEFPS3Naam51VHBZVHJHWXlpXzExXzV4b2JYalJrcUpsSGQ5WmE4RjNNWk1FYlBEeEtzZjY4VEk2MlhFWnpCQ1RjRnZkS3o1NHhvS0NMZw?oc=5"
+      "title_en": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+      "source": "Stocktwits",
+      "score": 11,
+      "published_kst": "01/01 21:34",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWWR3aVg3d1M2TGFsNEJkcE9LR3dWS1UwOEN3M3Z6cmJjNTUxUkZsWms3X1J2cXJIM05vWGJ4V2ZGOXlOSWYtN0dtVkJ0dGI2YVl6YlM3MGJTQnNTRGZiZWpPQ2ZlakpRMWplOHduTldIUEJfdm5DUENzRWlkQVpoRjVCa2pocDBtblZFUTFwWXpLY084YkJMNTlqT2ktSXZkYS00cTBMTWhNSVpoZU9CX3R1dWlwRkJKaEFEb2lMOUczWTJWOVNTTWRPcWJGREk0UG5ZRzVWaWlWWVk?oc=5"
     },
     {
       "n": 16,
-      "title_en": "What to watch in the first trading week of the new year: Samsung Electronics earnings to CES",
-      "source": "헤럴드경제",
-      "score": 10,
-      "published_kst": "12/31 19:40",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iOG40SUtBQlBXNjZvSU5IUDEyYzI5LXozY0VzTHIzbDFlcVZPUmhfOHZUcThzT1Z1VlBKWWswanJ0UzVNelZRRV80cWxIbzlPVGVvbWhncw?oc=5"
+      "title_en": "SK Hynix, Samsung Shares Dip In Korea After DeepSeek Debuts AI Tech That Uses Less Memory – Micron, SanDisk Hold Up",
+      "source": "Stocktwits",
+      "score": 11,
+      "published_kst": "01/01 18:07",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYkh5d1U2RzNBTmUwRmhpM0tOeHAtbEJZYTdpSlNHaGxjT0hJYzNHdzI4YnJhV3VmUVA3b2RFQlQ1VUtrRXVWbXlZbFR2c2ZjLTU2VmVobDJOR2g2N01oSjVWN1JBT3NVQVN2RElMSG5sNnhYUl9iU0FzaXdMUWFfX1FUT0ZobHc3YTBZNTZvVGh0Ym1Oc0lpMm5rWDFmMm45cVBKQnh2dmhuakVQY092cE1fYnItMVdVMGZobU5XVlktdlA5dk1HdVhZb3N1X2hSQXhKdm1XbXRZcEFmRTVUalJDT01nT2k1QXV0aEhyRHF2V1VHQVpwN0UxNEU5Zk4yalhYUUFpOW0?oc=5"
     },
     {
       "n": 17,
-      "title_en": "US stocks end 2026 with fourth straight daily decline, Reuters reports",
-      "source": "Digg",
-      "score": 9,
-      "published_kst": "01/01 07:47",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lcnNULXZBVXZZNm9pUG9ja3NlT1R6cHFLelBQVHlVQ19QcUV1OWxJdTRPY3Q3SVF3MV9xZi1UZHBLcklDTmdqbFFjakJhUmU5VFE?oc=5"
+      "title_en": "War and Tariffs Flare Again, Erasing Year-End Rally [Trump Stocker]",
+      "source": "Seoul Economic Daily",
+      "score": 11,
+      "published_kst": "01/01 13:05",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbmQxSzEwalhfNGpjbm5EY1p2SkRUakFBRnJ5N1pELV9zNi0zbXpoSUVuUHJLeDc0elVnZ2l2c1JqVlUtVzVlODhLR2hXWFR5bUhiQ2dwanhNQVktRElDVjg4SnNrTUQybmNIOFFhWUZOQUlxTXh0N0FSVGpNNVJtbVcwVXhxTThGck9rVnZCcDBEUE52aWxmTDROME8?oc=5"
     },
     {
       "n": 18,
-      "title_en": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-      "source": "24/7 Wall St.",
-      "score": 9,
-      "published_kst": "12/31 23:55",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaUJpVVl6Z3RWbVpvajhhdG1oUlRsdTJIRVl5djVia2V0WnZ6RDdyTlZ4MGlNd2ZHa0ZaX0RybmhFN1l6dXA2dU5YMHNQX2JSdDBUWi1vUUgxS1B5aWl4aUxWMTM5WTNjUzJiTGljZWdNeGdqaElPOHc3YkRHOG5sOXJ6aGhrazl2TGZoVTJYZmxJZ2JCazZpMTRtMlVmN0RkLUdkelVuZ3pHRmk4Q1pXanBudG0wSE1QclZTN29MMm1oazN5X3hBUDE1eVlUWk9pdlZPelFkTEZtd2VUUDhBWlBvdzFaS25PX2ZWN2N2VGxoU3JZWmFwcnFn?oc=5"
+      "title_en": "Samsung, SK China Plants Face Upgrade Limits Even While Operating; Pressure to Shift Advanced Processes to South Korea, U.S. [Why&Next]",
+      "source": "아시아경제",
+      "score": 10,
+      "published_kst": "01/02 08:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnbjc5VkVfcjgxUTJhYkkzLUlkWTlQbUZmZlBsd0pfbVZlZHktaDdXRzA5YU00OV9HNTh3N1JRd29oU0RRb3ZoUTZiU1d6ZnZCWGVKMlNvelZpRF80cU5VdmZKUjk?oc=5"
     },
     {
       "n": 19,
-      "title_en": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-      "source": "Yahoo Finance",
-      "score": 9,
-      "published_kst": "12/31 20:00",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdElwTi0tYlFDSElLVHdmSDhUX0ExTlRFakRIa3BCdG1TdkwzWkw2aFJmS0dFOEUwcWNSUHZVYVowLUIxc2ZOWjV1S1ZnSmVJNkozd09FUkNyd0dNN2k0ZHJBNFFTU0RWb3VYd2ZaS2JaVVFNS3NXX0ZidWtFVDdNbXpyVXJ5N21nVlVXMV93bjQ4Ri15MTdNY3FGa2VaRE5UN1B6QWpsSHlSd041WVlGQl9nT2dGU2ppVVN0Wm0xS1NxV1Y5NVVGRnY5U09jNjNRQUhqQ2NqckFGUVpXM3h0bWNoTVl6V00?oc=5"
+      "title_en": "South Korean Stocks Fall Over 1 Percent on AI and Geopolitics",
+      "source": "rswebsols",
+      "score": 10,
+      "published_kst": "01/02 08:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejgwNUJoaF9xOXpuanZVQlRYVmNkTXJScXNRUWpHYkFzeHVaMG1vZ1p2cDh5MU5pd0RhcENQX1JoNVhwVzBfZGJxQ1V2YU9ob1hRQ2N2U2NrQ2dZRk1xNHdIaVg5RmZpblZuN1UzNUJ0aFlKYlIxLXprMUZLVU1xTVFiWVRtNi1sTGxFc3hJZHV2VXUwdGpNeW1NVDlSVk1BUEVTZDJvU043R1RXNXRDYw?oc=5"
     },
     {
       "n": 20,
-      "title_en": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
-      "source": "Seeking Alpha",
-      "score": 9,
-      "published_kst": "12/31 18:50",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXVYNnhTQW5oU3pNcC1VYXF2aklGMUc5U1VPRzkxOVJrQ0h6WUJCNkpKQjJDdzgyeUk0aEE1WmJhYUdoR2dBU1h0NTY5WTc5azFSV2JwSk1sT0pldmVLT3lsWVk1Ymhsb1prWXhjaFhCZ19PQ3dockZEMkFJWVhpb2tJVl82cTBnVDE3TERCeTk3YzBHRExZbjJNakpscHE5UWRmd3pQcE9IWFFG?oc=5"
+      "title_en": "Fallout From Naver-Dunamu Merger Block: Ruling-Party Lawmaker and Former FSS Governor Voice Criticism",
+      "source": "뉴스1",
+      "score": 10,
+      "published_kst": "01/02 07:09",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91alg5bkdFdW1rZDI5S0g4MEd6eHpYY3JBTWtQOUVRckt1TzQ5STNUV0N5WFJVelRuaDVEcE5WTzFOZ3pNcTlqa0xnaXBqdk5iRlB0YQ?oc=5"
     },
     {
       "n": 21,
-      "title_en": "South Korean Retail Investors Net Buy Record ₩88.2 Trillion Yet Post -26.5% Return as Samsung Electronics, SK Hynix Peak Purchases Crush Accounts",
+      "title_en": "South Korean Brokerages' Research Heads Name AI, Chip Optimism as Most Likely to Miss: 24 Analysts Flag 'Overconfidence' as Test Looms",
       "source": "BigGo Finance",
-      "score": 9,
-      "published_kst": "12/31 12:05",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03YzRBdTB3SVVaajdyOFl4LWwwQjhGWWstLXJXWl8tZFRSdFlmcDRJSUNBZHlvT1BZcWg1anZpZ3B1TTNocDJVWU5IMmw3NThZT2JlU1B1UG8tSTVBaFVFTTk0bHpjckZRQnV4Wm1FdWVfWHdfOXc?oc=5"
+      "score": 10,
+      "published_kst": "01/02 06:55",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNi1FeU5ZWG01bXVhT2xjMTRXLUxGMWc5LXNsRS1SRWFDcVBMRzZIbVZSakJlX2VucUNnRFZWOHBoVkRadFM2MWNMZTFQMktiWU9oR0laN0cwVU1NQm05RFZmdDJFWFl1QklyVjZRZ3VTLWo1MHc?oc=5"
     },
     {
       "n": 22,
-      "title_en": "After-Hours Stock Movers: Gainers and Losers After Today's US Session",
-      "source": "ChartMill",
-      "score": 8,
-      "published_kst": "01/01 07:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMkVxeVFOZ1lIRmFKVU5CajZJMGl0ZHJwNDlDNXllaURiZ1RxNG5nM1l0ajF3NTRucG1TWjVwNUhMTkZ1YTdRTTZlRTRNQi0yLUNoOFdZMDcwRV8zcGRIYUVXT3BYYXhDYWFELTNZbDhJMUZQMXhISXpxRE4xMkp3Vy0xVmJFbjJzTXQ1YnFsMzNqQ1dwSktzakF2bHk2ejZOaW82RHB5OUJQclFLcmxXNWs1SGROV3hObVE?oc=5"
+      "title_en": "Oil Prices at Near Three-Week High as US-Iran Peace Hopes Fade",
+      "source": "EnergyNow.com",
+      "score": 10,
+      "published_kst": "01/01 23:38",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPelFMVUg3TmhGN1ZXdnVQODdKYmRzTzFvNG1DWGYyYVdmLXk1N1NvcDBwNjhROWJ0SEJYNTNjQWpmOERSSjRXRjVBVm00eFFYSjhEMVlwM3IyOWNjZmNlYW5MOUI2ZUJoQXhkWUtwLVg5VnRhQXVDOXl4aC1qM2FfLWwwZUhTRm5ka1c5UnVhckltNlhveHNlYXR3?oc=5"
     },
     {
       "n": 23,
-      "title_en": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
-      "source": "Yahoo Finance",
-      "score": 8,
-      "published_kst": "01/01 06:24",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZk9qTzhuRTdHOWptSDJrVWlVVWNHVWUzT1NJTTNqZ1JBVVl0Z3BqRFBTWW1PVFlJUlFSM3NfRTZ3MUFlczZSd0xPU1lIemIyLTV5QnNibXJPaEZnTkdCRjBxSFNON2pTWDJkdEcxcGZsV0xsRl95c2x0S0JLWHZLZUttdUJMcFE1dFlWSVFXN0NLa091S054bWJXYk9WbTNp?oc=5"
+      "title_en": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "source": "EnergyNow.com",
+      "score": 10,
+      "published_kst": "01/01 22:59",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE1fMzFiSjhrOFpJV21kajdMYkJEd20zcGM4Sm0yREpWU09IZnBwX0VyUk9LTWlHYWhDYXZCOS04eng0d1lPdVlKX2pZUjFwYzAwZkM4NWlDazVaSUFfRHlLaTczenpiZTdrb0lXd09XZTRiWHpNVGYxcDRjaHhoZ3JvcVFtb1VZM29raVc4RE9kUXBZWVdkbmktRU5FbV9hb1Fweg?oc=5"
     },
     {
       "n": 24,
-      "title_en": "IonQ Is Down 4% Today but Up 24% in a Month Ahead of Its S&P MidCap Index Addition. What Will It Take to Get IONQ Stock Back to $40?",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "01/01 04:55",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcHE1amp3WHc1dXo4MXItdmQ1ZGYtcjN5YzQ3aW9DM3FzeDdDMUVZZkRjOUVpYVVfaExGQ1NQeEZwcWFNNUZKZnlPVHctWnJRV3Zadl9RYzg2UlIyVzM2ZnZrLXNKTTFhdDlXWlZYTW9WdEoyc1ZGT2lvWGJkYUtNQzdxcHRjM3RieXg0RFVQX0p1d3FTXzBLaXlPQmhjZGU2YUlxWnlrTlVqaEk1YzE0Yy1BMktSTWVUSFNrT0Znd0owcF9TWi00eVI5WTdyWlFUV2N1WkRxWkQzVzMzWUZGWEpYbXZrQjRoc0lQTnZwR3ViTmV1VnF6a2NISGFHYmM?oc=5"
+      "title_en": "Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027",
+      "source": "shattered.io",
+      "score": 9,
+      "published_kst": "01/02 08:04",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWx6QW0zeUlEV2FDUEZsb1pKRGVCYjVnUXBDbUxEdlU1R01kYTRiZE03cUNaaEFkVHl3RkZrV3M0SWVzcFpNWWFjYXJBQ3FIVjdTSTJMUjEtNkJZZnJ5aUthZ0QtdG9lY2IxWEV2Q1FkY056bER0bWoyT2JMdktramhVVkNOUTBhdGJVaEFWVQ?oc=5"
     },
     {
       "n": 25,
-      "title_en": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
-      "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "01/01 04:53",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONkFCclFPcklKRDc5WVdmcDVLaGVzamdEcGNxdXc1a3VNanViTmY5UzF2d2lPdWdScW45X21iUzRQM0s2RE5RTW1KYjQ2UHJET0RsbHpsUU5QNVkwZlVnNndkYlVXR213WXVUY3IxUW5xWkNCbE81WFhMcEFvVkFDMmQzeXFBcGYtSzk1NlpDLUFiVEtFSnVBMjVCcGFmNkFoS2l5TDFfWm8tMnpMWVMzZ1duQ0hPMDRVZGtkcHB1UVZMNWFVS0dKOVdiMVJDcktVWHRiOTUyTTNqMHU2b21pd2dZd052RVB2OVZtQVc0WEpUMTI5R1dyY1dzN0JVY1k?oc=5"
+      "title_en": "The $6 trillion race: How artificial intelligence is reshaping the world's most valuable companies",
+      "source": "Digital Journal",
+      "score": 9,
+      "published_kst": "01/02 05:48",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGpPNVZRWEFMcENnXzlOYkRlU21KendtWUtxUU56QTJ4OVZ0SnFrUDkyNHVEVUZPTFhOb2ltSVFYemtkS0lLaEgtTmdqQlNzd2ZZLXBUdTZqOE1vQjc1XzNYQkxoenlmUEpOaFJrTTJLOHFzNzZpb2NPMFUtREdtMm9mWVNUSUR1T3I4cnlBMGt4R3VQeGhGa3VhNFZLSm1uTTBsVlZlSFJOWm1penNNTG9faGpzN1lGdHN0YlJ0YVI0eHdwRl9tWk5VSjBPVWZk?oc=5"
     },
     {
       "n": 26,
-      "title_en": "Plug Power Is Sliding 5% Today and Has Lost 49% in 2026 as It Hovers Near $1. What Will It Take to Get PLUG Stock Back to $1.50?",
+      "title_en": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA",
       "source": "24/7 Wall St.",
-      "score": 8,
-      "published_kst": "01/01 03:58",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU0dTMGV6REpMc2R5dkVnanB1RDNjNFNXdVNwUnQzSVRTWnF0bnRhS2pnM3hDWGxHZWN5dTlOZVNpd3A4YURzME1BdVowR1BXc2h3ZnV1MUVVS3pxem1sZWlzaG9LX2RMeGlVaUlwTGJZVHJBcHN0U1JscnFucElFdm5oV0k1N1VrZVV2R1VrZm9pamk1eHVZUGJHSGNHNDdxNkdYcnZiM2d4LThRZWsxOWNMVjk4MzJENExMLTVsRkFiSExDQ1RmSkp2Yk02YWdVODIzbnQ0cTE5S0dfMnVWelFFd3g3dkZhVlRBMVhYWVFjRTVnNEdxOGJn?oc=5"
+      "score": 9,
+      "published_kst": "01/02 02:05",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVkZJZ0tpQjBiLTdlQTR5UXRucGk1X18tbUVVWlR1ZmNGTWxCQ0F3cDFPRzRxc2VBZjc4VXdrUHNNZTRicVZNcHlvVndUdEZxb0x2dWJQa3d5VHhzUW9GNTcwNm8tU2xMUGVBRVVEbFpOV1NhYjVhVWdDaFR0bEJLcGE4RWlYNDVsdjBMS1pEVUhYcElPT3FxelJKU0tRODhjSi1fYlZEcUhSbjlBLUkxWk5lLUtOOGdqQjZiS3RSc0J5bzY4VXJmTG80N0FHTHJxTXIxT0s5SHZSMVFkZ2x5amQ2N3o0dVhRNHROdmFEenRBbGhxMjY1R2hENExXSHJTajdKTktibDB6U2VpeGdmcg?oc=5"
     },
     {
       "n": 27,
-      "title_en": "US-Iran tensions flare again: 6 ways India can guard its energy security in 2027",
-      "source": "The Financial Express",
-      "score": 7,
-      "published_kst": "01/01 01:21",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVmtkMVRJMmtxclJkOGo5VkUyOTlBaUpqWjJuTktrLS1DMlZmNHdHcDVrRUQxTGFHTktMLVN4VnQzMFFCU3BuSlgxMmxPZUhhbFJDOUV0bHZzOTR4dC0zSkxmWFU4UXpRQ1dYTVY1REp2a3VEMW0xQXcxMmNvekFJMTBGMVV0ZlM2STZMVjRqV3NHSFBYN1p0aVNrQU0tM2NyR1JFZm9ta1NCcExpNnltd0haUTd3RmhIdHFybTFSLWxfQW5ZbWNFM3B3Y0oybEVFU0HSAdgBQVVfeXFMUC1ORUl0MkhmQ3ZUTlZVWUtPVVBBcHYyX3VvSEk3QnRXVWU1eFF0aXI4Z0VxSmZRbG00c0JCVG1hMldzODFOYWNtekV0YXYzQVNhNTdYOENMckg3NzhMMExJeW8zcWFhMjF2QVVJT3UzRWoxampDY05yVGx3SzhnQS14SW9qWjd3c2NPemp2SXc2cVdzVXNZcnZISDlKQjM0SGNUTjdWYy1fbVBfM0RHN01odzJ3cC1kbVNEWXQ3MTlFbEFxYVVieXZMdXlUbzdKdTNuaVB2SGlO?oc=5"
+      "title_en": "How Investors Are Reacting To MongoDB (MDB) Raised Full Year Guidance",
+      "source": "Yahoo Finance",
+      "score": 9,
+      "published_kst": "01/01 20:06",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3VlNzNwQ1VFbFlXZEhQVmhhSnlaN2ZIQkNlWjVSSFZHMWZsWWkwR1NVTmVMM3lkdUZPQUNRTWhiYlpJNko2MzlURzBrM2VtdjA1QlJxUC0xVWFzYTllMHlWem96SjRRdkhMSTgxUGExR3hERFVDdFRhcUZ5d0lvVnE5aU1ScU5FUk5FUVFzX3o5YkJnYkZQcHlDYXZkM2FjSW03Yg?oc=5"
     },
     {
       "n": 28,
-      "title_en": "Iran’s Hormuz Gamble Ushers in a Tense New Normal for Gulf Energy: Bousso",
-      "source": "EnergyNow.com",
-      "score": 7,
-      "published_kst": "01/01 00:14",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQckNFUTVWYlA3MDIyWi1sUmd1NVdVbHlZdXVDamFxZk1qWTVRWkVBMm9fUmNJeDJfTndWcGtDcGtVaTRpMG1PS0NSMkxUai1HUTNzYVRKRlJaV0pjNTcyY3FsbWZtdEQxTnNpOG1vcU1HMEdBd1c0eXVySF9ER3BPUlNUbjA1YVJXQmlFdlcwV0NBR0w0eXFpNzBWZGcwSFI3VExZdg?oc=5"
+      "title_en": "Energy Vault Sees 2027 Revenue of $600M-$700M",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "01/02 10:13",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMlRCVWEzdkxrUzdKMTVkTTBvQ3NtVlZQVVYzdnRHLVp5RWRpQWdLd2JpTG1iMjl4STZUUzRYcHVLTXJMUFBGc2J1N2VUa1lOUUcxNktDTE54LVJ3Z0hEY1dfaDVfaUg0QlZYZmdpZlRjU3lZMFNnaldXYlg3SEdmN0Q1QlNLSjltc0d6VExoenc?oc=5"
     },
     {
       "n": 29,
-      "title_en": "‘Don’t threaten us’, Iran warns Trump, saying it’s more ready for war than ever",
-      "source": "ProtoThema English",
-      "score": 7,
-      "published_kst": "12/31 23:35",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM19scGFWcWw0bkt4bXpCT2FlRnlJLWRkVFVtLUJwSTRYb2YycmQ3YkNXNUhWVlpFcXRnWGh4OHZLVlhMVmg3My1hM1dlQk9JUVJnRDdyVmRfZTUtWUFKSV9LVmUydnAzWHhkTUVWZE1ScEFIY1FSa0IwMUliVTkwM2xpNFJ2aDJ3UUJYaW5PdTdmR001VG45bWVHcUp3dklaVDIybXJmRGExTzNQSW53?oc=5"
+      "title_en": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "source": "Yahoo Finance",
+      "score": 8,
+      "published_kst": "01/02 03:24",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRnB1Z3FPNjVvNkNrYVN0NFNEdU1WVHlPVVVnY2lfTEtYM3p2TEdEbTlyUnBaNzZXZWd5TEZyMlRraWVpaGxOWUF6Rl83dVB1eEUwM2s5M29KMnA5anNzcm1JUG1lUkxIekRtNEhIOXI5R25aZWV2RW1FVW9pQnY0aW41V2R0bjdScTItRDlsSUN6VFA3VDdxVg?oc=5"
     },
     {
       "n": 30,
-      "title_en": "Iran says it's ready for war as crowd chants 'revenge'",
-      "source": "NewsBreak: Local News & Alerts",
-      "score": 7,
-      "published_kst": "12/31 23:10",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXo5UnJGbVZHRFY5eWJHVEw4dndQQ1lyLW4tai03ZVJYcUdXV0tpRjNic2pCTlU0NlhNRi0xMUJvSmU4NC1YeUVoa2lhNTd5MVhMYTExZm5uVmcxQWZBXzFVUXlYOHU0ak9JX2JhbTBWNFhvc1NhemZ2NndLNjRWWmYzNk5vdTJhMkttWDVodGEyNFo3NE9YTVBXa0VFV0k5YmlMamo3UzBCbTE5YW9QbHNJMUI?oc=5"
+      "title_en": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
+      "source": "Yahoo Finance Singapore",
+      "score": 8,
+      "published_kst": "01/02 03:05",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeW0xVVJPTVlKbTNzUU5OVU9VaUVaUW9VaTVsc2hhcmxqME1CUVR3d2xtTEhOdGtVMFBvZFplUS1tNWFlTFZ1UWxEZHZObkFPNUVaSjU4ME9OVWN2RnhmcHAwekpyVWIwSWl5RmdVZkF2c01yNU1ZcXVndjFfSlBuaG1LZ3RTbHZSRFBTaDNkRnM?oc=5"
     }
   ],
   "earnings_calendar": [],
